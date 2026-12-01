@@ -73,6 +73,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .about-top{display:flex;align-items:center;gap:12px;padding-block:14px}
 .dots{flex:1;display:flex;justify-content:center;gap:6px}
 .langs{display:flex;gap:6px}
+.music-btn{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--ink);display:grid;place-items:center;cursor:pointer;flex:none}
+.music-btn svg{width:20px;height:20px}
+.music-btn[aria-pressed="false"]{color:var(--muted);opacity:.75}
+.now-playing{text-align:center;font-size:.8rem;color:var(--muted);margin:10px 0 0}
 .lang{width:32px;height:32px;padding:0;border-radius:50%;border:2px solid transparent;background:none;display:grid;place-items:center;opacity:.5;transition:opacity .15s}
 .lang svg{width:26px;height:26px;border-radius:50%;box-shadow:0 0 0 1px rgba(0,0,0,.18)}
 .lang[aria-pressed="true"]{opacity:1;border-color:var(--monte)}
@@ -102,6 +106,26 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stats{display:flex;gap:12px}
 .stat{display:flex;align-items:center;gap:4px;font-weight:800;font-variant-numeric:tabular-nums}
 .stat svg{width:22px;height:22px}
+.stat .hu svg{width:26px;height:26px}
+.huerto-txt{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.huerto-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.hu-c{border:2px solid var(--line);border-radius:14px;padding:6px 4px 8px;text-align:center;background:var(--surface)}
+.hu-c svg{width:56px;height:56px;display:block;margin:0 auto}
+.hu-c b{display:block;font-family:var(--f-display);color:var(--rojo);font-size:.95rem;line-height:1.1}
+.hu-c small{display:block;color:var(--muted);font-size:.72rem}
+.hu-c.off svg{filter:grayscale(1) brightness(1.5);opacity:.35}
+.hu-c.off b{color:var(--muted)}
+.hu-c.now{border-color:var(--rojo);box-shadow:0 0 0 2px var(--rojo-soft)}
+.hu-sub{font-family:var(--f-display);font-size:1rem;margin:16px 0 0}
+details.mas{margin-top:12px;border-top:2px dashed var(--line);padding-top:10px}
+details.mas summary{cursor:pointer;list-style:none;font-weight:800;color:var(--muted);display:flex;align-items:center;gap:6px}
+details.mas summary::-webkit-details-marker{display:none}
+details.mas summary::before{content:"";width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+details.mas[open] summary::before{transform:rotate(225deg) translate(-2px,0)}
+.hu-big svg{width:120px;height:120px;display:block;margin:8px auto 0}
+.hu-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.hu-pick button{border:2px solid var(--line);border-radius:14px;background:var(--surface);padding:6px 2px;cursor:pointer;font:inherit}
+.hu-pick svg{width:52px;height:52px;display:block;margin:0 auto}
 .lives-stat{color:var(--rojo)}
 .lives-stat small{font-size:.72rem;font-weight:700;color:var(--muted);margin-left:2px}
 .hearts.free{font-size:.8rem;color:var(--accent-ink)}
@@ -135,6 +159,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .mascot-on-path{position:absolute;width:118px;pointer-events:none}
 .scape{gap:34px;padding-block:30px 34px;border-radius:0 0 16px 16px;overflow:hidden;isolation:isolate}
 .scape.source{padding-top:230px}
+.cumbre{display:block;height:560px;padding:0;border-radius:0 0 16px 16px;overflow:hidden;isolation:isolate}
+.cumbre .mtn{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+.cumbre .stop{position:absolute;margin:0;translate:-50% 0}
+.cumbre .node{width:66px;height:66px;border:4px solid #fff;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.cumbre .node svg{width:28px;height:28px}
+.cumbre .node.current::after{inset:-9px;border-color:#fff;opacity:.75}
+.cumbre .node.locked{background:#B9B4A8}
+.cumbre[data-cumbre="6"] .node.locked{background:#8D93A8}
+.cumbre .node-label{margin-top:7px;font-size:.95rem;background:rgba(255,255,255,.94);color:#1F2A33;padding:3px 10px;border-radius:9px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.cumbre .start-bubble{background:#C8231B;color:#fff;border:none;border-radius:9px;margin-bottom:10px;font-size:.9rem;padding:4px 12px}
+.cumbre .mascot-on-path{width:78px;top:-30px}
+.summit-flag{position:absolute;top:-28px;left:50%;font-size:26px;line-height:1;pointer-events:none}
 .scape .river{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:hidden}
 .scape .node{width:78px;height:62px;border:2px solid rgba(60,50,30,.15);box-shadow:0 5px 0 rgba(30,50,20,.35),inset 0 -6px 0 rgba(0,0,0,.08);
   border-radius:52% 48% 46% 54% / 58% 52% 48% 42%;background:#B7B1A3}
@@ -149,18 +185,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .scape .node-label{margin-top:8px;font-size:.92rem;background:rgba(255,255,255,.92);color:#2C3A44;padding:2px 9px;border-radius:8px}
 .scape .start-bubble{background:#C8402F;color:#fff;border:none;border-radius:9px;font-size:.9rem;padding:4px 12px}
 .scape .mascot-on-path{width:84px;top:-14px}
-.cumbre{display:block;height:560px;padding:0;border-radius:0 0 16px 16px;overflow:hidden;isolation:isolate}
-.cumbre .mtn{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.cumbre .stop{position:absolute;margin:0;translate:-50% 0}
-.cumbre .node{width:66px;height:66px;border:4px solid #fff;box-shadow:0 4px 0 rgba(0,0,0,.25)}
-.cumbre .node svg{width:28px;height:28px}
-.cumbre .node.current::after{inset:-9px;border-color:#fff;opacity:.75}
-.cumbre .node.locked{background:#B9B4A8}
-.cumbre[data-cumbre="6"] .node.locked{background:#8D93A8}
-.cumbre .node-label{margin-top:7px;font-size:.95rem;background:rgba(255,255,255,.94);color:#1F2A33;padding:3px 10px;border-radius:9px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
-.cumbre .start-bubble{background:#C8231B;color:#fff;border:none;border-radius:9px;margin-bottom:10px;font-size:.9rem;padding:4px 12px}
-.cumbre .mascot-on-path{width:78px;top:-30px}
-.summit-flag{position:absolute;top:-28px;left:50%;font-size:26px;line-height:1;pointer-events:none}
 .locked-note{font-size:.88rem;color:var(--muted);padding:12px 4px 4px;text-align:center}
 
 /* nav inferior */
@@ -286,6 +310,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <script src="web/paisajes.js"></script>
 <script src="web/cumbres.js"></script>
+<script src="web/huerto.js"></script>
 <script>
 /* ---------- Dragolingüe (SVG) ---------- */
 let dragonId = 0;
@@ -440,7 +465,7 @@ function topbar() {
     <div class="stats">
       <span class="stat lives-stat" title="Vidas (se recupera una cada 15 minutos)">${ICON.heart}<span id="lives-n">${lives()}</span></span>
       <span class="stat" title="Racha: días seguidos">${ICON.fire}${S.streak}</span>
-      <span class="stat" title="Escamas (puntos)">${ICON.gem}${S.xp}</span>
+      <span class="stat" title="Flores (puntos)"><span class="hu">${huerto().svg}</span>${S.xp}</span>
     </div></header>`;
 }
 function tabbar() {
@@ -467,23 +492,24 @@ function renderHome() {
   $app.querySelector("#brand").onclick = renderWelcome;
   const ab = $app.querySelector("#about"); if (ab) ab.onclick = () => renderAbout(0);
   const sh = $app.querySelector("#share"); if (sh) sh.onclick = openShare;
+  $app.querySelectorAll("[data-hu-mas]").forEach(b => b.onclick = () => { const n = +b.dataset.huMas; if (S.huertoVisto == null) S.huertoVisto = huertoNivel(); if (n) S.xp += n; else { S.xp = 0; S.huertoVisto = 0; S.huertoElegidos = {}; } save(); renderHome(); checkHuerto(checkPortadas); });
   const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); renderHome(); };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
   $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
     const p = PORTADAS.find(x => x.id === b.dataset.portada);
-    if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} escamas. Te faltan ${p.xp - S.xp}.`); return; }
+    if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} flores. Te faltan ${p.xp - S.xp}.`); return; }
     S.portada = p.id; save(); renderHome(); toast("Imagen de inicio cambiada.");
   });
   const cur = $app.querySelector(".node.current"); if (cur && tab === "learn") setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 60);
   checkPortadas();
 }
-function scapeOf(u) { return (window.PAISAJES && PAISAJES[u]) || (window.CUMBRES && CUMBRES[u - 10]) || null; }
 function paintLives() {
   const el = document.getElementById("lives-n"); if (!el) return;
   const n = lives(); el.innerHTML = n + (n < MAX_LIVES ? `<small>${nextLifeText()}</small>` : "");
 }
 setInterval(paintLives, 1000);
+function scapeOf(u) { return (window.PAISAJES && PAISAJES[u]) || (window.CUMBRES && CUMBRES[u - 10]) || null; }
 function learnView() {
   const cur = currentLesson();
   let h = "";
@@ -516,7 +542,7 @@ function learnView() {
     });
   });
   // Solo para revisar: aparece con ?pruebas en la dirección (o si ya estaba activado)
-  if (/[?&]pruebas\b/.test(location.search) || S.unlockAll) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button></p>`;
+  if (modoPruebas()) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button></p>`;
   return h;
 }
 function vocabView() {
@@ -537,16 +563,19 @@ function profileView() {
     <div><h1 style="font-size:1.5rem">Tu progreso</h1><p style="margin:2px 0 0;color:var(--muted)">Dragolingüe te acompaña en cada lección.</p></div></div>
     <div class="profile-grid">
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
-      <div class="metric"><b>${S.xp}</b><span>escamas</span></div>
+      <div class="metric"><b>${S.xp}</b><span>flores</span></div>
       <div class="metric"><b>${lessons}</b><span>lecciones</span></div>
       <div class="metric"><b>${UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length}</b><span>palabras aprendidas</span></div>
     </div></div>
+    ${huertoPanel()}
     <div class="panel"><h2 style="font-size:1.2rem">Imagen de inicio</h2>
-      <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} escamas desbloqueas una nueva. También sale al compartir tu progreso.</p>
-      <div class="portadas">${PORTADAS.map(p => { const ok = portadaOk(p);
-        return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} escamas`)}">
+      <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} flores desbloqueas una nueva. También sale al compartir tu progreso.</p>
+      ${(() => { const card = p => { const ok = portadaOk(p);
+        return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} flores`)}">
           <img src="${p.mini}" alt="" loading="lazy">${ok ? "" : `<span class="lk"><i>${ICON.lock}</i></span>`}
-          <span class="pn">${ok ? esc(p.name) : `${p.xp} escamas`}</span></button>`; }).join("")}</div></div>
+          <span class="pn">${ok ? esc(p.name) : `${p.xp} flores`}</span></button>`; };
+        const si = PORTADAS.filter(portadaOk), no = PORTADAS.filter(p => !portadaOk(p));
+        return `<div class="portadas">${si.map(card).join("")}</div>` + (no.length ? `<details class="mas"><summary>Imágenes por desbloquear (${no.length})</summary><div class="portadas">${no.map(card).join("")}</div></details>` : ""); })()}</div>
     <div class="panel" style="display:flex;flex-direction:column;gap:12px">
       <button class="big-btn" id="share">Compartir mi progreso</button>
       <button class="big-btn secondary" id="sound">${S.sound === false ? "🔇 Sonidos desactivados" : "🔊 Sonidos activados"}</button>
@@ -554,6 +583,77 @@ function profileView() {
     </div>
     <p class="proto-note"><button class="link-btn" id="reset">Borrar el progreso</button> · <a class="link-btn" href="privacidad.html">Privacidad</a> · <a class="link-btn" href="privacidad.html#creditos">Créditos</a></p>`;
 }
+/* ---------- Tu huerto: los puntos son flores ----------
+   0–1.999: una flor nueva cada 250 (8 flores). A los 2.000, regalo: a flor de nieu.
+   Desde 2.000: un árbol con flor cada 2.000 puntos (brote, medio florido, completo).
+   Tras los 7 árboles, cada árbol nuevo lo elige el usuario. Iconos en web/huerto.js. */
+const modoPruebas = () => /[?&#]pruebas\b/.test(location.search + location.hash) || S.unlockAll;
+const FLOR_PASO = 250, ARBOL_INICIO = 2000, ARBOL_PASO = 2000;
+const huertoNivel = (p = S.xp) => p < ARBOL_INICIO ? Math.floor(p / FLOR_PASO) : 8 + Math.floor((p - ARBOL_INICIO) / ARBOL_PASO);
+const arbolDe = n => n < HUERTO.arboles.length ? n : ((S.huertoElegidos || {})[n] ?? n % HUERTO.arboles.length);
+function huerto(p = S.xp) {
+  if (p < ARBOL_INICIO) { const i = Math.min(7, Math.floor(p / FLOR_PASO)), f = HUERTO.flores[i]; return { tipo: "flor", i, item: f, svg: f.svg, falta: (i + 1) * FLOR_PASO - p }; }
+  const n = Math.floor((p - ARBOL_INICIO) / ARBOL_PASO), dentro = (p - ARBOL_INICIO) % ARBOL_PASO;
+  const fase = dentro < 667 ? 0 : dentro < 1334 ? 1 : 2, t = HUERTO.arboles[arbolDe(n)];
+  return { tipo: "arbol", n, fase, item: t, svg: t.svg[fase], falta: ARBOL_PASO - dentro };
+}
+function huertoPanel() {
+  const h = huerto(), p = S.xp, celda = (svg, ar, es, on, now, sub) =>
+    `<div class="hu-c ${on ? "" : "off"} ${now ? "now" : ""}">${svg}<b>${on ? esc(ar) : "?"}</b><small>${on ? esc(es) : sub}</small></div>`;
+  const txt = h.tipo === "flor"
+    ? `Tu flor ahora: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}). ${h.i < 7 ? `Te faltan ${h.falta} flores para la siguiente.` : `Te faltan ${h.falta} flores para un regalo muy especial.`}`
+    : `En tu huerto tienes <b>${h.n} ${h.n === 1 ? "árbol" : "árboles"}</b> y <b>${p} flores</b>. Está creciendo: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}), le faltan ${h.falta} flores.`;
+  const fl = HUERTO.flores.map((f, i) => ({ on: p >= i * FLOR_PASO, html: celda(f.svg, f.ar, f.es, p >= i * FLOR_PASO, h.tipo === "flor" && h.i === i, `${i * FLOR_PASO} flores`) }))
+    .concat({ on: p >= ARBOL_INICIO, html: celda(HUERTO.regalo.svg, HUERTO.regalo.ar, "regalo · " + HUERTO.regalo.es, p >= ARBOL_INICIO, false, `🎁 ${ARBOL_INICIO} flores`) });
+  const nArb = Math.max(HUERTO.arboles.length, h.tipo === "arbol" ? h.n + 1 : 0);
+  const ar = Array.from({ length: nArb }, (_, n) => {
+    const t = HUERTO.arboles[arbolDe(n)], desde = ARBOL_INICIO + n * ARBOL_PASO, on = p >= desde, now = h.tipo === "arbol" && h.n === n;
+    return { on, html: celda(now ? t.svg[h.fase] : t.svg[2], t.ar, now ? "creciendo" : t.es, on, now, `${desde} flores`) };
+  });
+  const ya = l => l.filter(x => x.on).map(x => x.html).join(""), falta = l => l.filter(x => !x.on).map(x => x.html).join("");
+  const nFalta = fl.filter(x => !x.on).length + ar.filter(x => !x.on).length;
+  return `<div class="panel"><h2 style="font-size:1.2rem">Tu huerto</h2><p class="huerto-txt">${txt}</p>
+    <p class="hu-sub">Flores</p><div class="huerto-grid">${ya(fl)}</div>
+    ${ar.some(x => x.on) ? `<p class="hu-sub">Árboles</p><div class="huerto-grid">${ya(ar)}</div>` : ""}
+    ${nFalta ? `<details class="mas"><summary>Lo que te falta por descubrir</summary>
+      ${falta(fl) ? `<p class="hu-sub">Flores</p><div class="huerto-grid">${falta(fl)}</div>` : ""}
+      ${falta(ar) ? `<p class="hu-sub">Árboles</p><div class="huerto-grid">${falta(ar)}</div>` : ""}</details>` : ""}
+    ${modoPruebas() ? `<p class="proto-note" style="margin-top:12px">Modo de pruebas · <button class="link-btn" data-hu-mas="250">+250 flores</button> · <button class="link-btn" data-hu-mas="2000">+2.000 flores</button> · <button class="link-btn" data-hu-mas="0">volver a 0</button></p>` : ""}</div>`;
+}
+// Aviso al descubrir una flor nueva, recibir el regalo o completar un árbol. Después llama a «next».
+function checkHuerto(next) {
+  const nv = huertoNivel(), visto = S.huertoVisto;
+  if (visto == null) { S.huertoVisto = nv; save(); return next && next(); }
+  if (nv <= visto || document.querySelector(".sheet-back")) return next && next();
+  S.huertoVisto = nv; save();
+  let tit, body, svg;
+  if (nv < 8) { const f = HUERTO.flores[nv]; tit = "¡Flor nueva!"; svg = f.svg; body = `Has descubierto <b>${esc(f.ar)}</b> (${esc(f.es)}). Ya está en tu huerto.`; }
+  else if (nv === 8) { tit = "¡Un regalo!"; svg = HUERTO.regalo.svg; body = `Por llegar a ${ARBOL_INICIO} flores te regalamos <b>${esc(HUERTO.regalo.ar)}</b> (${esc(HUERTO.regalo.es)}), la flor más rara del Pirineo. Y en tu huerto empieza a crecer tu primer árbol: <b>${esc(HUERTO.arboles[0].ar)}</b> (${esc(HUERTO.arboles[0].es)}).`; }
+  else {
+    const n = nv - 8, prev = HUERTO.arboles[arbolDe(n - 1)];
+    if (n >= HUERTO.arboles.length && (S.huertoElegidos || {})[n] == null) return elegirArbol(n, prev, next);
+    const t = HUERTO.arboles[arbolDe(n)]; tit = "¡Árbol en flor!"; svg = prev.svg[2];
+    body = `Tu <b>${esc(prev.ar)}</b> (${esc(prev.es)}) ha florecido del todo y queda plantado en tu huerto. Ahora empieza a crecer: <b>${esc(t.ar)}</b> (${esc(t.es)}).`;
+  }
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="${tit}"><h2>${tit}</h2><div class="hu-big">${svg}</div>
+    <p style="margin:8px 0 0">${body}</p><button class="big-btn" id="hu-ok" style="margin-top:14px">¡Qué bien!</button></div>`;
+  document.body.appendChild(back); sfx("win");
+  const close = () => { back.remove(); if (!L && $app.querySelector(".view")) renderHome(); next && next(); };
+  back.querySelector("#hu-ok").onclick = close; back.onclick = e => { if (e.target === back) close(); };
+}
+// Desde el octavo árbol, el usuario elige qué plantar (si cierra sin elegir, sigue el ciclo).
+function elegirArbol(n, prev, next) {
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Elige tu próximo árbol"><h2>¡Árbol en flor!</h2>
+    <p style="margin:6px 0 0">Tu <b>${esc(prev.ar)}</b> ha florecido del todo. ¿Qué quieres plantar ahora en tu huerto?</p>
+    <div class="hu-pick">${HUERTO.arboles.map((t, i) => `<button data-i="${i}">${t.svg[2]}<b style="display:block;font-family:var(--f-display);color:var(--rojo)">${esc(t.ar)}</b><small style="color:var(--muted)">${esc(t.es)}</small></button>`).join("")}</div></div>`;
+  document.body.appendChild(back); sfx("win");
+  const done = i => { S.huertoElegidos = Object.assign({}, S.huertoElegidos, { [n]: i }); save(); back.remove(); if (!L && $app.querySelector(".view")) renderHome(); toast(`Has plantado: ${HUERTO.arboles[i].ar}.`); next && next(); };
+  back.querySelectorAll("[data-i]").forEach(b => b.onclick = () => done(+b.dataset.i));
+  back.onclick = e => { if (e.target === back) done(n % HUERTO.arboles.length); };
+}
+
 /* ---------- Imágenes de portada ----------
    Cada PORTADA_PASO escamas se desbloquea una. La elegida sale en la bienvenida y, recortada en círculo, en la imagen de compartir.
    img: portada (cuadrada); circ: recorte centrado en el dragón para el círculo de compartir; mini: miniatura del perfil. */
@@ -591,12 +691,12 @@ function checkPortadas() {
 
 /* ---------- Compartir el progreso (la imagen se crea en el móvil; no se envía a ningún servidor) ---------- */
 const SHARE_TXT = {
-  es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "escama" : "escamas", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
-  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "escama" : "escamas", pal: n => n === 1 ? "parola" : "parolas", uni: u => `Unidat ${u + 1}` },
+  es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "flor" : "flores", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
+  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "flor" : "flors", pal: n => n === 1 ? "parola" : "parolas", uni: u => `Unidat ${u + 1}` },
 };
 const BOOK_SVG = '<svg viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5C4.7 19 4 18.3 4 17.5Z" fill="#2F5D7C"/><path d="M13 4h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H13Z" fill="#5C8BAA"/></svg>';
 const loadImg = src => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
-const svgImg = svg => loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" ')));
+const svgImg = svg => loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.replace(' xmlns="http://www.w3.org/2000/svg"', "").replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" ')));
 function shareUnit() {
   const c = currentLesson(); if (c) return c[0];
   let u = 0; UNITS.forEach((U, i) => { if (!U.locked) u = i; }); return u;
@@ -605,10 +705,11 @@ async function drawShare(lang) {
   const t = SHARE_TXT[lang], W = 1080, H = 1350;
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d");
   try { await Promise.all([document.fonts.load('800 100px "Baloo 2"'), document.fonts.load('800 40px "Nunito"'), document.fonts.load('700 40px "Nunito"')]); } catch (e) {}
-  const [drag, foot, gem, book] = await Promise.all([loadImg(portada().circ), svgImg(ICON.fire), svgImg(ICON.gem), svgImg(BOOK_SVG)]);
+  const [drag, foot, gem, book] = await Promise.all([loadImg(portada().circ), svgImg(ICON.fire), svgImg(huerto().svg), svgImg(BOOK_SVG)]);
   const words = UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length;
   g.fillStyle = "#FFF8E6"; g.fillRect(0, 0, W, H);
   for (let x = 0; x < W; x += 180) { g.fillStyle = "#F2B200"; g.fillRect(x, 0, 90, 120); g.fillStyle = "#C8231B"; g.fillRect(x + 90, 0, 90, 120); }
+  g.save(); g.translate(0, 40); // centra el contenido entre las franjas
   // dragón en un círculo
   const cx = W / 2, cy = 360, r = 140;
   g.save(); g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.clip();
@@ -621,13 +722,13 @@ async function drawShare(lang) {
   g.textAlign = "center"; g.fillStyle = "#1F2A33"; g.font = '800 64px "Baloo 2", sans-serif'; g.fillText(t.dias(S.streak), cx, 900);
   // dos fichas
   g.font = '800 40px "Nunito", sans-serif';
-  const chips = [[gem, `${S.xp} ${t.esc(S.xp)}`], [book, `${words} ${t.pal(words)}`]].map(([im, tx]) => ({ im, tx, w: 34 + 58 + 16 + g.measureText(tx).width + 34 }));
+  const chips = [[gem, `${S.xp} ${t.esc(S.xp)}`]].map(([im, tx]) => ({ im, tx, w: 34 + 58 + 16 + g.measureText(tx).width + 34 }));
   let x = cx - (chips.reduce((a, c) => a + c.w, 0) + 24) / 2;
   for (const c of chips) {
     g.fillStyle = "#fff"; g.strokeStyle = "#F2B200"; g.lineWidth = 4; g.beginPath(); g.roundRect(x, 950, c.w, 92, 46); g.fill(); g.stroke();
     g.drawImage(c.im, x + 34, 967, 58, 58); g.fillStyle = "#1F2A33"; g.textAlign = "left"; g.fillText(c.tx, x + 34 + 58 + 16, 1010); x += c.w + 24;
   }
-  g.textAlign = "center"; g.fillStyle = "#6B5A2E"; g.font = '700 38px "Nunito", sans-serif'; g.fillText(t.uni(shareUnit()), cx, 1100);
+  g.restore(); g.textAlign = "center";
   g.fillStyle = "#C8231B"; g.fillRect(0, H - 130, W, 130); g.fillStyle = "#fff"; g.font = '800 46px "Baloo 2", sans-serif'; g.fillText("Dragolingüe · aprende aragonés", cx, H - 50);
   return cv;
 }
@@ -864,7 +965,7 @@ function finishLesson() {
   $app.innerHTML = `<main class="finish"><div class="hero-dragon">${dragon("cheer")}</div>
     <h1>${wasPractice ? "¡Repaso completado!" : "¡Lección completada!"}</h1><p style="margin:0;color:var(--muted);font-weight:700">${esc(lessonName)} · Unidad ${L.u + 1}</p>
     <div class="finish-stats">
-      <div class="metric"><b>+${wasPractice ? 5 : xp}</b><span>escamas</span></div>
+      <div class="metric"><b>+${wasPractice ? 5 : xp}</b><span>flores</span></div>
       <div class="metric"><b>${acc}%</b><span>a la primera</span></div>
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
     </div>
@@ -872,7 +973,7 @@ function finishLesson() {
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };
-  setTimeout(checkPortadas, 900);
+  setTimeout(() => checkHuerto(checkPortadas), 900);
 }
 
 /* ---------- Sonidos (generados con el navegador, sin archivos) ---------- */
@@ -1004,6 +1105,53 @@ const FLAG_AR = (() => {
 </g></svg>`;
 })();
 function aboutLang() { return S.aboutLang === "an" ? "an" : "es"; }
+/* ---------- Música de «Sobre el aragonés» ----------
+   Se elige una canción al azar y suena en bucle mientras se está en «Sobre el aragonés».
+   Un botón la quita o la pone, y la app lo recuerda. */
+const MUSIC = [
+  { f: "somos", t: "Somos", a: "José Antonio Labordeta" },
+  { f: "pais-perdido", t: "País perdido", a: "La Ronda de Boltaña" },
+  { f: "mermelada-de-moras", t: "Mermelada de moras", a: "La Ronda de Boltaña" },
+];
+const ICON_SOUND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+const ICON_SOUND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
+const MZ = { ctx: null, gain: null, src: null, cur: null, buf: {}, want: false };
+const musicOn = () => S.music !== false;
+const musicCaption = () => (musicOn() && MZ.cur != null) ? `♪ ${MUSIC[MZ.cur].t} · ${MUSIC[MZ.cur].a} (versión marimba)` : "";
+function paintMusic() {
+  const b = document.getElementById("music"), np = document.getElementById("now-playing");
+  if (b) { const on = musicOn(); b.setAttribute("aria-pressed", on); b.innerHTML = on ? ICON_SOUND_ON : ICON_SOUND_OFF; b.title = b.ariaLabel = on ? "Quitar la música" : "Poner la música"; }
+  if (np) np.textContent = musicCaption();
+}
+async function musicStart() {
+  if (!musicOn() || !MZ.want) return;
+  if (!MZ.ctx) {
+    const C = window.AudioContext || window.webkitAudioContext; if (!C) return;
+    MZ.ctx = new C(); MZ.gain = MZ.ctx.createGain(); MZ.gain.connect(MZ.ctx.destination);
+  }
+  if (MZ.ctx.state === "suspended") MZ.ctx.resume().catch(() => {});
+  if (MZ.src) return;
+  if (MZ.cur == null) MZ.cur = Math.floor(Math.random() * MUSIC.length);
+  const m = MUSIC[MZ.cur];
+  if (!MZ.buf[m.f]) {
+    const ext = new Audio().canPlayType('audio/ogg; codecs="opus"') ? "ogg" : "mp3";
+    try { const r = await fetch(`web/musica/${m.f}.${ext}`); MZ.buf[m.f] = await MZ.ctx.decodeAudioData(await r.arrayBuffer()); }
+    catch (e) { return; }
+  }
+  if (MZ.src || !musicOn() || !MZ.want) return;
+  const s = MZ.ctx.createBufferSource(); s.buffer = MZ.buf[m.f]; s.loop = true; s.connect(MZ.gain);
+  const t = MZ.ctx.currentTime; MZ.gain.gain.cancelScheduledValues(t); MZ.gain.gain.setValueAtTime(0, t); MZ.gain.gain.linearRampToValueAtTime(0.6, t + 1.2);
+  s.start(); MZ.src = s; paintMusic();
+}
+function musicStop() { if (MZ.src) { try { MZ.src.stop(); } catch (e) {} MZ.src = null; } }
+function musicLeave() { MZ.want = false; musicStop(); }
+// Si el navegador no deja sonar sin tocar antes la pantalla, arranca al primer toque.
+document.addEventListener("pointerdown", () => { if (MZ.want && MZ.ctx && MZ.ctx.state === "suspended") MZ.ctx.resume().catch(() => {}); }, true);
+document.addEventListener("visibilitychange", () => {
+  if (!MZ.ctx) return;
+  if (document.hidden) MZ.ctx.suspend().catch(() => {}); else if (MZ.want) MZ.ctx.resume().catch(() => {});
+});
+
 function renderAbout(i, keep) {
   if (!keep || !aboutImgs.length) pickAboutImgs();
   window.scrollTo(0, 0);
@@ -1013,6 +1161,7 @@ function renderAbout(i, keep) {
   $app.innerHTML = `<main class="about">
     <div class="about-top"><button class="icon-btn" id="ab-close" aria-label="Cerrar">${ICON.close}</button>
       <div class="dots">${ABOUT.map((_, k) => `<i class="${k === i ? "on" : ""}"></i>`).join("")}</div>
+      <button class="music-btn" id="music" aria-pressed="${musicOn()}" aria-label="${musicOn() ? "Quitar la música" : "Poner la música"}" title="${musicOn() ? "Quitar la música" : "Poner la música"}">${musicOn() ? ICON_SOUND_ON : ICON_SOUND_OFF}</button>
       <div class="langs" role="group" aria-label="Idioma">
         <button class="lang" data-lang="es" aria-pressed="${aboutLang() === "es"}" title="Castellano">${FLAG_ES}</button>
         <button class="lang" data-lang="an" aria-pressed="${aboutLang() === "an"}" title="Aragonés">${FLAG_AR}</button>
@@ -1028,11 +1177,14 @@ function renderAbout(i, keep) {
       <div class="talk"><div class="mini">${dragon("happy")}</div><p lang="${an ? "an" : "es"}">${esc(T.text)}</p></div>
       ${T.src ? `<p class="src">${esc(T.src)}</p>` : ""}
     </article>
+    <p class="now-playing" id="now-playing">${musicCaption()}</p>
     <div class="about-nav">
       ${i > 0 ? `<button class="big-btn secondary" id="ab-prev">Anterior</button>` : ""}
       <button class="big-btn" id="ab-next">${last ? "¡Aprende aragonés!" : an ? "Siguient" : "Siguiente"}</button>
     </div></main>`;
-  $app.querySelector("#ab-close").onclick = () => (S.welcomed ? renderHome() : renderWelcome());
+  MZ.want = true; musicStart();
+  $app.querySelector("#music").onclick = () => { S.music = !musicOn(); save(); if (musicOn()) musicStart(); else musicStop(); paintMusic(); };
+  $app.querySelector("#ab-close").onclick = () => { musicLeave(); S.welcomed ? renderHome() : renderWelcome(); };
   $app.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => {
     if (aboutLang() === b.dataset.lang) return;
     S.aboutLang = b.dataset.lang; save();
@@ -1047,14 +1199,14 @@ function renderAbout(i, keep) {
   fl.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } };
   const p = $app.querySelector("#ab-prev"); if (p) p.onclick = () => renderAbout(i - 1, true);
   $app.querySelector("#ab-next").onclick = () => {
-    if (last) { S.welcomed = true; save(); tab = "learn"; renderHome(); } else renderAbout(i + 1, true);
+    if (last) { musicLeave(); S.welcomed = true; save(); tab = "learn"; renderHome(); } else renderAbout(i + 1, true);
   };
 }
 
 // El contenido se lee de src/content/contenido.json, el mismo archivo que usa la app de Expo.
 fetch("src/content/contenido.json", { cache: "no-cache" })
   .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(d => { adoptContent(d); if (S.welcomed) renderHome(); else renderWelcome(); })
+  .then(d => { adoptContent(d); if (S.huertoVisto == null) { S.huertoVisto = huertoNivel(); save(); } if (S.welcomed) renderHome(); else renderWelcome(); })
   .catch(() => { $app.innerHTML = '<p class="locked-note" style="padding-top:40px">No se ha podido leer el contenido de las lecciones. Comprueba la conexión y vuelve a abrir la app.</p>'; });
 
 // Permite instalarla en el móvil y usarla sin conexión.
