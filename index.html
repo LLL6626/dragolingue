@@ -701,7 +701,7 @@ async function drawShare(lang) {
   g.textAlign = "center"; g.fillStyle = "#1F2A33"; g.font = '800 64px "Baloo 2", sans-serif'; g.fillText(t.dias(S.streak), cx, 900);
   // dos fichas
   g.font = '800 40px "Nunito", sans-serif';
-  const chips = [[gem, `${S.xp} ${t.esc(S.xp)}`], [book, `${words} ${t.pal(words)}`]].map(([im, tx]) => ({ im, tx, w: 34 + 58 + 16 + g.measureText(tx).width + 34 }));
+  const chips = [[gem, `${S.xp} ${t.esc(S.xp)}`]].map(([im, tx]) => ({ im, tx, w: 34 + 58 + 16 + g.measureText(tx).width + 34 }));
   let x = cx - (chips.reduce((a, c) => a + c.w, 0) + 24) / 2;
   for (const c of chips) {
     g.fillStyle = "#fff"; g.strokeStyle = "#F2B200"; g.lineWidth = 4; g.beginPath(); g.roundRect(x, 950, c.w, 92, 46); g.fill(); g.stroke();
