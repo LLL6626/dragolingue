@@ -469,6 +469,7 @@ function renderHome() {
   $app.querySelector("#brand").onclick = renderWelcome;
   const ab = $app.querySelector("#about"); if (ab) ab.onclick = () => renderAbout(0);
   const sh = $app.querySelector("#share"); if (sh) sh.onclick = openShare;
+  $app.querySelectorAll("[data-hu-mas]").forEach(b => b.onclick = () => { const n = +b.dataset.huMas; if (n) S.xp += n; else { S.xp = 0; S.huertoVisto = 0; S.huertoElegidos = {}; } save(); renderHome(); checkHuerto(checkPortadas); });
   const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); renderHome(); };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
@@ -516,7 +517,7 @@ function learnView() {
     });
   });
   // Solo para revisar: aparece con ?pruebas en la dirección (o si ya estaba activado)
-  if (/[?&]pruebas\b/.test(location.search) || S.unlockAll) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button></p>`;
+  if (modoPruebas()) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button></p>`;
   return h;
 }
 function vocabView() {
@@ -559,6 +560,7 @@ function profileView() {
    0–1.999: una flor nueva cada 250 (8 flores). A los 2.000, regalo: a flor de nieu.
    Desde 2.000: un árbol con flor cada 2.000 puntos (brote, medio florido, completo).
    Tras los 7 árboles, cada árbol nuevo lo elige el usuario. Iconos en web/huerto.js. */
+const modoPruebas = () => /[?&#]pruebas\b/.test(location.search + location.hash) || S.unlockAll;
 const FLOR_PASO = 250, ARBOL_INICIO = 2000, ARBOL_PASO = 2000;
 const huertoNivel = (p = S.xp) => p < ARBOL_INICIO ? Math.floor(p / FLOR_PASO) : 8 + Math.floor((p - ARBOL_INICIO) / ARBOL_PASO);
 const arbolDe = n => n < HUERTO.arboles.length ? n : ((S.huertoElegidos || {})[n] ?? n % HUERTO.arboles.length);
@@ -583,7 +585,8 @@ function huertoPanel() {
   }).join("");
   return `<div class="panel"><h2 style="font-size:1.2rem">Tu huerto</h2><p class="huerto-txt">${txt}</p>
     <p class="hu-sub">Flores</p><div class="huerto-grid">${flores}</div>
-    <p class="hu-sub">Árboles</p><div class="huerto-grid">${arboles}</div></div>`;
+    <p class="hu-sub">Árboles</p><div class="huerto-grid">${arboles}</div>
+    ${modoPruebas() ? `<p class="proto-note" style="margin-top:12px">Modo de pruebas · <button class="link-btn" data-hu-mas="250">+250 flores</button> · <button class="link-btn" data-hu-mas="2000">+2.000 flores</button> · <button class="link-btn" data-hu-mas="0">volver a 0</button></p>` : ""}</div>`;
 }
 // Aviso al descubrir una flor nueva, recibir el regalo o completar un árbol. Después llama a «next».
 function checkHuerto(next) {
