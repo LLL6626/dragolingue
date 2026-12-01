@@ -251,6 +251,19 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* modal consejos */
 .sheet-back{position:fixed;inset:0;z-index:20;background:rgba(10,20,28,.45);display:flex;align-items:flex-end;justify-content:center}
+/* imágenes de portada (perfil y aviso de desbloqueo) */
+.portadas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.portada{position:relative;border:3px solid var(--line);border-radius:14px;padding:0;overflow:hidden;background:var(--surface);display:flex;flex-direction:column;text-align:center}
+.portada img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
+.portada .pn{font-size:.75rem;font-weight:800;padding:4px 2px 6px;line-height:1.15}
+.portada[aria-pressed="true"]{border-color:var(--rojo)}
+.portada[aria-pressed="true"]::after{content:"✓";position:absolute;top:6px;right:6px;width:22px;height:22px;border-radius:50%;background:var(--rojo);color:#fff;font-size:.8rem;display:grid;place-items:center}
+.portada.locked img{filter:grayscale(1) blur(3px);opacity:.55}
+.portada.locked .pn{color:var(--muted)}
+.portada .lk{position:absolute;top:0;left:0;right:0;aspect-ratio:1;display:grid;place-items:center}
+.portada .lk i{display:grid;place-items:center;background:rgba(31,42,51,.6);border-radius:50%;padding:8px}
+.portada .lk svg{width:24px;height:24px}
+.unlock-pic{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;margin:12px 0}
 .share-prev{display:block;width:100%;max-width:300px;margin:12px auto;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.15);aspect-ratio:4/5;background:#FFF8E6}
 .seg{display:flex;gap:6px;background:var(--line);padding:4px;border-radius:12px}
 .seg button{flex:1;border:none;background:none;padding:8px;border-radius:9px;font:inherit;font-weight:800;color:var(--muted);cursor:pointer}
@@ -457,7 +470,13 @@ function renderHome() {
   const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); renderHome(); };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
+  $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
+    const p = PORTADAS.find(x => x.id === b.dataset.portada);
+    if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} escamas. Te faltan ${p.xp - S.xp}.`); return; }
+    S.portada = p.id; save(); renderHome(); toast("Imagen de inicio cambiada.");
+  });
   const cur = $app.querySelector(".node.current"); if (cur && tab === "learn") setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 60);
+  checkPortadas();
 }
 function scapeOf(u) { return (window.PAISAJES && PAISAJES[u]) || (window.CUMBRES && CUMBRES[u - 10]) || null; }
 function paintLives() {
@@ -522,6 +541,12 @@ function profileView() {
       <div class="metric"><b>${lessons}</b><span>lecciones</span></div>
       <div class="metric"><b>${UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length}</b><span>palabras aprendidas</span></div>
     </div></div>
+    <div class="panel"><h2 style="font-size:1.2rem">Imagen de inicio</h2>
+      <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} escamas desbloqueas una nueva. También sale al compartir tu progreso.</p>
+      <div class="portadas">${PORTADAS.map(p => { const ok = portadaOk(p);
+        return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} escamas`)}">
+          <img src="${p.mini}" alt="" loading="lazy">${ok ? "" : `<span class="lk"><i>${ICON.lock}</i></span>`}
+          <span class="pn">${ok ? esc(p.name) : `${p.xp} escamas`}</span></button>`; }).join("")}</div></div>
     <div class="panel" style="display:flex;flex-direction:column;gap:12px">
       <button class="big-btn" id="share">Compartir mi progreso</button>
       <button class="big-btn secondary" id="sound">${S.sound === false ? "🔇 Sonidos desactivados" : "🔊 Sonidos activados"}</button>
@@ -529,6 +554,41 @@ function profileView() {
     </div>
     <p class="proto-note"><button class="link-btn" id="reset">Borrar el progreso</button> · <a class="link-btn" href="privacidad.html">Privacidad</a> · <a class="link-btn" href="privacidad.html#creditos">Créditos</a></p>`;
 }
+/* ---------- Imágenes de portada ----------
+   Cada PORTADA_PASO escamas se desbloquea una. La elegida sale en la bienvenida y, recortada en círculo, en la imagen de compartir.
+   img: portada (cuadrada); circ: recorte centrado en el dragón para el círculo de compartir; mini: miniatura del perfil. */
+const PORTADA_PASO = 500;
+const PORTADAS = [
+  { id: "inicio", name: "En el río", img: "web/img/portada.jpg", circ: "web/img/dragolingue.jpg", alt: "Dragolingüe sentado en una piedra del río, en el Pirineo" },
+  { id: "pintando", name: "Pintando", alt: "Dragolingüe pintando la bandera de Aragón entre las peñas" },
+  { id: "leyendo", name: "Leyendo", alt: "Dragolingüe leyendo un libro en un sillón, junto a la ventana" },
+  { id: "cocinando", name: "Cocinando", alt: "Dragolingüe cocinando junto al fuego del hogar" },
+  { id: "volando", name: "Volando", alt: "Dragolingüe volando entre los cortados del Pirineo" },
+].map((p, i) => Object.assign({ xp: i * PORTADA_PASO, img: `web/img/portadas/${p.id}.jpg`, circ: `web/img/portadas/${p.id}-circulo.jpg`, mini: `web/img/portadas/${p.id}-mini.jpg` }, p));
+const portadaOk = p => S.xp >= p.xp;
+function portada() { const p = PORTADAS.find(x => x.id === S.portada); return p && portadaOk(p) ? p : PORTADAS[0]; }
+// Avisa una vez cuando se desbloquea una imagen nueva (si llegan varias a la vez, enseña la última).
+function checkPortadas() {
+  const n = PORTADAS.filter(portadaOk).length, seen = S.portadasVistas || 1;
+  if (n <= seen || document.querySelector(".sheet-back")) return;
+  S.portadasVistas = n; save();
+  const p = PORTADAS[n - 1];
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Nueva imagen de portada">
+    <h2>¡Enhorabuena!</h2>
+    <p style="margin:6px 0 0">Ahora puedes elegir ${n - seen > 1 ? "nuevas imágenes" : "una nueva imagen"} de portada.</p>
+    <img class="unlock-pic" src="${p.img}" alt="${esc(p.alt)}">
+    <button class="big-btn" id="pt-use">Ponerla de portada</button>
+    <button class="big-btn secondary" id="pt-later" style="margin-top:10px">Ahora no</button>
+    <p class="proto-note" style="margin-top:12px">Puedes cambiarla cuando quieras en tu perfil.</p></div>`;
+  document.body.appendChild(back);
+  sfx("win");
+  const close = () => back.remove();
+  back.querySelector("#pt-later").onclick = close;
+  back.onclick = e => { if (e.target === back) close(); };
+  back.querySelector("#pt-use").onclick = () => { S.portada = p.id; save(); close(); if (!L && $app.querySelector(".view")) renderHome(); toast("Imagen de inicio cambiada."); };
+}
+
 /* ---------- Compartir el progreso (la imagen se crea en el móvil; no se envía a ningún servidor) ---------- */
 const SHARE_TXT = {
   es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "escama" : "escamas", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
@@ -545,7 +605,7 @@ async function drawShare(lang) {
   const t = SHARE_TXT[lang], W = 1080, H = 1350;
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d");
   try { await Promise.all([document.fonts.load('800 100px "Baloo 2"'), document.fonts.load('800 40px "Nunito"'), document.fonts.load('700 40px "Nunito"')]); } catch (e) {}
-  const [drag, foot, gem, book] = await Promise.all([loadImg("web/img/dragolingue.jpg"), svgImg(ICON.fire), svgImg(ICON.gem), svgImg(BOOK_SVG)]);
+  const [drag, foot, gem, book] = await Promise.all([loadImg(portada().circ), svgImg(ICON.fire), svgImg(ICON.gem), svgImg(BOOK_SVG)]);
   const words = UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length;
   g.fillStyle = "#FFF8E6"; g.fillRect(0, 0, W, H);
   for (let x = 0; x < W; x += 180) { g.fillStyle = "#F2B200"; g.fillRect(x, 0, 90, 120); g.fillStyle = "#C8231B"; g.fillRect(x + 90, 0, 90, 120); }
@@ -812,6 +872,7 @@ function finishLesson() {
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };
+  setTimeout(checkPortadas, 900);
 }
 
 /* ---------- Sonidos (generados con el navegador, sin archivos) ---------- */
@@ -844,7 +905,7 @@ function renderWelcome() {
   $app.innerHTML = `<main class="welcome">
     <div class="cover">
       <div class="logo-pill"><img src="web/logo.svg" alt="">Dragolingüe</div>
-      <img src="web/img/portada.jpg" alt="Dragolingüe sentado en una piedra del río, en el Pirineo">
+      <img src="${portada().img}" alt="${esc(portada().alt)}">
     </div>
     <div class="welcome-bottom">
       <div class="say"><div class="ar">¡Ola! Yo soi Dragolingüe.</div><div class="es">¡Hola! Soy Dragolingüe. ¿Qué quieres hacer?</div></div>
