@@ -102,6 +102,21 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stats{display:flex;gap:12px}
 .stat{display:flex;align-items:center;gap:4px;font-weight:800;font-variant-numeric:tabular-nums}
 .stat svg{width:22px;height:22px}
+.stat .hu svg{width:26px;height:26px}
+.huerto-txt{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.huerto-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+.hu-c{border:2px solid var(--line);border-radius:14px;padding:6px 4px 8px;text-align:center;background:var(--surface)}
+.hu-c svg{width:56px;height:56px;display:block;margin:0 auto}
+.hu-c b{display:block;font-family:var(--f-display);color:var(--rojo);font-size:.95rem;line-height:1.1}
+.hu-c small{display:block;color:var(--muted);font-size:.72rem}
+.hu-c.off svg{filter:grayscale(1) brightness(1.5);opacity:.35}
+.hu-c.off b{color:var(--muted)}
+.hu-c.now{border-color:var(--rojo);box-shadow:0 0 0 2px var(--rojo-soft)}
+.hu-sub{font-family:var(--f-display);font-size:1rem;margin:16px 0 0}
+.hu-big svg{width:120px;height:120px;display:block;margin:8px auto 0}
+.hu-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.hu-pick button{border:2px solid var(--line);border-radius:14px;background:var(--surface);padding:6px 2px;cursor:pointer;font:inherit}
+.hu-pick svg{width:52px;height:52px;display:block;margin:0 auto}
 .lives-stat{color:var(--rojo)}
 .lives-stat small{font-size:.72rem;font-weight:700;color:var(--muted);margin-left:2px}
 .hearts.free{font-size:.8rem;color:var(--accent-ink)}
@@ -273,6 +288,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 
 <script src="web/paisajes.js"></script>
+<script src="web/huerto.js"></script>
 <script>
 /* ---------- Dragolingüe (SVG) ---------- */
 let dragonId = 0;
@@ -427,7 +443,7 @@ function topbar() {
     <div class="stats">
       <span class="stat lives-stat" title="Vidas (se recupera una cada 15 minutos)">${ICON.heart}<span id="lives-n">${lives()}</span></span>
       <span class="stat" title="Racha: días seguidos">${ICON.fire}${S.streak}</span>
-      <span class="stat" title="Escamas (puntos)">${ICON.gem}${S.xp}</span>
+      <span class="stat" title="Flores (puntos)"><span class="hu">${huerto().svg}</span>${S.xp}</span>
     </div></header>`;
 }
 function tabbar() {
@@ -458,7 +474,7 @@ function renderHome() {
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
   $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
     const p = PORTADAS.find(x => x.id === b.dataset.portada);
-    if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} escamas. Te faltan ${p.xp - S.xp}.`); return; }
+    if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} flores. Te faltan ${p.xp - S.xp}.`); return; }
     S.portada = p.id; save(); renderHome(); toast("Imagen de inicio cambiada.");
   });
   const cur = $app.querySelector(".node.current"); if (cur && tab === "learn") setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 60);
@@ -521,16 +537,17 @@ function profileView() {
     <div><h1 style="font-size:1.5rem">Tu progreso</h1><p style="margin:2px 0 0;color:var(--muted)">Dragolingüe te acompaña en cada lección.</p></div></div>
     <div class="profile-grid">
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
-      <div class="metric"><b>${S.xp}</b><span>escamas</span></div>
+      <div class="metric"><b>${S.xp}</b><span>flores</span></div>
       <div class="metric"><b>${lessons}</b><span>lecciones</span></div>
       <div class="metric"><b>${UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length}</b><span>palabras aprendidas</span></div>
     </div></div>
+    ${huertoPanel()}
     <div class="panel"><h2 style="font-size:1.2rem">Imagen de inicio</h2>
-      <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} escamas desbloqueas una nueva. También sale al compartir tu progreso.</p>
+      <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} flores desbloqueas una nueva. También sale al compartir tu progreso.</p>
       <div class="portadas">${PORTADAS.map(p => { const ok = portadaOk(p);
-        return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} escamas`)}">
+        return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} flores`)}">
           <img src="${p.mini}" alt="" loading="lazy">${ok ? "" : `<span class="lk"><i>${ICON.lock}</i></span>`}
-          <span class="pn">${ok ? esc(p.name) : `${p.xp} escamas`}</span></button>`; }).join("")}</div></div>
+          <span class="pn">${ok ? esc(p.name) : `${p.xp} flores`}</span></button>`; }).join("")}</div></div>
     <div class="panel" style="display:flex;flex-direction:column;gap:12px">
       <button class="big-btn" id="share">Compartir mi progreso</button>
       <button class="big-btn secondary" id="sound">${S.sound === false ? "🔇 Sonidos desactivados" : "🔊 Sonidos activados"}</button>
@@ -538,6 +555,70 @@ function profileView() {
     </div>
     <p class="proto-note"><button class="link-btn" id="reset">Borrar el progreso</button> · <a class="link-btn" href="privacidad.html">Privacidad</a> · <a class="link-btn" href="privacidad.html#creditos">Créditos</a></p>`;
 }
+/* ---------- Tu huerto: los puntos son flores ----------
+   0–1.999: una flor nueva cada 250 (8 flores). A los 2.000, regalo: a flor de nieu.
+   Desde 2.000: un árbol con flor cada 2.000 puntos (brote, medio florido, completo).
+   Tras los 7 árboles, cada árbol nuevo lo elige el usuario. Iconos en web/huerto.js. */
+const FLOR_PASO = 250, ARBOL_INICIO = 2000, ARBOL_PASO = 2000;
+const huertoNivel = (p = S.xp) => p < ARBOL_INICIO ? Math.floor(p / FLOR_PASO) : 8 + Math.floor((p - ARBOL_INICIO) / ARBOL_PASO);
+const arbolDe = n => n < HUERTO.arboles.length ? n : ((S.huertoElegidos || {})[n] ?? n % HUERTO.arboles.length);
+function huerto(p = S.xp) {
+  if (p < ARBOL_INICIO) { const i = Math.min(7, Math.floor(p / FLOR_PASO)), f = HUERTO.flores[i]; return { tipo: "flor", i, item: f, svg: f.svg, falta: (i + 1) * FLOR_PASO - p }; }
+  const n = Math.floor((p - ARBOL_INICIO) / ARBOL_PASO), dentro = (p - ARBOL_INICIO) % ARBOL_PASO;
+  const fase = dentro < 667 ? 0 : dentro < 1334 ? 1 : 2, t = HUERTO.arboles[arbolDe(n)];
+  return { tipo: "arbol", n, fase, item: t, svg: t.svg[fase], falta: ARBOL_PASO - dentro };
+}
+function huertoPanel() {
+  const h = huerto(), p = S.xp, celda = (svg, ar, es, on, now, sub) =>
+    `<div class="hu-c ${on ? "" : "off"} ${now ? "now" : ""}">${svg}<b>${on ? esc(ar) : "?"}</b><small>${on ? esc(es) : sub}</small></div>`;
+  const txt = h.tipo === "flor"
+    ? `Tu flor ahora: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}). ${h.i < 7 ? `Te faltan ${h.falta} flores para la siguiente.` : `Te faltan ${h.falta} flores para un regalo muy especial.`}`
+    : `En tu huerto tienes <b>${h.n} ${h.n === 1 ? "árbol" : "árboles"}</b> y <b>${p} flores</b>. Está creciendo: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}), le faltan ${h.falta} flores.`;
+  const flores = HUERTO.flores.map((f, i) => celda(f.svg, f.ar, f.es, p >= i * FLOR_PASO, h.tipo === "flor" && h.i === i, `${i * FLOR_PASO} flores`)).join("")
+    + celda(HUERTO.regalo.svg, HUERTO.regalo.ar, "regalo · " + HUERTO.regalo.es, p >= ARBOL_INICIO, false, `🎁 ${ARBOL_INICIO} flores`);
+  const nArb = Math.max(HUERTO.arboles.length, h.tipo === "arbol" ? h.n + 1 : 0);
+  const arboles = Array.from({ length: nArb }, (_, n) => {
+    const t = HUERTO.arboles[arbolDe(n)], desde = ARBOL_INICIO + n * ARBOL_PASO, on = p >= desde, now = h.tipo === "arbol" && h.n === n;
+    return celda(now ? t.svg[h.fase] : t.svg[2], t.ar, now ? "creciendo" : t.es, on, now, `${desde} flores`);
+  }).join("");
+  return `<div class="panel"><h2 style="font-size:1.2rem">Tu huerto</h2><p class="huerto-txt">${txt}</p>
+    <p class="hu-sub">Flores</p><div class="huerto-grid">${flores}</div>
+    <p class="hu-sub">Árboles</p><div class="huerto-grid">${arboles}</div></div>`;
+}
+// Aviso al descubrir una flor nueva, recibir el regalo o completar un árbol. Después llama a «next».
+function checkHuerto(next) {
+  const nv = huertoNivel(), visto = S.huertoVisto;
+  if (visto == null) { S.huertoVisto = nv; save(); return next && next(); }
+  if (nv <= visto || document.querySelector(".sheet-back")) return next && next();
+  S.huertoVisto = nv; save();
+  let tit, body, svg;
+  if (nv < 8) { const f = HUERTO.flores[nv]; tit = "¡Flor nueva!"; svg = f.svg; body = `Has descubierto <b>${esc(f.ar)}</b> (${esc(f.es)}). Ya está en tu huerto.`; }
+  else if (nv === 8) { tit = "¡Un regalo!"; svg = HUERTO.regalo.svg; body = `Por llegar a ${ARBOL_INICIO} flores te regalamos <b>${esc(HUERTO.regalo.ar)}</b> (${esc(HUERTO.regalo.es)}), la flor más rara del Pirineo. Y en tu huerto empieza a crecer tu primer árbol: <b>${esc(HUERTO.arboles[0].ar)}</b> (${esc(HUERTO.arboles[0].es)}).`; }
+  else {
+    const n = nv - 8, prev = HUERTO.arboles[arbolDe(n - 1)];
+    if (n >= HUERTO.arboles.length && (S.huertoElegidos || {})[n] == null) return elegirArbol(n, prev, next);
+    const t = HUERTO.arboles[arbolDe(n)]; tit = "¡Árbol en flor!"; svg = prev.svg[2];
+    body = `Tu <b>${esc(prev.ar)}</b> (${esc(prev.es)}) ha florecido del todo y queda plantado en tu huerto. Ahora empieza a crecer: <b>${esc(t.ar)}</b> (${esc(t.es)}).`;
+  }
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="${tit}"><h2>${tit}</h2><div class="hu-big">${svg}</div>
+    <p style="margin:8px 0 0">${body}</p><button class="big-btn" id="hu-ok" style="margin-top:14px">¡Qué bien!</button></div>`;
+  document.body.appendChild(back); sfx("win");
+  const close = () => { back.remove(); if (!L && $app.querySelector(".view")) renderHome(); next && next(); };
+  back.querySelector("#hu-ok").onclick = close; back.onclick = e => { if (e.target === back) close(); };
+}
+// Desde el octavo árbol, el usuario elige qué plantar (si cierra sin elegir, sigue el ciclo).
+function elegirArbol(n, prev, next) {
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Elige tu próximo árbol"><h2>¡Árbol en flor!</h2>
+    <p style="margin:6px 0 0">Tu <b>${esc(prev.ar)}</b> ha florecido del todo. ¿Qué quieres plantar ahora en tu huerto?</p>
+    <div class="hu-pick">${HUERTO.arboles.map((t, i) => `<button data-i="${i}">${t.svg[2]}<b style="display:block;font-family:var(--f-display);color:var(--rojo)">${esc(t.ar)}</b><small style="color:var(--muted)">${esc(t.es)}</small></button>`).join("")}</div></div>`;
+  document.body.appendChild(back); sfx("win");
+  const done = i => { S.huertoElegidos = Object.assign({}, S.huertoElegidos, { [n]: i }); save(); back.remove(); if (!L && $app.querySelector(".view")) renderHome(); toast(`Has plantado: ${HUERTO.arboles[i].ar}.`); next && next(); };
+  back.querySelectorAll("[data-i]").forEach(b => b.onclick = () => done(+b.dataset.i));
+  back.onclick = e => { if (e.target === back) done(n % HUERTO.arboles.length); };
+}
+
 /* ---------- Imágenes de portada ----------
    Cada PORTADA_PASO escamas se desbloquea una. La elegida sale en la bienvenida y, recortada en círculo, en la imagen de compartir.
    img: portada (cuadrada); circ: recorte centrado en el dragón para el círculo de compartir; mini: miniatura del perfil. */
@@ -575,12 +656,12 @@ function checkPortadas() {
 
 /* ---------- Compartir el progreso (la imagen se crea en el móvil; no se envía a ningún servidor) ---------- */
 const SHARE_TXT = {
-  es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "escama" : "escamas", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
-  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "escama" : "escamas", pal: n => n === 1 ? "parola" : "parolas", uni: u => `Unidat ${u + 1}` },
+  es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "flor" : "flores", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
+  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "flor" : "flors", pal: n => n === 1 ? "parola" : "parolas", uni: u => `Unidat ${u + 1}` },
 };
 const BOOK_SVG = '<svg viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5C4.7 19 4 18.3 4 17.5Z" fill="#2F5D7C"/><path d="M13 4h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H13Z" fill="#5C8BAA"/></svg>';
 const loadImg = src => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
-const svgImg = svg => loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" ')));
+const svgImg = svg => loadImg("data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg.replace(' xmlns="http://www.w3.org/2000/svg"', "").replace("<svg ", '<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" ')));
 function shareUnit() {
   const c = currentLesson(); if (c) return c[0];
   let u = 0; UNITS.forEach((U, i) => { if (!U.locked) u = i; }); return u;
@@ -589,7 +670,7 @@ async function drawShare(lang) {
   const t = SHARE_TXT[lang], W = 1080, H = 1350;
   const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const g = cv.getContext("2d");
   try { await Promise.all([document.fonts.load('800 100px "Baloo 2"'), document.fonts.load('800 40px "Nunito"'), document.fonts.load('700 40px "Nunito"')]); } catch (e) {}
-  const [drag, foot, gem, book] = await Promise.all([loadImg(portada().circ), svgImg(ICON.fire), svgImg(ICON.gem), svgImg(BOOK_SVG)]);
+  const [drag, foot, gem, book] = await Promise.all([loadImg(portada().circ), svgImg(ICON.fire), svgImg(huerto().svg), svgImg(BOOK_SVG)]);
   const words = UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length;
   g.fillStyle = "#FFF8E6"; g.fillRect(0, 0, W, H);
   for (let x = 0; x < W; x += 180) { g.fillStyle = "#F2B200"; g.fillRect(x, 0, 90, 120); g.fillStyle = "#C8231B"; g.fillRect(x + 90, 0, 90, 120); }
@@ -848,7 +929,7 @@ function finishLesson() {
   $app.innerHTML = `<main class="finish"><div class="hero-dragon">${dragon("cheer")}</div>
     <h1>${wasPractice ? "¡Repaso completado!" : "¡Lección completada!"}</h1><p style="margin:0;color:var(--muted);font-weight:700">${esc(lessonName)} · Unidad ${L.u + 1}</p>
     <div class="finish-stats">
-      <div class="metric"><b>+${wasPractice ? 5 : xp}</b><span>escamas</span></div>
+      <div class="metric"><b>+${wasPractice ? 5 : xp}</b><span>flores</span></div>
       <div class="metric"><b>${acc}%</b><span>a la primera</span></div>
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
     </div>
@@ -856,7 +937,7 @@ function finishLesson() {
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };
-  setTimeout(checkPortadas, 900);
+  setTimeout(() => checkHuerto(checkPortadas), 900);
 }
 
 /* ---------- Sonidos (generados con el navegador, sin archivos) ---------- */
