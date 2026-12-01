@@ -113,6 +113,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hu-c.off b{color:var(--muted)}
 .hu-c.now{border-color:var(--rojo);box-shadow:0 0 0 2px var(--rojo-soft)}
 .hu-sub{font-family:var(--f-display);font-size:1rem;margin:16px 0 0}
+details.mas{margin-top:12px;border-top:2px dashed var(--line);padding-top:10px}
+details.mas summary{cursor:pointer;list-style:none;font-weight:800;color:var(--muted);display:flex;align-items:center;gap:6px}
+details.mas summary::-webkit-details-marker{display:none}
+details.mas summary::before{content:"";width:9px;height:9px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s}
+details.mas[open] summary::before{transform:rotate(225deg) translate(-2px,0)}
 .hu-big svg{width:120px;height:120px;display:block;margin:8px auto 0}
 .hu-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
 .hu-pick button{border:2px solid var(--line);border-radius:14px;background:var(--surface);padding:6px 2px;cursor:pointer;font:inherit}
@@ -545,10 +550,12 @@ function profileView() {
     ${huertoPanel()}
     <div class="panel"><h2 style="font-size:1.2rem">Imagen de inicio</h2>
       <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} flores desbloqueas una nueva. También sale al compartir tu progreso.</p>
-      <div class="portadas">${PORTADAS.map(p => { const ok = portadaOk(p);
+      ${(() => { const card = p => { const ok = portadaOk(p);
         return `<button class="portada ${ok ? "" : "locked"}" data-portada="${p.id}" aria-pressed="${ok && portada().id === p.id}" aria-label="${esc(ok ? p.name : `${p.name}: se desbloquea con ${p.xp} flores`)}">
           <img src="${p.mini}" alt="" loading="lazy">${ok ? "" : `<span class="lk"><i>${ICON.lock}</i></span>`}
-          <span class="pn">${ok ? esc(p.name) : `${p.xp} flores`}</span></button>`; }).join("")}</div></div>
+          <span class="pn">${ok ? esc(p.name) : `${p.xp} flores`}</span></button>`; };
+        const si = PORTADAS.filter(portadaOk), no = PORTADAS.filter(p => !portadaOk(p));
+        return `<div class="portadas">${si.map(card).join("")}</div>` + (no.length ? `<details class="mas"><summary>Imágenes por desbloquear (${no.length})</summary><div class="portadas">${no.map(card).join("")}</div></details>` : ""); })()}</div>
     <div class="panel" style="display:flex;flex-direction:column;gap:12px">
       <button class="big-btn" id="share">Compartir mi progreso</button>
       <button class="big-btn secondary" id="sound">${S.sound === false ? "🔇 Sonidos desactivados" : "🔊 Sonidos activados"}</button>
@@ -576,16 +583,21 @@ function huertoPanel() {
   const txt = h.tipo === "flor"
     ? `Tu flor ahora: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}). ${h.i < 7 ? `Te faltan ${h.falta} flores para la siguiente.` : `Te faltan ${h.falta} flores para un regalo muy especial.`}`
     : `En tu huerto tienes <b>${h.n} ${h.n === 1 ? "árbol" : "árboles"}</b> y <b>${p} flores</b>. Está creciendo: <b>${esc(h.item.ar)}</b> (${esc(h.item.es)}), le faltan ${h.falta} flores.`;
-  const flores = HUERTO.flores.map((f, i) => celda(f.svg, f.ar, f.es, p >= i * FLOR_PASO, h.tipo === "flor" && h.i === i, `${i * FLOR_PASO} flores`)).join("")
-    + celda(HUERTO.regalo.svg, HUERTO.regalo.ar, "regalo · " + HUERTO.regalo.es, p >= ARBOL_INICIO, false, `🎁 ${ARBOL_INICIO} flores`);
+  const fl = HUERTO.flores.map((f, i) => ({ on: p >= i * FLOR_PASO, html: celda(f.svg, f.ar, f.es, p >= i * FLOR_PASO, h.tipo === "flor" && h.i === i, `${i * FLOR_PASO} flores`) }))
+    .concat({ on: p >= ARBOL_INICIO, html: celda(HUERTO.regalo.svg, HUERTO.regalo.ar, "regalo · " + HUERTO.regalo.es, p >= ARBOL_INICIO, false, `🎁 ${ARBOL_INICIO} flores`) });
   const nArb = Math.max(HUERTO.arboles.length, h.tipo === "arbol" ? h.n + 1 : 0);
-  const arboles = Array.from({ length: nArb }, (_, n) => {
+  const ar = Array.from({ length: nArb }, (_, n) => {
     const t = HUERTO.arboles[arbolDe(n)], desde = ARBOL_INICIO + n * ARBOL_PASO, on = p >= desde, now = h.tipo === "arbol" && h.n === n;
-    return celda(now ? t.svg[h.fase] : t.svg[2], t.ar, now ? "creciendo" : t.es, on, now, `${desde} flores`);
-  }).join("");
+    return { on, html: celda(now ? t.svg[h.fase] : t.svg[2], t.ar, now ? "creciendo" : t.es, on, now, `${desde} flores`) };
+  });
+  const ya = l => l.filter(x => x.on).map(x => x.html).join(""), falta = l => l.filter(x => !x.on).map(x => x.html).join("");
+  const nFalta = fl.filter(x => !x.on).length + ar.filter(x => !x.on).length;
   return `<div class="panel"><h2 style="font-size:1.2rem">Tu huerto</h2><p class="huerto-txt">${txt}</p>
-    <p class="hu-sub">Flores</p><div class="huerto-grid">${flores}</div>
-    <p class="hu-sub">Árboles</p><div class="huerto-grid">${arboles}</div>
+    <p class="hu-sub">Flores</p><div class="huerto-grid">${ya(fl)}</div>
+    ${ar.some(x => x.on) ? `<p class="hu-sub">Árboles</p><div class="huerto-grid">${ya(ar)}</div>` : ""}
+    ${nFalta ? `<details class="mas"><summary>Lo que te falta por descubrir</summary>
+      ${falta(fl) ? `<p class="hu-sub">Flores</p><div class="huerto-grid">${falta(fl)}</div>` : ""}
+      ${falta(ar) ? `<p class="hu-sub">Árboles</p><div class="huerto-grid">${falta(ar)}</div>` : ""}</details>` : ""}
     ${modoPruebas() ? `<p class="proto-note" style="margin-top:12px">Modo de pruebas · <button class="link-btn" data-hu-mas="250">+250 flores</button> · <button class="link-btn" data-hu-mas="2000">+2.000 flores</button> · <button class="link-btn" data-hu-mas="0">volver a 0</button></p>` : ""}</div>`;
 }
 // Aviso al descubrir una flor nueva, recibir el regalo o completar un árbol. Después llama a «next».
