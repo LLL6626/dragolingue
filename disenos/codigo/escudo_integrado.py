@@ -1,6 +1,7 @@
 """Uso: inpaint(img, caja_del_escudo_viejo) y luego blend(img, centro_x, arriba, alto, ...).
-Valores usados (01/12/2026): pintando.jpg grande blend(395, 522, 84, opacity=.96, blur=1.1, desat=.15, contrast=.95, mix=.1, shade=.6, wave=3, wave_len=300);
-pañuelos blend(..., opacity=.85, mix=.2-.22, shade=1).
+Valores aprobados (01/12/2026, «término medio»: ni parche nítido ni difuminado):
+  bandera de pintando.jpg grande: blend(395, 522, 84, opacity=.98, blur=.7, desat=.08, contrast=.97, mix=.05, shade=.4, wave=3, wave_len=300)
+  pañuelos: blend(..., opacity=.94, blur=.5 (.3 si mide < 20 px), desat=.12, contrast=.92, mix=.11, shade=.7)
 
 Pone el escudo guardado sobre una imagen de forma integrada (no como parche).
 
