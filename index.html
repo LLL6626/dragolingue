@@ -274,7 +274,8 @@ details.mas[open] summary::before{transform:rotate(225deg) translate(-2px,0)}
 .finish-stats .metric{flex:1}
 
 /* modal consejos */
-.sheet-back{position:fixed;inset:0;z-index:20;background:rgba(10,20,28,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet-back{position:fixed;inset:0;z-index:20;background:rgba(10,20,28,.45);display:flex;align-items:flex-end;justify-content:center;overscroll-behavior:contain;touch-action:none}
+.sheet-back .sheet{touch-action:pan-y;overscroll-behavior:contain}
 /* imágenes de portada (perfil y aviso de desbloqueo) */
 .portadas{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .portada{position:relative;border:3px solid var(--line);border-radius:14px;padding:0;overflow:hidden;background:var(--surface);display:flex;flex-direction:column;text-align:center}
@@ -493,7 +494,7 @@ function renderHome() {
   const ab = $app.querySelector("#about"); if (ab) ab.onclick = () => renderAbout(0);
   const sh = $app.querySelector("#share"); if (sh) sh.onclick = openShare;
   $app.querySelectorAll("[data-hu-mas]").forEach(b => b.onclick = () => { const n = +b.dataset.huMas; if (S.huertoVisto == null) S.huertoVisto = huertoNivel(); if (n) S.xp += n; else { S.xp = 0; S.huertoVisto = 0; S.huertoElegidos = {}; } save(); renderHome(); checkHuerto(checkPortadas); });
-  const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); renderHome(); };
+  const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); else musicStop(); sd.textContent = S.sound ? "🔊 Sonidos activados" : "🔇 Sonidos desactivados"; };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
   $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
@@ -1116,7 +1117,14 @@ const MUSIC = [
 const ICON_SOUND_ON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
 const ICON_SOUND_OFF = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M17 9l5 6M22 9l-5 6"/></svg>';
 const MZ = { ctx: null, gain: null, src: null, cur: null, buf: {}, want: false };
-const musicOn = () => S.music !== false;
+/* Con una ventana abierta, la pantalla de detrás no se mueve */
+let bloqueoY = null;
+new MutationObserver(() => {
+  const abierta = !!document.querySelector(".sheet-back"), bs = document.body.style;
+  if (abierta && bloqueoY == null) { bloqueoY = scrollY; bs.position = "fixed"; bs.top = -bloqueoY + "px"; bs.left = bs.right = "0"; }
+  else if (!abierta && bloqueoY != null) { bs.position = bs.top = bs.left = bs.right = ""; scrollTo(0, bloqueoY); bloqueoY = null; }
+}).observe(document.body, { childList: true });
+const musicOn = () => S.sound !== false && S.music !== false;
 const musicCaption = () => (musicOn() && MZ.cur != null) ? `♪ ${MUSIC[MZ.cur].t} · ${MUSIC[MZ.cur].a} (versión marimba)` : "";
 function paintMusic() {
   const b = document.getElementById("music"), np = document.getElementById("now-playing");
@@ -1183,7 +1191,7 @@ function renderAbout(i, keep) {
       <button class="big-btn" id="ab-next">${last ? "¡Aprende aragonés!" : an ? "Siguient" : "Siguiente"}</button>
     </div></main>`;
   MZ.want = true; musicStart();
-  $app.querySelector("#music").onclick = () => { S.music = !musicOn(); save(); if (musicOn()) musicStart(); else musicStop(); paintMusic(); };
+  $app.querySelector("#music").onclick = () => { if (S.sound === false) { toast("Los sonidos están desactivados en tu perfil."); return; } S.music = !musicOn(); save(); if (musicOn()) musicStart(); else musicStop(); paintMusic(); };
   $app.querySelector("#ab-close").onclick = () => { musicLeave(); S.welcomed ? renderHome() : renderWelcome(); };
   $app.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => {
     if (aboutLang() === b.dataset.lang) return;
