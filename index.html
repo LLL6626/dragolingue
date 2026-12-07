@@ -144,6 +144,11 @@ details.mas[open] summary::before{transform:rotate(225deg) translate(-2px,0)}
 .tip-btn{flex:none;border:2px solid rgba(255,255,255,.7);background:transparent;color:inherit;border-radius:12px;padding:8px 10px;font-weight:800;font-size:.85rem;display:flex;gap:6px;align-items:center}
 .path{position:relative;display:flex;flex-direction:column;align-items:center;gap:30px;padding-block:28px 20px}
 .stop{position:relative;display:flex;flex-direction:column;align-items:center}
+.x-badge{position:absolute;top:-8px;right:-14px;z-index:2;background:var(--oro);color:#5A3B00;border:3px solid var(--surface);border-radius:99px;padding:1px 8px;font-weight:800;font-size:.95rem;line-height:1.3;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.premio-ok{margin:0;background:var(--oro-soft);color:var(--ink);border-radius:12px;padding:8px 14px;font-weight:800;text-align:center}
+.racha-big{display:flex;align-items:center;justify-content:center;gap:10px;margin:8px 0 0}
+.racha-big svg{width:84px;height:84px}
+.racha-big b{font-family:"Baloo 2",sans-serif;font-size:3.6rem;line-height:1;color:var(--rojo)}
 .stop.has-bubble{margin-top:34px}
 .node{width:72px;height:66px;border-radius:50%;border:none;position:relative;display:grid;place-items:center;
   background:var(--locked);box-shadow:0 7px 0 rgba(0,0,0,.18);transition:transform .1s}
@@ -496,6 +501,7 @@ function renderHome() {
   $app.querySelectorAll("[data-hu-mas]").forEach(b => b.onclick = () => { const n = +b.dataset.huMas; if (S.huertoVisto == null) S.huertoVisto = huertoNivel(); if (n) S.xp += n; else { S.xp = 0; S.huertoVisto = 0; S.huertoElegidos = {}; } save(); renderHome(); checkHuerto(checkPortadas); });
   const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); else musicStop(); sd.textContent = S.sound ? "🔊 Sonidos activados" : "🔇 Sonidos desactivados"; };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
+  const rt = $app.querySelector("#racha-test"); if (rt) rt.onclick = () => { let d = S.streak + 1; while (!premioRacha(d)) d++; S.streak = d - 1; S.lastDay = new Date(Date.now() - 864e5).toISOString().slice(0, 10); save(); renderHome(); toast(`Racha: ${S.streak} días. Haz una lección para llegar a ${d} (×${premioRacha(d)}).`); };
   const rs = $app.querySelector("#reset"); if (rs) rs.onclick = () => { S = { done: {}, xp: 0, streak: 0, lastDay: null, unlockAll: false, sound: S.sound, welcomed: true }; save(); tab = "learn"; renderHome(); toast("Progreso borrado."); };
   $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
     const p = PORTADAS.find(x => x.id === b.dataset.portada);
@@ -534,7 +540,7 @@ function learnView() {
         const icon = L.review ? ICON.repaso : done ? ICON.check : open ? ICON.star : ICON.lock;
         h += `<div class="stop ${isCur && l > 0 && !peak ? "has-bubble" : ""}" style="${peak ? "" : `transform:translateX(${off}px)`}">
           ${isCur ? `<span class="start-bubble">Empezar</span>` : ""}
-          <button class="node ${cls}" data-lesson="${u}-${l}" aria-label="${esc(L.name)}">${icon}</button>
+          <button class="node ${cls}" data-lesson="${u}-${l}" aria-label="${esc(L.name)}">${icon}${isCur && S.premio ? `<span class="x-badge" aria-label="Premio: vale ×${S.premio.x}">×${S.premio.x}</span>` : ""}</button>
           <span class="node-label">${esc(L.name)}</span>
           ${isCur ? `<div class="mascot-on-path" style="${off > 0 ? "right:110%" : "left:110%"};top:-20px">${dragon("happy")}</div>` : ""}
         </div>`;
@@ -543,7 +549,7 @@ function learnView() {
     });
   });
   // Solo para revisar: aparece con ?pruebas en la dirección (o si ya estaba activado)
-  if (modoPruebas()) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button></p>`;
+  if (modoPruebas()) h += `<p class="proto-note">Modo de pruebas · <button class="link-btn" id="unlock">${S.unlockAll ? "Volver al orden normal" : "Desbloquear todas las lecciones"}</button> · <button class="link-btn" id="racha-test">Racha a un día del próximo premio</button></p>`;
   return h;
 }
 function vocabView() {
@@ -642,6 +648,29 @@ function checkHuerto(next) {
   document.body.appendChild(back); sfx("win");
   const close = () => { back.remove(); if (!L && $app.querySelector(".view")) renderHome(); next && next(); };
   back.querySelector("#hu-ok").onclick = close; back.onclick = e => { if (e.target === back) close(); };
+}
+/* ---------- Premio a la constancia (racha) ----------
+   Días acabados en 5 (hasta 95): ×2. Decenas: 10 → ×2, 20 → ×3, 30 → ×3, 40 → ×4 … 90 → ×9.
+   Desde 100 días: solo cada 10 días, ×10. El premio se aplica a la siguiente lección y no caduca. */
+function premioRacha(d) {
+  if (d < 5 || d % 5) return 0;
+  if (d >= 100) return d % 10 ? 0 : 10;
+  if (d % 10) return 2;
+  return d === 10 ? 2 : d === 20 ? 3 : d / 10;
+}
+const vecesTxt = x => ({ 2: "el doble", 3: "el triple", 4: "el cuádruple" })[x] || `${x} veces más`;
+function checkRacha(next) {
+  const p = S.premio;
+  if (!p || p.visto || document.querySelector(".sheet-back")) return next && next();
+  p.visto = true; save();
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Premio a la constancia"><h2>¡${p.dias} días seguidos!</h2>
+    <div class="racha-big">${ICON.fire}<b>×${p.x}</b></div>
+    <p style="margin:8px 0 0">Premio a la constancia: tu próxima lección vale <b>${vecesTxt(p.x)}</b> de flores.</p>
+    <button class="big-btn" id="ra-ok" style="margin-top:14px">¡A por ella!</button></div>`;
+  document.body.appendChild(back); sfx("win");
+  const close = () => { back.remove(); if (!L && $app.querySelector(".view")) renderHome(); next && next(); };
+  back.querySelector("#ra-ok").onclick = close; back.onclick = e => { if (e.target === back) close(); };
 }
 // Desde el octavo árbol, el usuario elige qué plantar (si cierra sin elegir, sigue el ciclo).
 function elegirArbol(n, prev, next) {
@@ -949,16 +978,20 @@ function resolve(ok, correct, note) {
 function finishLesson() {
   const first = !isDone(L.u, L.l);
   const acc = Math.round(L.firstTry / L.total * 100);
-  const xp = 10 + (acc === 100 ? 5 : 0);
+  const esRepaso = !L.practice && UNITS[L.u].lessons[L.l].review;
+  const xp = 10 + (acc === 100 ? 5 : 0) + (esRepaso ? 5 : 0);
   sfx("win");
   const wasFree = L.free, wasPractice = L.practice, before = lives();
   if (!wasPractice) S.done[lk(L.u, L.l)] = true;
-  S.xp += wasPractice ? 5 : xp;
+  const base = wasPractice ? 5 : xp, mult = S.premio ? S.premio.x : 1, ganado = base * mult;
+  delete S.premio;
+  S.xp += ganado;
   if (wasFree) refillLives();
   const t = today();
   if (S.lastDay !== t) {
     const y = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
     S.streak = S.lastDay === y ? S.streak + 1 : 1; S.lastDay = t;
+    const x = premioRacha(S.streak); if (x) S.premio = { x, dias: S.streak };
   }
   save();
   const lessonName = wasPractice ? "Repaso libre" : UNITS[L.u].lessons[L.l].name;
@@ -966,15 +999,16 @@ function finishLesson() {
   $app.innerHTML = `<main class="finish"><div class="hero-dragon">${dragon("cheer")}</div>
     <h1>${wasPractice ? "¡Repaso completado!" : "¡Lección completada!"}</h1><p style="margin:0;color:var(--muted);font-weight:700">${esc(lessonName)} · Unidad ${L.u + 1}</p>
     <div class="finish-stats">
-      <div class="metric"><b>+${wasPractice ? 5 : xp}</b><span>flores</span></div>
+      <div class="metric"><b>+${ganado}</b><span>flores</span></div>
       <div class="metric"><b>${acc}%</b><span>a la primera</span></div>
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
     </div>
+    ${mult > 1 ? `<p class="premio-ok">Premio a la constancia: ${base} × ${mult} = ${ganado} flores</p>` : ""}
     <p style="margin:0">${wasFree ? (before < MAX_LIVES ? `¡Vidas recuperadas! Vuelves a tener ${MAX_LIVES} ${ICON.heart.replace('<svg', '<svg width="18" height="18" style="vertical-align:-3px;color:var(--rojo)"')}` : "Repaso hecho. ¡Muito bien!") : first ? "Dragolingüe ha guardado tu progreso." : "Repaso hecho. ¡Muito bien!"}</p></main>
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };
-  setTimeout(() => checkHuerto(checkPortadas), 900);
+  setTimeout(() => checkRacha(() => checkHuerto(checkPortadas)), 900);
 }
 
 /* ---------- Sonidos (generados con el navegador, sin archivos) ---------- */
