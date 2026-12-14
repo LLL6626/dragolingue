@@ -38,7 +38,7 @@ export default function LessonScreen({ unit, lesson, progress, onLoseLife, onMis
   // En los repasos los fallos no cuestan vidas.
   const lives = review ? null : progress.lives;
 
-  const praise = () => content.felicitaciones[Math.floor(Math.random() * content.felicitaciones.length)] ?? '¡Muito bien!';
+  const praise = () => content.felicitaciones[Math.floor(Math.random() * content.felicitaciones.length)] ?? '¡Muit bien!';
 
   const resolve = (ok: boolean) => {
     if (ok) {
