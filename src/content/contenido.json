@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -222,16 +222,12 @@
                   "muy bien"
                 ],
                 [
+                  "ola",
+                  "hola"
+                ],
+                [
                   "gracias",
                   "gracias"
-                ],
-                [
-                  "adiós",
-                  "adiós"
-                ],
-                [
-                  "sí",
-                  "sí"
                 ]
               ]
             },
@@ -607,16 +603,12 @@
                   "mujer"
                 ],
                 [
-                  "niño",
-                  "niño"
-                ],
-                [
-                  "niña",
-                  "niña"
-                ],
-                [
                   "mayestra",
                   "maestra"
+                ],
+                [
+                  "niño",
+                  "niño"
                 ]
               ]
             },
@@ -1312,8 +1304,8 @@
                   "rojo"
                 ],
                 [
-                  "amarillo",
-                  "amarillo"
+                  "griso",
+                  "gris"
                 ],
                 [
                   "narancha",
@@ -1963,20 +1955,16 @@
               "t": "match",
               "pairs": [
                 [
-                  "habitación",
-                  "habitación"
-                ],
-                [
                   "finestra",
                   "ventana"
                 ],
                 [
-                  "cama",
-                  "cama"
-                ],
-                [
                   "clau",
                   "llave"
+                ],
+                [
+                  "habitación",
+                  "habitación"
                 ]
               ]
             },
@@ -2130,8 +2118,8 @@
                   "hogar"
                 ],
                 [
-                  "puerta",
-                  "puerta"
+                  "clau",
+                  "llave"
                 ]
               ]
             },
@@ -2710,16 +2698,12 @@
                   "perro"
                 ],
                 [
-                  "gato",
-                  "gato"
-                ],
-                [
                   "muixón",
                   "pájaro"
                 ],
                 [
-                  "caballo",
-                  "caballo"
+                  "gato",
+                  "gato"
                 ]
               ]
             },
@@ -2851,8 +2835,8 @@
                   "oso"
                 ],
                 [
-                  "vaca",
-                  "vaca"
+                  "muixón",
+                  "pájaro"
                 ]
               ]
             },
@@ -2959,8 +2943,8 @@
                   "lago de montaña"
                 ],
                 [
-                  "árbol",
-                  "árbol"
+                  "muixón",
+                  "pájaro"
                 ],
                 [
                   "onso",
@@ -3285,8 +3269,8 @@
                   "diciembre"
                 ],
                 [
-                  "mayo",
-                  "mayo"
+                  "chulio",
+                  "julio"
                 ]
               ]
             },
@@ -3369,8 +3353,8 @@
                   "otoño"
                 ],
                 [
-                  "verano",
-                  "verano"
+                  "chulio",
+                  "julio"
                 ],
                 [
                   "orache",
@@ -4086,8 +4070,8 @@
                   "dicho"
                 ],
                 [
-                  "visto",
-                  "visto"
+                  "bebiu",
+                  "bebido"
                 ],
                 [
                   "trobau",
@@ -4296,8 +4280,8 @@
                   "falda"
                 ],
                 [
-                  "zapatos",
-                  "zapatos"
+                  "pantalons",
+                  "pantalones"
                 ],
                 [
                   "chapero",
@@ -4314,7 +4298,7 @@
               "t": "choice",
               "ar": "Levo una camisa.",
               "options": [
-                "Los pantalones son cortos.",
+                "Llevo una falda.",
                 "Llevo una camisa.",
                 "Tengo un sombrero nuevo."
               ],
@@ -4352,7 +4336,7 @@
               "t": "choice",
               "ar": "Tiengo un chapero nuevo.",
               "options": [
-                "Hace frío: lleva el abrigo.",
+                "Tengo una camisa nueva.",
                 "Tengo un sombrero nuevo.",
                 "¿Qué llevas hoy?"
               ],
@@ -4415,20 +4399,20 @@
               "t": "match",
               "pairs": [
                 [
-                  "azul",
-                  "azul"
+                  "guants",
+                  "guantes"
                 ],
                 [
-                  "largo",
-                  "largo"
+                  "chapero",
+                  "sombrero"
                 ],
                 [
                   "curto",
                   "corto"
                 ],
                 [
-                  "nuevo",
-                  "nuevo"
+                  "pantalons",
+                  "pantalones"
                 ]
               ]
             },
@@ -4438,7 +4422,7 @@
               "ar": "La camisa ye blanca.",
               "options": [
                 "La camisa es blanca.",
-                "Llevo el pañuelo.",
+                "La camisa es negra.",
                 "Llevo una camisa."
               ],
               "answer": 0
@@ -4475,7 +4459,7 @@
               "t": "choice",
               "ar": "Un chapero negro.",
               "options": [
-                "Los pantalones son cortos.",
+                "Un sombrero blanco.",
                 "La camisa es blanca.",
                 "Un sombrero negro."
               ],
@@ -4538,16 +4522,16 @@
               "t": "match",
               "pairs": [
                 [
-                  "botas",
-                  "botas"
+                  "peducos",
+                  "calcetines"
                 ],
                 [
-                  "abrigo",
-                  "abrigo"
+                  "chambreta",
+                  "camiseta"
                 ],
                 [
-                  "bufanda",
-                  "bufanda"
+                  "pantalons",
+                  "pantalones"
                 ],
                 [
                   "cacherulo",
@@ -4560,7 +4544,7 @@
               "t": "choice",
               "ar": "¿Qué levas hue?",
               "options": [
-                "Llevo una camisa.",
+                "¿Qué llevo hoy?",
                 "¿Qué llevas hoy?",
                 "Hace frío: lleva el abrigo."
               ],
@@ -4597,7 +4581,7 @@
               "t": "choice",
               "ar": "Fa frío: leva l'abrigo.",
               "options": [
-                "Juana lleva una falda.",
+                "Hace frío: lleva el sombrero.",
                 "Hace frío: lleva el abrigo.",
                 "Llevo una camisa."
               ],
@@ -4751,8 +4735,8 @@
               "t": "match",
               "pairs": [
                 [
-                  "bailar",
-                  "bailar"
+                  "leyer",
+                  "leer"
                 ],
                 [
                   "mosica",
@@ -4761,10 +4745,6 @@
                 [
                   "nadar",
                   "nadar"
-                ],
-                [
-                  "correr",
-                  "correr"
                 ]
               ]
             },
@@ -4774,7 +4754,7 @@
               "ar": "Me cuaca leyer.",
               "options": [
                 "Me gusta leer.",
-                "Nuestro equipo ha ganado.",
+                "No me gusta leer.",
                 "Nunca nado en el río."
               ],
               "answer": 0
@@ -4811,7 +4791,7 @@
               "t": "choice",
               "ar": "¿Te cuaca la mosica?",
               "options": [
-                "Nunca nado en el río.",
+                "¿Te gusta bailar?",
                 "A veces canto en casa.",
                 "¿Te gusta la música?"
               ],
@@ -4878,16 +4858,16 @@
                   "pelota"
                 ],
                 [
-                  "bicicleta",
-                  "bicicleta"
+                  "esporte",
+                  "deporte"
                 ],
                 [
-                  "equipo",
-                  "equipo"
+                  "mosica",
+                  "música"
                 ],
                 [
-                  "ganar",
-                  "ganar"
+                  "leyer",
+                  "leer"
                 ]
               ]
             },
@@ -4896,7 +4876,7 @@
               "t": "choice",
               "ar": "Chugo a futbol.",
               "options": [
-                "A veces canto en casa.",
+                "Juegas al fútbol.",
                 "Voy en bicicleta.",
                 "Juego al fútbol."
               ],
@@ -4936,7 +4916,7 @@
               "ar": "Voi en bicicleta.",
               "options": [
                 "Voy en bicicleta.",
-                "Me gusta leer.",
+                "Vas en bicicleta.",
                 "Juego al fútbol."
               ],
               "answer": 0
@@ -5006,12 +4986,12 @@
                   "juego"
                 ],
                 [
-                  "perder",
-                  "perder"
+                  "leyer",
+                  "leer"
                 ],
                 [
-                  "amigos",
-                  "amigos"
+                  "mosica",
+                  "música"
                 ]
               ]
             },
@@ -5020,7 +5000,7 @@
               "t": "choice",
               "ar": "Chorche siempre chuga con os amigos.",
               "options": [
-                "A veces canto en casa.",
+                "Jorge nunca juega con los amigos.",
                 "Jorge siempre juega con los amigos.",
                 "Juego al fútbol."
               ],
@@ -5059,7 +5039,7 @@
               "t": "choice",
               "ar": "A vegadas canto en casa.",
               "options": [
-                "No me gusta bailar.",
+                "Siempre canto en casa.",
                 "Me gusta leer.",
                 "A veces canto en casa."
               ],
@@ -5235,7 +5215,7 @@
               "t": "choice",
               "ar": "La botica ye en a plaza.",
               "options": [
-                "El libro es barato.",
+                "La tienda está en la plaza.",
                 "La farmacia está en la plaza.",
                 "El hospital es grande."
               ],
@@ -5276,7 +5256,7 @@
               "t": "choice",
               "ar": "L'hespital ye gran.",
               "options": [
-                "El libro es barato.",
+                "La iglesia es grande.",
                 "El hospital es grande.",
                 "¿Dónde está la tienda?"
               ],
@@ -5343,16 +5323,16 @@
                   "comprar"
                 ],
                 [
-                  "vender",
-                  "vender"
+                  "forno",
+                  "panadería"
                 ],
                 [
                   "diners",
                   "dinero"
                 ],
                 [
-                  "pagar",
-                  "pagar"
+                  "botiga",
+                  "tienda"
                 ]
               ]
             },
@@ -5362,7 +5342,7 @@
               "ar": "Tresa crompa pan en o forno.",
               "options": [
                 "Teresa compra pan en la panadería.",
-                "La tienda está cerrada.",
+                "Teresa compra pan en la tienda.",
                 "¿Dónde está la tienda?"
               ],
               "answer": 0
@@ -5399,7 +5379,7 @@
               "t": "choice",
               "ar": "La botiga ye zarrada.",
               "options": [
-                "Hay un mercado en la ciudad.",
+                "La farmacia está cerrada.",
                 "La tienda está cerrada.",
                 "El hospital es grande."
               ],
@@ -5466,12 +5446,12 @@
                   "caro"
                 ],
                 [
-                  "barato",
-                  "barato"
+                  "cient",
+                  "cien"
                 ],
                 [
-                  "precio",
-                  "precio"
+                  "botiga",
+                  "tienda"
                 ],
                 [
                   "ubierto",
@@ -5484,7 +5464,7 @@
               "t": "choice",
               "ar": "¿Cuánto costa lo pan?",
               "options": [
-                "Teresa compra pan en la panadería.",
+                "¿Cuánto cuesta el libro?",
                 "La farmacia está en la plaza.",
                 "¿Cuánto cuesta el pan?"
               ],
@@ -5522,7 +5502,7 @@
               "t": "choice",
               "ar": "La camisa costa cient euros.",
               "options": [
-                "Teresa compra pan en la panadería.",
+                "La camisa cuesta diez euros.",
                 "La camisa cuesta cien euros.",
                 "El hospital es grande."
               ],
@@ -5684,8 +5664,8 @@
                   "cocinero"
                 ],
                 [
-                  "profesor",
-                  "profesor"
+                  "medico",
+                  "médico"
                 ],
                 [
                   "agricultor",
@@ -5698,7 +5678,7 @@
               "t": "choice",
               "ar": "Lo mío pai ye medico.",
               "options": [
-                "Los alumnos leen un libro.",
+                "Mi madre es médica.",
                 "¿En qué trabajas?",
                 "Mi padre es médico."
               ],
@@ -5735,7 +5715,7 @@
               "t": "choice",
               "ar": "¿En qué treballas?",
               "options": [
-                "Aprendemos aragonés en clase.",
+                "¿En qué trabajamos?",
                 "¿En qué trabajas?",
                 "Termino el trabajo."
               ],
@@ -5798,16 +5778,16 @@
               "t": "match",
               "pairs": [
                 [
-                  "lápiz",
-                  "lápiz"
+                  "guisandero",
+                  "cocinero"
                 ],
                 [
-                  "papel",
-                  "papel"
+                  "fornero",
+                  "panadero"
                 ],
                 [
-                  "cuaderno",
-                  "cuaderno"
+                  "medico",
+                  "médico"
                 ],
                 [
                   "alumno",
@@ -5820,7 +5800,7 @@
               "t": "choice",
               "ar": "Escribo en o cuaderno.",
               "options": [
-                "Aprendemos aragonés en clase.",
+                "Escribo en el papel.",
                 "Termino el trabajo.",
                 "Escribo en el cuaderno."
               ],
@@ -5860,7 +5840,7 @@
               "ar": "Aprendemos aragonés en clase.",
               "options": [
                 "Aprendemos aragonés en clase.",
-                "¿En qué trabajas?",
+                "Aprendemos aragonés en casa.",
                 "Josefa es pastora."
               ],
               "answer": 0
@@ -5934,8 +5914,8 @@
                   "terminar"
                 ],
                 [
-                  "hora",
-                  "hora"
+                  "treballar",
+                  "trabajar"
                 ]
               ]
             },
@@ -5944,7 +5924,7 @@
               "t": "choice",
               "ar": "Treballo de maitins.",
               "options": [
-                "Termino el trabajo.",
+                "Trabajo por la tarde.",
                 "Los alumnos leen un libro.",
                 "Trabajo por la mañana."
               ],
@@ -5982,7 +5962,7 @@
               "ar": "Remato lo treballo.",
               "options": [
                 "Termino el trabajo.",
-                "A mediodía comemos.",
+                "Empiezo el trabajo.",
                 "Trabajo por la mañana."
               ],
               "answer": 0
@@ -6143,12 +6123,12 @@
                   "nervioso"
                 ],
                 [
-                  "alegre",
-                  "alegre"
-                ],
-                [
                   "preocupau",
                   "preocupado"
+                ],
+                [
+                  "alegre",
+                  "alegre"
                 ]
               ]
             },
@@ -6158,7 +6138,7 @@
               "ar": "Hue soi muit contento.",
               "options": [
                 "Hoy estoy muy contento.",
-                "Soy feliz.",
+                "Hoy estoy muy triste.",
                 "Duermo ocho horas."
               ],
               "answer": 0
@@ -6194,7 +6174,7 @@
               "ar": "Chulia ye triste.",
               "options": [
                 "Julia está triste.",
-                "Tengo tos.",
+                "Julia está contenta.",
                 "¿Estás cansado?"
               ],
               "answer": 0
@@ -6256,8 +6236,8 @@
               "t": "match",
               "pairs": [
                 [
-                  "tos",
-                  "tos"
+                  "calentura",
+                  "fiebre"
                 ],
                 [
                   "refriau",
@@ -6278,7 +6258,7 @@
               "t": "choice",
               "ar": "Tiengo calentura.",
               "options": [
-                "Estoy resfriado.",
+                "Tengo tos.",
                 "Tengo fiebre.",
                 "Julia está triste."
               ],
@@ -6377,20 +6357,20 @@
               "t": "match",
               "pairs": [
                 [
-                  "dormir",
-                  "dormir"
+                  "merecina",
+                  "medicina"
                 ],
                 [
-                  "descansar",
-                  "descansar"
+                  "refriau",
+                  "resfriado"
                 ],
                 [
-                  "bien",
-                  "bien"
+                  "calentura",
+                  "fiebre"
                 ],
                 [
-                  "mal",
-                  "mal"
+                  "malo",
+                  "enfermo"
                 ]
               ]
             },
@@ -6399,7 +6379,7 @@
               "t": "choice",
               "ar": "Duermo ueito horas.",
               "options": [
-                "Hoy estoy muy contento.",
+                "Duermo nueve horas.",
                 "Duermo ocho horas.",
                 "Julia está triste."
               ],
@@ -6437,7 +6417,7 @@
               "t": "choice",
               "ar": "Soi feliz.",
               "options": [
-                "Tengo fiebre.",
+                "Eres feliz.",
                 "Soy feliz.",
                 "Julia está triste."
               ],
@@ -6613,7 +6593,7 @@
               "t": "choice",
               "ar": "Ahier chugué con os amigos.",
               "options": [
-                "Aragón fue un reino.",
+                "Hoy juego con los amigos.",
                 "Ayer jugué con los amigos.",
                 "Ayer hablé con mi padre."
               ],
@@ -6653,7 +6633,7 @@
               "t": "choice",
               "ar": "Ahier minchemos pescau.",
               "options": [
-                "El monasterio es viejo.",
+                "Ayer comimos carne.",
                 "Ayer comimos pescado.",
                 "Mi abuelo era pastor."
               ],
@@ -6739,7 +6719,7 @@
               "ar": "Cuan yera niño, viviba en Chaca.",
               "options": [
                 "Cuando era pequeño, vivía en Jaca.",
-                "Ayer hablé con mi padre.",
+                "Cuando era pequeño, vivía en Huesca.",
                 "Jugaba en la plaza."
               ],
               "answer": 0
@@ -6777,7 +6757,7 @@
               "ar": "Lo mío lolo yera pastor.",
               "options": [
                 "Mi abuelo era pastor.",
-                "El rey vivía en el castillo.",
+                "Mi padre era pastor.",
                 "Jugaba en la plaza."
               ],
               "answer": 0
@@ -6847,8 +6827,8 @@
                   "monasterio"
                 ],
                 [
-                  "año",
-                  "año"
+                  "rei",
+                  "rey"
                 ],
                 [
                   "estió",
@@ -6884,7 +6864,7 @@
               "ar": "Aragón estió un reino.",
               "options": [
                 "Aragón fue un reino.",
-                "Ayer jugué con los amigos.",
+                "Aragón es un reino.",
                 "El rey vivía en el castillo."
               ],
               "answer": 0
@@ -6924,7 +6904,7 @@
               "ar": "Lo monesterio ye viello.",
               "options": [
                 "El monasterio es viejo.",
-                "Jugaba en la plaza.",
+                "El castillo es viejo.",
                 "Mi abuelo era pastor."
               ],
               "answer": 0
@@ -7089,8 +7069,8 @@
                   "cohete"
                 ],
                 [
-                  "procesión",
-                  "procesión"
+                  "Nadal",
+                  "Navidad"
                 ]
               ]
             },
@@ -7099,7 +7079,7 @@
               "t": "choice",
               "ar": "En Nadal minchamos con a familia.",
               "options": [
-                "Los danzantes bailan el paloteado.",
+                "En Navidad comemos con los amigos.",
                 "Bailamos la jota.",
                 "En Navidad comemos con la familia."
               ],
@@ -7142,7 +7122,7 @@
               "ar": "Fan una foguera en a plaza.",
               "options": [
                 "Hacen una hoguera en la plaza.",
-                "Jaime toca la gaita.",
+                "Hacen una hoguera en la calle.",
                 "Bailamos la jota."
               ],
               "answer": 0
@@ -7212,12 +7192,12 @@
                   "paloteado"
                 ],
                 [
-                  "gaita",
-                  "gaita"
+                  "Nadal",
+                  "Navidad"
                 ],
                 [
-                  "tambor",
-                  "tambor"
+                  "codete",
+                  "cohete"
                 ]
               ]
             },
@@ -7226,7 +7206,7 @@
               "t": "choice",
               "ar": "Bailamos la jota.",
               "options": [
-                "Los danzantes bailan el paloteado.",
+                "Cantamos la jota.",
                 "Bailamos la jota.",
                 "Cantamos y bailamos."
               ],
@@ -7265,7 +7245,7 @@
               "t": "choice",
               "ar": "Chaime toca la gaita.",
               "options": [
-                "Ella lleva un traje nuevo.",
+                "Jaime toca el tambor.",
                 "Jaime toca la gaita.",
                 "Los danzantes bailan el paloteado."
               ],
@@ -7332,16 +7312,16 @@
                   "traje"
                 ],
                 [
-                  "baile",
-                  "baile"
+                  "chigant",
+                  "gigante"
                 ],
                 [
-                  "cantar",
-                  "cantar"
+                  "codete",
+                  "cohete"
                 ],
                 [
-                  "tocar",
-                  "tocar"
+                  "Nadal",
+                  "Navidad"
                 ]
               ]
             },
@@ -7351,7 +7331,7 @@
               "ar": "Veigo los chigants y los cabezudos.",
               "options": [
                 "Veo los gigantes y los cabezudos.",
-                "La fiesta de Santa Orosia es en junio.",
+                "Veo los gigantes y los danzantes.",
                 "Los danzantes bailan el paloteado."
               ],
               "answer": 0
@@ -7389,7 +7369,7 @@
               "t": "choice",
               "ar": "Cantamos y bailamos.",
               "options": [
-                "Ella lleva un traje nuevo.",
+                "Cantáis y bailáis.",
                 "Cantamos y bailamos.",
                 "La fiesta de Santa Orosia es en junio."
               ],
@@ -7551,12 +7531,12 @@
                   "melocotón"
                 ],
                 [
-                  "castaña",
-                  "castaña"
-                ],
-                [
                   "fongos",
                   "setas"
+                ],
+                [
+                  "castaña",
+                  "castaña"
                 ]
               ]
             },
@@ -7566,7 +7546,7 @@
               "ar": "Me cuaca lo ternasco.",
               "options": [
                 "Me gusta el ternasco.",
-                "Corta el pan.",
+                "No me gusta el ternasco.",
                 "Las migas son muy buenas."
               ],
               "answer": 0
@@ -7605,7 +7585,7 @@
               "ar": "En agüerro minchamos castañas.",
               "options": [
                 "En otoño comemos castañas.",
-                "Las migas son muy buenas.",
+                "En invierno comemos castañas.",
                 "Echa sal y aceite."
               ],
               "answer": 0
@@ -7679,8 +7659,8 @@
                   "cuchillo"
                 ],
                 [
-                  "plato",
-                  "plato"
+                  "sartana",
+                  "sartén"
                 ]
               ]
             },
@@ -7689,7 +7669,7 @@
               "t": "choice",
               "ar": "La cullara y la forqueta.",
               "options": [
-                "El cuchillo está en la mesa.",
+                "La cuchara y el cuchillo.",
                 "Hay aceite en la sartén.",
                 "La cuchara y el tenedor."
               ],
@@ -7729,7 +7709,7 @@
               "t": "choice",
               "ar": "Bi ha aceite en a sartana.",
               "options": [
-                "La cuchara y el tenedor.",
+                "Hay sal en la sartén.",
                 "Las migas son muy buenas.",
                 "Hay aceite en la sartén."
               ],
@@ -7792,16 +7772,16 @@
               "t": "match",
               "pairs": [
                 [
-                  "sal",
-                  "sal"
+                  "chitar",
+                  "echar"
                 ],
                 [
-                  "aceite",
-                  "aceite"
+                  "sartana",
+                  "sartén"
                 ],
                 [
-                  "cocer",
-                  "cocer"
+                  "cuitiello",
+                  "cuchillo"
                 ],
                 [
                   "guisar",
@@ -7814,7 +7794,7 @@
               "t": "choice",
               "ar": "Corta lo pan.",
               "options": [
-                "Echa sal y aceite.",
+                "Corta el queso.",
                 "Corta el pan.",
                 "El cuchillo está en la mesa."
               ],
@@ -7852,7 +7832,7 @@
               "t": "choice",
               "ar": "Cuece las borrainas.",
               "options": [
-                "Corta el pan.",
+                "Cuece las castañas.",
                 "Cuece las borrajas.",
                 "Hay aceite en la sartén."
               ],
@@ -8029,7 +8009,7 @@
               "ar": "Manyana voi a viachar.",
               "options": [
                 "Mañana voy a viajar.",
-                "La semana que viene visitaré a mi abuela.",
+                "Mañana vas a viajar.",
                 "Visitaré Huesca y Jaca."
               ],
               "answer": 0
@@ -8070,7 +8050,7 @@
               "t": "choice",
               "ar": "Tornaremos luego.",
               "options": [
-                "La semana que viene visitaré a mi abuela.",
+                "Volveremos mañana.",
                 "¿Tienes el billete, Francisco?",
                 "Volveremos pronto."
               ],
@@ -8133,20 +8113,20 @@
               "t": "match",
               "pairs": [
                 [
-                  "coche",
-                  "coche"
+                  "tornar",
+                  "volver"
                 ],
                 [
-                  "avión",
-                  "avión"
+                  "vacacions",
+                  "vacaciones"
                 ],
                 [
-                  "maleta",
-                  "maleta"
+                  "luego",
+                  "pronto"
                 ],
                 [
-                  "billete",
-                  "billete"
+                  "manyana",
+                  "mañana"
                 ]
               ]
             },
@@ -8156,7 +8136,7 @@
               "ar": "Viacharemos en tren.",
               "options": [
                 "Viajaremos en tren.",
-                "Visitaré Huesca y Jaca.",
+                "Viajaremos en avión.",
                 "La semana que viene visitaré a mi abuela."
               ],
               "answer": 0
@@ -8195,7 +8175,7 @@
               "ar": "¿Tiens lo billete, Francho?",
               "options": [
                 "¿Tienes el billete, Francisco?",
-                "Nadaremos en la playa.",
+                "¿Tienes la maleta, Francisco?",
                 "Volveremos pronto."
               ],
               "answer": 0
@@ -8257,16 +8237,16 @@
               "t": "match",
               "pairs": [
                 [
-                  "visitar",
-                  "visitar"
+                  "placha",
+                  "playa"
                 ],
                 [
                   "viachar",
                   "viajar"
                 ],
                 [
-                  "nadaremos",
-                  "nadaremos"
+                  "manyana",
+                  "mañana"
                 ],
                 [
                   "tornaremos",
@@ -8279,7 +8259,7 @@
               "t": "choice",
               "ar": "En vacacions viacharemos ta lo mar.",
               "options": [
-                "Visitaré Huesca y Jaca.",
+                "En vacaciones viajaremos al monte.",
                 "En vacaciones viajaremos al mar.",
                 "Mi maleta es grande."
               ],
@@ -8317,7 +8297,7 @@
               "t": "choice",
               "ar": "Nadaremos en a placha.",
               "options": [
-                "La semana que viene visitaré a mi abuela.",
+                "Nadaremos en el río.",
                 "Nadaremos en la playa.",
                 "¿Tienes el billete, Francisco?"
               ],
@@ -8494,7 +8474,7 @@
               "ar": "Bi ha nieu en a tuca.",
               "options": [
                 "Hay nieve en la cumbre.",
-                "El lago está en el valle.",
+                "Hay nieve en el valle.",
                 "Dormimos en el refugio."
               ],
               "answer": 0
@@ -8532,7 +8512,7 @@
               "t": "choice",
               "ar": "La chelera ye muit gran.",
               "options": [
-                "Dormimos en el refugio.",
+                "El lago es muy grande.",
                 "Ángel y Lucía descansan en el refugio.",
                 "El glaciar es muy grande."
               ],
@@ -8603,12 +8583,12 @@
                   "hace frío"
                 ],
                 [
-                  "descansar",
-                  "descansar"
+                  "muchila",
+                  "mochila"
                 ],
                 [
-                  "dormir",
-                  "dormir"
+                  "refuchio",
+                  "refugio"
                 ]
               ]
             },
@@ -8617,7 +8597,7 @@
               "t": "choice",
               "ar": "Dormimos en o refuchio.",
               "options": [
-                "Ahora bajamos al refugio.",
+                "Descansamos en el refugio.",
                 "Dormimos en el refugio.",
                 "El lago está en el valle."
               ],
@@ -8654,7 +8634,7 @@
               "ar": "Ánchel y Luzía descansan en o refuchio.",
               "options": [
                 "Ángel y Lucía descansan en el refugio.",
-                "El glaciar es muy grande.",
+                "Ángel y Lucía duermen en el refugio.",
                 "Dormimos en el refugio."
               ],
               "answer": 0
@@ -8728,8 +8708,8 @@
                   "bajar"
                 ],
                 [
-                  "pico",
-                  "pico"
+                  "alto",
+                  "arriba"
                 ]
               ]
             },
@@ -8739,7 +8719,7 @@
               "ar": "¡Hemos puyau ta lo pico!",
               "options": [
                 "¡Hemos subido al pico!",
-                "Hace viento.",
+                "¡Hemos bajado del pico!",
                 "El glaciar es muy grande."
               ],
               "answer": 0
@@ -8777,7 +8757,7 @@
               "t": "choice",
               "ar": "Mira abaixo: bi ha un ibón.",
               "options": [
-                "Dormimos en el refugio.",
+                "Mira arriba: hay un lago.",
                 "Hay nieve en la cumbre.",
                 "Mira abajo: hay un lago."
               ],

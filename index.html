@@ -108,6 +108,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .stat svg{width:22px;height:22px}
 .stat .hu svg{width:26px;height:26px}
 .huerto-txt{margin:6px 0 0;color:var(--muted);font-size:.92rem}
+.meta-ring{display:inline-flex;width:24px;height:24px}
+.meta-ring svg{width:24px;height:24px}
+.meta-ops{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.meta-op{border:2px solid var(--line);background:var(--surface);border-radius:12px;padding:8px 4px;font:inherit;font-weight:800;color:var(--ink);cursor:pointer;line-height:1.15}
+.meta-op small{display:block;font-weight:600;color:var(--muted);font-size:.75rem}
+.meta-op[aria-pressed="true"]{border-color:var(--rojo);background:var(--rojo);color:#fff}
+.meta-op[aria-pressed="true"] small{color:#fff}
 .huerto-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
 .hu-c{border:2px solid var(--line);border-radius:14px;padding:6px 4px 8px;text-align:center;background:var(--surface)}
 .hu-c svg{width:56px;height:56px;display:block;margin:0 auto}
@@ -471,7 +478,7 @@ function topbar() {
     <div class="stats">
       <span class="stat lives-stat" title="Vidas (se recupera una cada 15 minutos)">${ICON.heart}<span id="lives-n">${lives()}</span></span>
       <span class="stat" title="Racha: días seguidos">${ICON.fire}${S.streak}</span>
-      <span class="stat" title="Flores (puntos)"><span class="hu">${huerto().svg}</span>${S.xp}</span>
+      <span class="stat" title="Flores (puntos)"><span class="hu">${huerto().svg}</span>${S.xp}</span>${metaAnillo()}
     </div></header>`;
 }
 function tabbar() {
@@ -499,6 +506,7 @@ function renderHome() {
   const ab = $app.querySelector("#about"); if (ab) ab.onclick = () => renderAbout(0);
   const sh = $app.querySelector("#share"); if (sh) sh.onclick = openShare;
   $app.querySelectorAll("[data-hu-mas]").forEach(b => b.onclick = () => { const n = +b.dataset.huMas; if (S.huertoVisto == null) S.huertoVisto = huertoNivel(); if (n) S.xp += n; else { S.xp = 0; S.huertoVisto = 0; S.huertoElegidos = {}; } save(); renderHome(); checkHuerto(checkPortadas); });
+  $app.querySelectorAll("[data-meta]").forEach(b => b.onclick = () => { S.meta = +b.dataset.meta; save(); sfx("ok"); const y = scrollY; renderHome(); scrollTo(0, y); });
   const sd = $app.querySelector("#sound"); if (sd) sd.onclick = () => { S.sound = S.sound === false; save(); if (S.sound) sfx("ok"); else musicStop(); sd.textContent = S.sound ? "🔊 Sonidos activados" : "🔇 Sonidos desactivados"; };
   const ul = $app.querySelector("#unlock"); if (ul) ul.onclick = () => { S.unlockAll = !S.unlockAll; save(); renderHome(); };
   const rt = $app.querySelector("#racha-test"); if (rt) rt.onclick = () => { let d = S.streak + 1; while (!premioRacha(d)) d++; S.streak = d - 1; S.lastDay = new Date(Date.now() - 864e5).toISOString().slice(0, 10); save(); renderHome(); toast(`Racha: ${S.streak} días. Haz una lección para llegar a ${d} (×${premioRacha(d)}).`); };
@@ -574,6 +582,7 @@ function profileView() {
       <div class="metric"><b>${lessons}</b><span>lecciones</span></div>
       <div class="metric"><b>${UNITS.flatMap(U => U.vocab).filter(([a]) => isLearned(a)).length}</b><span>palabras aprendidas</span></div>
     </div></div>
+    ${metaPanel()}
     ${huertoPanel()}
     <div class="panel"><h2 style="font-size:1.2rem">Imagen de inicio</h2>
       <p style="margin:4px 0 0;color:var(--muted);font-size:.9rem">Cada ${PORTADA_PASO} flores desbloqueas una nueva. También sale al compartir tu progreso.</p>
@@ -659,6 +668,45 @@ function premioRacha(d) {
   return d === 10 ? 2 : d === 20 ? 3 : d / 10;
 }
 const vecesTxt = x => ({ 2: "el doble", 3: "el triple", 4: "el cuádruple" })[x] || `${x} veces más`;
+/* ---------- Objetivo diario (flores al día) ----------
+   Opciones: sin objetivo (por defecto), 20, 50 o 100. Cuentan todas las flores ganadas hoy (también el premio de racha),
+   no el premio del propio objetivo. Al cumplirlo: aviso y la mitad del objetivo en flores, una sola vez al día. */
+const METAS = [0, 20, 50, 100];
+function metaHoy() { const d = today(); if (!S.metaDia || S.metaDia.d !== d) S.metaDia = { d, n: 0, ok: false }; return S.metaDia; }
+function sumarMeta(n) {
+  const m = metaHoy(); m.n += n;
+  if (S.meta && !m.ok && m.n >= S.meta) { m.ok = true; const premio = S.meta / 2; S.xp += premio; S.metaPremio = { meta: S.meta, premio }; }
+}
+function metaAnillo() {
+  if (!S.meta) return "";
+  const m = metaHoy(), f = Math.min(1, m.n / S.meta), r = 9, c = 2 * Math.PI * r;
+  const ok = f >= 1;
+  return `<span class="stat meta-ring" title="Objetivo de hoy: ${Math.min(m.n, S.meta)} de ${S.meta} flores" aria-label="Objetivo de hoy: ${Math.min(m.n, S.meta)} de ${S.meta} flores"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="${r}" fill="none" stroke="var(--line)" stroke-width="4"/>` +
+    (ok ? `<circle cx="12" cy="12" r="${r + 2}" fill="var(--oro)"/><path d="M7.5 12.3l3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>`
+        : `<circle cx="12" cy="12" r="${r}" fill="none" stroke="var(--oro)" stroke-width="4" stroke-linecap="round" stroke-dasharray="${(c * f).toFixed(1)} ${c.toFixed(1)}" transform="rotate(-90 12 12)"/>`) + `</svg></span>`;
+}
+function metaPanel() {
+  const m = metaHoy();
+  const txt = !S.meta ? "Elige cuántas flores quieres conseguir cada día. Al cumplirlo, te llevas la mitad de premio."
+    : m.n >= S.meta ? `¡Objetivo de hoy cumplido! Llevas ${m.n} flores.`
+    : m.ok ? `Hoy llevas ${m.n} de ${S.meta} flores. El premio de hoy ya lo has conseguido.`
+    : `Hoy llevas ${m.n} de ${S.meta} flores. Al cumplirlo ganas ${S.meta / 2} flores más.`;
+  return `<div class="panel"><h2 style="font-size:1.2rem">Objetivo diario</h2><p class="huerto-txt">${txt}</p>
+    <div class="meta-ops">${METAS.map(v => `<button class="meta-op" data-meta="${v}" aria-pressed="${(S.meta || 0) === v}">${v ? v : "Sin"}<small>${v ? "flores" : "objetivo"}</small></button>`).join("")}</div></div>`;
+}
+function checkMeta(next) {
+  const p = S.metaPremio;
+  if (!p || document.querySelector(".sheet-back")) return next && next();
+  delete S.metaPremio; save();
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Objetivo cumplido"><h2>¡Objetivo cumplido!</h2>
+    <div class="racha-big"><span class="meta-ring" style="width:84px;height:84px"><svg viewBox="0 0 24 24" style="width:84px;height:84px"><circle cx="12" cy="12" r="11" fill="var(--oro)"/><path d="M7.5 12.3l3 3 6-6.3" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>+${p.premio}</b></div>
+    <p style="margin:8px 0 0">Has conseguido tus <b>${p.meta} flores</b> de hoy. De premio, <b>${p.premio} flores</b> más para tu huerto.</p>
+    <button class="big-btn" id="me-ok" style="margin-top:14px">¡Bien!</button></div>`;
+  document.body.appendChild(back); sfx("win");
+  const close = () => { back.remove(); if (!L && $app.querySelector(".view")) renderHome(); next && next(); };
+  back.querySelector("#me-ok").onclick = close; back.onclick = e => { if (e.target === back) close(); };
+}
 function checkRacha(next) {
   const p = S.premio;
   if (!p || p.visto || document.querySelector(".sheet-back")) return next && next();
@@ -986,6 +1034,7 @@ function finishLesson() {
   const base = wasPractice ? 5 : xp, mult = S.premio ? S.premio.x : 1, ganado = base * mult;
   delete S.premio;
   S.xp += ganado;
+  sumarMeta(ganado);
   if (wasFree) refillLives();
   const t = today();
   if (S.lastDay !== t) {
@@ -1008,7 +1057,7 @@ function finishLesson() {
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };
-  setTimeout(() => checkRacha(() => checkHuerto(checkPortadas)), 900);
+  setTimeout(() => checkRacha(() => checkMeta(() => checkHuerto(checkPortadas))), 900);
 }
 
 /* ---------- Sonidos (generados con el navegador, sin archivos) ---------- */

@@ -62,6 +62,13 @@ for (const u of data.unidades ?? []) {
           break;
         case 'match':
           if ((ex.pairs ?? []).length < 2) errors.push(`${where}: hacen falta al menos 2 parejas`);
+          {
+            // Regla (26/12/2026): las parejas deben ser distintas en aragonés y en castellano.
+            // Solo cambiar la tilde (sabado/sábado) ya cuenta como distinta.
+            // Como mucho una idéntica, y solo si no hay más palabras ya vistas en la unidad.
+            const iguales = (ex.pairs ?? []).filter(([a, b]) => String(a).trim().toLowerCase() === String(b).trim().toLowerCase());
+            if (iguales.length > 1) errors.push(`${where}: ${iguales.length} parejas idénticas (${iguales.map(p => p[0]).join(', ')}); como mucho una`);
+          }
           break;
         default:
           errors.push(`${where}: tipo de ejercicio desconocido`);
