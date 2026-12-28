@@ -45,8 +45,41 @@
         const pr = p.getBoundingClientRect(), r = lb.getBoundingClientRect();
         const dx = r.left - pr.left < 8 ? 8 - (r.left - pr.left) : r.right - pr.left > W - 8 ? (W - 8) - (r.right - pr.left) : 0;
         if (dx) lb.style.translate = dx + 'px 0'; });
-      const m = p.querySelector('.mascot-on-path');
-      if (m) { const right = parseFloat(m.closest('.stop').style.left) < 45; m.style.left = right ? 'calc(100% + 6px)' : 'auto'; m.style.right = right ? 'auto' : 'calc(100% + 6px)'; }
+      // Banderita y dragón: que no tapen ni queden tapados por los carteles («Empezar», nombres de lección) ni por otras lecciones
+      const pr = p.getBoundingClientRect();
+      const box = e => e.getBoundingClientRect();
+      const inter = (a, c) => Math.max(0, Math.min(a.right, c.right) - Math.max(a.left, c.left)) * Math.max(0, Math.min(a.bottom, c.bottom) - Math.max(a.top, c.top));
+      const dentro = r => r.left >= pr.left + 2 && r.right <= pr.right - 2 && r.top >= pr.top + 2 && r.bottom <= pr.bottom - 2;
+      const coste = (r, obs) => (dentro(r) ? 0 : 1e6) + obs.reduce((t, o) => t + inter(r, box(o)), 0);
+      // «Empezar», banderita y dragón se colocan juntos: se prueba cada sitio del cartel y, para cada uno,
+      // la banderita y el dragón en su mejor sitio; gana la combinación que menos tapa
+      const bub0 = p.querySelector('.start-bubble'), flag = last.querySelector('.summit-flag'), m = p.querySelector('.mascot-on-path');
+      const ponBub = (k, dx) => { if (!bub0) return;
+        bub0.style.bottom = bub0.style.top = bub0.style.left = bub0.style.right = bub0.style.translate = bub0.style.marginBottom = '';
+        if (k === 'up') { bub0.style.marginBottom = '40px'; if (dx) bub0.style.translate = dx + 'px 0'; return; }
+        if (k === 'r') { bub0.style.bottom = 'auto'; bub0.style.top = '18px'; bub0.style.left = 'calc(50% + 40px)'; }
+        else if (k === 'l') { bub0.style.bottom = 'auto'; bub0.style.top = '18px'; bub0.style.right = 'calc(50% + 40px)'; bub0.style.left = 'auto'; }
+        else if (dx) bub0.style.translate = dx + 'px 0'; };
+      if (flag) flag.style.top = flag.style.left = ''; // la banderita, siempre pegada a la lección de la cima
+      const ponM = (right, dy) => { m.style.left = right ? 'calc(100% + 6px)' : 'auto'; m.style.right = right ? 'auto' : 'calc(100% + 6px)'; m.style.marginTop = dy + 'px'; };
+      const ponDragon = () => { if (!m) return 0;
+        const obs = [...p.querySelectorAll('.node, .node-label, .start-bubble, .summit-flag')].filter(e => !m.contains(e));
+        const right0 = parseFloat(m.closest('.stop').style.left) < 45; let best = null;
+        for (const dy of [0, -36, 36, -72, 72]) for (const right of [right0, !right0]) {
+          ponM(right, dy); const c = coste(box(m), obs) + Math.abs(dy) * 0.01; if (!best || c < best[0]) best = [c, right, dy]; }
+        ponM(best[1], best[2]); return best[0]; };
+      const enCima = bub0 && bub0.closest('.stop') === last && flag;
+      const bubOps = !bub0 ? [['', 0]] : enCima
+        ? [['up', 0], ['up', -30], ['up', 30], ['up', -60], ['up', 60], ['', -60], ['', 60], ['r', 0], ['l', 0]]
+        : [['', 0], ['', -30], ['', 30], ['', -60], ['', 60], ['r', 0], ['l', 0]];
+      const bubObs = bub0 ? [...p.querySelectorAll('.node-label, .node, .summit-flag')].filter(e => e !== bub0.closest('.stop').querySelector('.node')) : [];
+      let mejor = null;
+      for (const [k, dx] of bubOps) {
+        ponBub(k, dx);
+        const c = (bub0 ? coste(box(bub0), bubObs) + Math.abs(dx) * 0.01 + (k && k !== 'up' ? 5 : 0) : 0) + ponDragon();
+        if (!mejor || c < mejor[0]) mejor = [c, k, dx];
+      }
+      ponBub(mejor[1], mejor[2]); ponDragon();
     });
   }
 
