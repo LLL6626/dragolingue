@@ -1,5 +1,5 @@
 {
-  "version": 16,
+  "version": 17,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -4505,7 +4505,7 @@
               "options": [
                 [
                   "cacherulo",
-                  "🟥"
+                  "@cacherulo"
                 ],
                 [
                   "abrigo",
@@ -7275,11 +7275,11 @@
                 ],
                 [
                   "chigant",
-                  "🗿"
+                  "@chigant"
                 ],
                 [
                   "cabezudo",
-                  "🎃"
+                  "@cabezudo"
                 ]
               ]
             },
@@ -7291,7 +7291,7 @@
               "options": [
                 [
                   "cabezudo",
-                  "🎃"
+                  "@cabezudo"
                 ],
                 [
                   "cantar",
@@ -7299,7 +7299,7 @@
                 ],
                 [
                   "chigant",
-                  "🗿"
+                  "@chigant"
                 ]
               ]
             },
