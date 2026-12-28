@@ -485,7 +485,11 @@ function tabbar() {
   const t = (id, label, ic) => `<button class="tab" role="tab" aria-selected="${tab === id}" data-tab="${id}">${ICON[ic]}${label}</button>`;
   return `<nav class="tabbar"><div class="tabbar-inner" role="tablist">${t("learn","Aprender","home")}${t("vocab","Vocabulario","book")}${t("profile","Perfil","user")}</div></nav>`;
 }
+let ultimaPestana = null;
 function renderHome() {
+  // En el perfil, si se redibuja la misma pestaña, la pantalla se queda donde estaba
+  const keepY = tab === "profile" && ultimaPestana === "profile" && $app.querySelector(".view") ? scrollY : 0;
+  ultimaPestana = tab;
   window.scrollTo(0, 0);
   let html = topbar() + `<main class="view">`;
   if (tab === "learn") html += learnView();
@@ -496,6 +500,7 @@ function renderHome() {
   if (tab === "learn" && window.layoutPaisajes) layoutPaisajes($app);
   if (tab === "learn" && window.layoutCumbres) layoutCumbres($app);
   paintLives();
+  if (keepY) window.scrollTo(0, keepY);
   $app.querySelectorAll("[data-tab]").forEach(b => b.onclick = () => { tab = b.dataset.tab; renderHome(); });
   $app.querySelectorAll("[data-lesson]").forEach(b => b.onclick = () => {
     const [u, l] = b.dataset.lesson.split("-").map(Number);
@@ -514,7 +519,8 @@ function renderHome() {
   $app.querySelectorAll("[data-portada]").forEach(b => b.onclick = () => {
     const p = PORTADAS.find(x => x.id === b.dataset.portada);
     if (!portadaOk(p)) { toast(`Se desbloquea con ${p.xp} flores. Te faltan ${p.xp - S.xp}.`); return; }
-    S.portada = p.id; save(); renderHome(); toast("Imagen de inicio cambiada.");
+    if (portada().id === p.id) return;
+    confirmarPortada(p);
   });
   const cur = $app.querySelector(".node.current"); if (cur && tab === "learn") setTimeout(() => cur.scrollIntoView({ block: "center", behavior: "smooth" }), 60);
   checkPortadas();
@@ -765,6 +771,26 @@ function checkPortadas() {
   back.querySelector("#pt-later").onclick = close;
   back.onclick = e => { if (e.target === back) close(); };
   back.querySelector("#pt-use").onclick = () => { S.portada = p.id; save(); close(); if (!L && $app.querySelector(".view")) renderHome(); toast("Imagen de inicio cambiada."); };
+}
+
+// Antes de cambiar la imagen de inicio desde el perfil, se pregunta
+function confirmarPortada(p) {
+  if (document.querySelector(".sheet-back")) return;
+  const back = document.createElement("div"); back.className = "sheet-back";
+  back.innerHTML = `<div class="sheet" role="dialog" aria-label="Cambiar la portada"><h2>¿Quieres cambiar tu portada de Dragolingüe?</h2>
+    <img src="${p.mini}" alt="${esc(p.alt || p.name)}" style="display:block;width:160px;max-width:60%;margin:12px auto 0;border-radius:16px;border:3px solid var(--line)">
+    <p style="margin:10px 0 0;text-align:center;font-weight:700">${esc(p.name)}</p>
+    <button class="big-btn" id="pc-si" style="margin-top:14px">Sí, cambiarla</button>
+    <button class="big-btn secondary" id="pc-no" style="margin-top:10px">No, dejarla como está</button></div>`;
+  document.body.appendChild(back);
+  const close = () => back.remove();
+  back.querySelector("#pc-no").onclick = close;
+  back.onclick = e => { if (e.target === back) close(); };
+  back.querySelector("#pc-si").onclick = () => {
+    S.portada = p.id; save(); close(); sfx("ok");
+    $app.querySelectorAll("[data-portada]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.portada === p.id)));
+    toast("Imagen de inicio cambiada.");
+  };
 }
 
 /* ---------- Compartir el progreso (la imagen se crea en el móvil; no se envía a ningún servidor) ---------- */
