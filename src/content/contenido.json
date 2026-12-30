@@ -1,5 +1,5 @@
 {
-  "version": 21,
+  "version": 22,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -1399,7 +1399,7 @@
       "tema": "Pan, augua, vin, leit, trunfas…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>en</b>, <b>con</b>, <b>ta</b> y <b>a</b> el artículo no cambia: <i>en la mesa</i>, <i>con es amigos</i>, <i>ta lo lugar</i>. Solo se junta con <b>de</b>: <b>d'o</b> (de + lo) y <b>d'es</b> (de + es): <i>d'o pan</i> (del pan), <i>d'es amigos</i> (de los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>set</b> (sed): <i>tiengo fambre</i>, <i>tiengo set</i>.</p>"
+        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>en</b>, <b>con</b>, <b>ta</b> y <b>a</b> el artículo no cambia: <i>en la mesa</i>, <i>con es amigos</i>, <i>ta lo lugar</i>. Solo se junta con <b>de</b>: <b>d'o</b> (de + lo), <b>d'a</b> (de + la) y <b>d'es</b> (de + es): <i>d'o pan</i> (del pan), <i>d'a casa</i> (de la casa), <i>d'es amigos</i> (de los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>set</b> (sed): <i>tiengo fambre</i>, <i>tiengo set</i>.</p>"
       },
       "vocabulario": [
         {
@@ -2187,7 +2187,7 @@
               "id": "u5-l3-e4",
               "t": "fill",
               "before": "Tiengo la",
-              "after": "de la casa.",
+              "after": "d'a casa.",
               "es": "Tengo la llave de la casa.",
               "options": [
                 "mesa",
@@ -4753,15 +4753,19 @@
     {
       "id": "u12",
       "titulo": "Tiempo libre y esportes",
-      "tema": "Me fa goi leyer, chugar, nadar…",
+      "tema": "Me fa goi leyer, dibuixar, fer una cursa…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi</i> (me gusta), <i>no me fa goi</i> (no me gusta), <i>¿te fa goi?</i> (¿te gusta?). Si lo que gusta es plural: <i>me fan goi las migas</i>.</p><p><b>Siempre</b>, <b>nunca</b> y <b>a vegadas</b> (a veces) dicen con qué frecuencia haces algo.</p><p>Fíjate: <b>leyer</b> (leer), <b>mosica</b> (música), <b>bicicleta</b> (bicicleta), <b>esporte</b> (deporte).</p>"
+        "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi lo esporte</i> (me gusta el deporte), <i>no me fa goi</i>, <i>¿te fa goi?</i> Si lo que gusta es plural: <i>me fan goi las migas</i>.</p><p>¿Con qué frecuencia? <b>siempre</b>, <b>de vegadas</b> (a veces), <b>de cabo cuan</b> (de vez en cuando) y <b>nunca</b>.</p><p>Ojo: con <b>nunca</b> y <b>tampoco</b> siempre va <b>no</b>, delante o detrás: <i>Nunca no nado en lo río</i> o <i>No nado nunca en lo río</i>. <i>Yo tampoco no canto</i>.</p><p>Más aficiones: <b>dibuixar</b> (dibujar), <b>fer una gambada</b> (dar un paseo), <b>fer una cursa</b> (hacer una excursión).</p>"
       },
       "vocabulario": [
         {
           "ar": "leyer",
           "es": "leer"
+        },
+        {
+          "ar": "dibuixar",
+          "es": "dibujar"
         },
         {
           "ar": "cantar",
@@ -4782,6 +4786,14 @@
         {
           "ar": "correr",
           "es": "correr"
+        },
+        {
+          "ar": "fer una gambada",
+          "es": "dar un paseo"
+        },
+        {
+          "ar": "fer una cursa",
+          "es": "hacer una excursión"
         },
         {
           "ar": "esporte",
@@ -4808,28 +4820,36 @@
           "es": "ganar"
         },
         {
-          "ar": "siempre",
-          "es": "siempre"
-        },
-        {
-          "ar": "nunca",
-          "es": "nunca"
-        },
-        {
-          "ar": "a vegadas",
-          "es": "a veces"
+          "ar": "perder",
+          "es": "perder"
         },
         {
           "ar": "chuego",
           "es": "juego"
         },
         {
-          "ar": "perder",
-          "es": "perder"
-        },
-        {
           "ar": "amigos",
           "es": "amigos"
+        },
+        {
+          "ar": "siempre",
+          "es": "siempre"
+        },
+        {
+          "ar": "nunca … no",
+          "es": "nunca"
+        },
+        {
+          "ar": "tampoco … no",
+          "es": "tampoco"
+        },
+        {
+          "ar": "de vegadas",
+          "es": "a veces"
+        },
+        {
+          "ar": "de cabo cuan",
+          "es": "de vez en cuando"
         },
         {
           "ar": "me fa goi",
@@ -4848,8 +4868,8 @@
               "answer": "leyer",
               "options": [
                 [
-                  "correr",
-                  "🏃"
+                  "dibuixar",
+                  "🎨"
                 ],
                 [
                   "bailar",
@@ -4864,16 +4884,16 @@
             {
               "id": "u12-l1-e2",
               "t": "pick",
-              "es": "cantar",
-              "answer": "cantar",
+              "es": "dibujar",
+              "answer": "dibuixar",
               "options": [
                 [
                   "correr",
                   "🏃"
                 ],
                 [
-                  "cantar",
-                  "🎤"
+                  "dibuixar",
+                  "🎨"
                 ],
                 [
                   "nadar",
@@ -4894,6 +4914,10 @@
                   "música"
                 ],
                 [
+                  "dibuixar",
+                  "dibujar"
+                ],
+                [
                   "nadar",
                   "nadar"
                 ]
@@ -4902,11 +4926,11 @@
             {
               "id": "u12-l1-e4",
               "t": "choice",
-              "ar": "Me fa goi leyer.",
+              "ar": "Me fa goi lo esporte.",
               "options": [
-                "Me gusta leer.",
-                "No me gusta leer.",
-                "Nunca nado en el río."
+                "Me gusta el deporte.",
+                "No me gusta el deporte.",
+                "Me gusta la música."
               ],
               "answer": 0
             },
@@ -4929,25 +4953,25 @@
               "es": "No me gusta bailar.",
               "answer": "No me fa goi bailar.",
               "tiles": [
+                "No",
+                "me",
+                "fa",
+                "goi",
                 "bailar.",
                 "gusta",
-                "me",
-                "le",
-                "No",
-                "fa",
-                "goi"
+                "fan"
               ]
             },
             {
               "id": "u12-l1-e7",
               "t": "choice",
-              "ar": "¿Te fa goi la mosica?",
+              "ar": "¿Te fa goi dibuixar?",
               "options": [
                 "¿Te gusta bailar?",
-                "A veces canto en casa.",
-                "¿Te gusta la música?"
+                "¿Te gusta dibujar?",
+                "No me gusta dibujar."
               ],
-              "answer": 2
+              "answer": 1
             },
             {
               "id": "u12-l1-e8",
@@ -4984,20 +5008,20 @@
             {
               "id": "u12-l2-e2",
               "t": "pick",
-              "es": "fútbol",
-              "answer": "futbol",
+              "es": "dar un paseo",
+              "answer": "fer una gambada",
               "options": [
                 [
-                  "equipo",
-                  "👥"
+                  "fer una cursa",
+                  "🥾"
                 ],
                 [
-                  "ganar",
-                  "🏆"
+                  "fer una gambada",
+                  "🚶"
                 ],
                 [
-                  "futbol",
-                  "⚽"
+                  "correr",
+                  "🏃"
                 ]
               ]
             },
@@ -5014,12 +5038,12 @@
                   "deporte"
                 ],
                 [
-                  "mosica",
-                  "música"
+                  "fer una gambada",
+                  "dar un paseo"
                 ],
                 [
-                  "leyer",
-                  "leer"
+                  "fer una cursa",
+                  "hacer una excursión"
                 ]
               ]
             },
@@ -5029,7 +5053,7 @@
               "ar": "Chugo a futbol.",
               "options": [
                 "Juegas al fútbol.",
-                "Voy en bicicleta.",
+                "Jugamos al fútbol.",
                 "Juego al fútbol."
               ],
               "answer": 2
@@ -5058,26 +5082,26 @@
                 "equipo",
                 "ha",
                 "ganau.",
-                "bicicleta.",
+                "perdiu.",
                 "juego"
               ]
             },
             {
               "id": "u12-l2-e7",
               "t": "choice",
-              "ar": "Voi en bicicleta.",
+              "ar": "Lo domingo femos una cursa ta lo mont.",
               "options": [
-                "Voy en bicicleta.",
-                "Vas en bicicleta.",
-                "Juego al fútbol."
+                "El domingo damos un paseo por el monte.",
+                "El domingo hacemos una excursión al monte.",
+                "El sábado hacemos una excursión al monte."
               ],
-              "answer": 0
+              "answer": 1
             },
             {
               "id": "u12-l2-e8",
               "t": "write",
-              "es": "Voy en bicicleta.",
-              "answer": "Voi en bicicleta."
+              "es": "Doy un paseo.",
+              "answer": "Foi una gambada."
             }
           ]
         },
@@ -5092,7 +5116,7 @@
               "answer": "siempre",
               "options": [
                 [
-                  "a vegadas",
+                  "de vegadas",
                   "🎲"
                 ],
                 [
@@ -5112,8 +5136,8 @@
               "answer": "nunca",
               "options": [
                 [
-                  "amigos",
-                  "🤝"
+                  "de cabo cuan",
+                  "⏳"
                 ],
                 [
                   "siempre",
@@ -5130,20 +5154,20 @@
               "t": "match",
               "pairs": [
                 [
-                  "a vegadas",
+                  "de vegadas",
                   "a veces"
+                ],
+                [
+                  "de cabo cuan",
+                  "de vez en cuando"
+                ],
+                [
+                  "siempre",
+                  "siempre"
                 ],
                 [
                   "chuego",
                   "juego"
-                ],
-                [
-                  "leyer",
-                  "leer"
-                ],
-                [
-                  "mosica",
-                  "música"
                 ]
               ]
             },
@@ -5154,54 +5178,94 @@
               "options": [
                 "Jorge nunca juega con los amigos.",
                 "Jorge siempre juega con los amigos.",
-                "Juego al fútbol."
+                "Jorge a veces juega con los amigos."
               ],
               "answer": 1
             },
             {
               "id": "u12-l3-e5",
               "t": "fill",
-              "before": "",
+              "before": "Nunca",
               "after": "nado en lo río.",
               "es": "Nunca nado en el río.",
               "options": [
-                "Nunca",
-                "Siempre",
-                "A vegadas"
+                "no",
+                "siempre",
+                "de vegadas"
               ],
-              "answer": "Nunca"
+              "answer": "no"
             },
             {
               "id": "u12-l3-e6",
               "t": "build",
               "es": "Nunca nado en el río.",
-              "answer": "Nunca nado en lo río.",
+              "answer": "Nunca no nado en lo río.",
               "tiles": [
                 "Nunca",
+                "no",
                 "nado",
                 "en",
                 "lo",
                 "río.",
-                "juego",
-                "nunca"
+                "siempre",
+                "juego"
               ]
+            },
+            {
+              "id": "u12-l3-e9",
+              "t": "choice",
+              "ar": "No he veniu nunca ta Chaca.",
+              "options": [
+                "Nunca he venido a Jaca.",
+                "Siempre vengo a Jaca.",
+                "Ya he venido a Jaca."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "u12-l3-e10",
+              "t": "fill",
+              "before": "Yo tampoco",
+              "after": "canto.",
+              "es": "Yo tampoco canto.",
+              "options": [
+                "no",
+                "siempre",
+                "nunca"
+              ],
+              "answer": "no"
             },
             {
               "id": "u12-l3-e7",
               "t": "choice",
-              "ar": "A vegadas canto en casa.",
+              "ar": "De cabo cuan canto en casa.",
               "options": [
                 "Siempre canto en casa.",
-                "Me gusta leer.",
-                "A veces canto en casa."
+                "De vez en cuando canto en casa.",
+                "Nunca canto en casa."
               ],
-              "answer": 2
+              "answer": 1
+            },
+            {
+              "id": "u12-l3-e11",
+              "t": "build",
+              "es": "A veces juego al fútbol.",
+              "answer": "De vegadas chugo a futbol.",
+              "tiles": [
+                "De",
+                "vegadas",
+                "chugo",
+                "a",
+                "futbol.",
+                "nunca",
+                "juego"
+              ]
             },
             {
               "id": "u12-l3-e8",
               "t": "write",
               "es": "A veces canto en casa.",
-              "answer": "A vegadas canto en casa."
+              "answer": "De vegadas canto en casa."
             }
           ]
         },
@@ -5216,10 +5280,10 @@
     {
       "id": "u13",
       "titulo": "La ciudat y las botigas",
-      "tema": "Ciudat, botiga, crompar, ¿cuánto costa?",
+      "tema": "Carrera, replaceta, botiga, mercar, ¿cuánto costa?",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Una ciudad es una <b>ciudat</b> (plural <i>ciudaz</i>). Una tienda es una <b>botiga</b>, la panadería es el <b>forno</b> y la farmacia, la <b>botica</b>.</p><p>«Comprar» se dice <b>crompar</b>: <i>crompo pan en lo forno</i>.</p><p>Para preguntar el precio: <i>¿Cuánto costa?</i> Algo caro es <b>carero</b>; algo barato, <b>barato</b>.</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
+        "html": "<p>En la <b>ciudat</b> (plural <i>ciudaz</i>) hay <b>carreras</b> (calles), <b>callizos</b> (callejones), <b>replacetas</b> (plazoletas) y <b>bradín</b> (césped; en el monte, también es el prado). El ayuntamiento es la <b>casa d'a ciudat</b>, la <b>casa d'a villa</b> o la <b>casa d'o lugar</b>, según el tamaño del sitio.</p><p>Tiendas: la <b>botiga</b> (tienda), la <b>botica</b> (farmacia, ¡no las confundas!), la <b>carnecería</b> y la <b>pescatería</b>.</p><p>«Comprar» se dice <b>mercar</b>: <i>merco carne en la carnecería</i>. Para preguntar el precio: <i>¿Cuánto costa?</i> Algo gratis es <b>franco</b>. Se paga en la <b>caixa</b> (caja) y se lleva la compra en un <b>corbillo</b> (cesta).</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
       },
       "vocabulario": [
         {
@@ -5227,8 +5291,20 @@
           "es": "ciudad"
         },
         {
-          "ar": "plaza",
-          "es": "plaza"
+          "ar": "carrera",
+          "es": "calle"
+        },
+        {
+          "ar": "callizo",
+          "es": "callejón"
+        },
+        {
+          "ar": "replaceta",
+          "es": "plazoleta"
+        },
+        {
+          "ar": "bradín",
+          "es": "césped (y también «prado»)"
         },
         {
           "ar": "ilesia",
@@ -5237,6 +5313,14 @@
         {
           "ar": "hespital",
           "es": "hospital"
+        },
+        {
+          "ar": "casa d'a ciudat",
+          "es": "ayuntamiento (de una ciudad)"
+        },
+        {
+          "ar": "casa d'a villa · casa d'o lugar",
+          "es": "ayuntamiento (de una villa · de un pueblo)"
         },
         {
           "ar": "mercau",
@@ -5251,11 +5335,19 @@
           "es": "tienda"
         },
         {
-          "ar": "forno",
-          "es": "panadería"
+          "ar": "carnecería",
+          "es": "carnicería"
         },
         {
-          "ar": "crompar",
+          "ar": "pescatería",
+          "es": "pescadería"
+        },
+        {
+          "ar": "frutería",
+          "es": "frutería"
+        },
+        {
+          "ar": "mercar",
           "es": "comprar"
         },
         {
@@ -5279,20 +5371,24 @@
           "es": "mil"
         },
         {
-          "ar": "carero",
-          "es": "caro"
-        },
-        {
-          "ar": "barato",
-          "es": "barato"
-        },
-        {
           "ar": "precio",
           "es": "precio"
         },
         {
-          "ar": "ubierto",
-          "es": "abierto"
+          "ar": "franco",
+          "es": "gratis"
+        },
+        {
+          "ar": "caixa",
+          "es": "caja"
+        },
+        {
+          "ar": "corbillo",
+          "es": "cesta"
+        },
+        {
+          "ar": "ubierto · zarrau",
+          "es": "abierto · cerrado"
         }
       ],
       "lecciones": [
@@ -5315,28 +5411,28 @@
                   "🏥"
                 ],
                 [
-                  "plaza",
-                  "⛲"
+                  "carrera",
+                  "🛣️"
                 ]
               ]
             },
             {
               "id": "u13-l1-e2",
               "t": "pick",
-              "es": "plaza",
-              "answer": "plaza",
+              "es": "calle",
+              "answer": "carrera",
               "options": [
+                [
+                  "callizo",
+                  "🏘️"
+                ],
+                [
+                  "carrera",
+                  "🛣️"
+                ],
                 [
                   "ilesia",
                   "⛪"
-                ],
-                [
-                  "plaza",
-                  "⛲"
-                ],
-                [
-                  "mercau",
-                  "🧺"
                 ]
               ]
             },
@@ -5353,8 +5449,8 @@
                   "hospital"
                 ],
                 [
-                  "mercau",
-                  "mercado"
+                  "carrera",
+                  "calle"
                 ],
                 [
                   "botica",
@@ -5365,11 +5461,11 @@
             {
               "id": "u13-l1-e4",
               "t": "choice",
-              "ar": "La botica ye en la plaza.",
+              "ar": "La botica ye en la replaceta.",
               "options": [
-                "La tienda está en la plaza.",
-                "La farmacia está en la plaza.",
-                "El hospital es grande."
+                "La tienda está en la plazoleta.",
+                "La farmacia está en la plazoleta.",
+                "La farmacia está en la calle."
               ],
               "answer": 1
             },
@@ -5377,8 +5473,8 @@
               "id": "u13-l1-e5",
               "t": "fill",
               "before": "La",
-              "after": "ye en la plaza.",
-              "es": "La iglesia está en la plaza.",
+              "after": "ye en la replaceta.",
+              "es": "La iglesia está en la plazoleta.",
               "options": [
                 "ilesia",
                 "hespital",
@@ -5387,38 +5483,60 @@
               "answer": "ilesia"
             },
             {
+              "id": "u13-l1-e9",
+              "t": "pick",
+              "es": "césped",
+              "answer": "bradín",
+              "options": [
+                [
+                  "bradín",
+                  "🌱"
+                ],
+                [
+                  "replaceta",
+                  "⛲"
+                ],
+                [
+                  "callizo",
+                  "🏘️"
+                ]
+              ]
+            },
+            {
               "id": "u13-l1-e6",
               "t": "build",
-              "es": "Hay un mercado en la ciudad.",
-              "answer": "Bi ha un mercau en la ciudat.",
+              "es": "El ayuntamiento está en la calle mayor.",
+              "answer": "La casa d'a ciudat ye en la carrera mayor.",
               "tiles": [
-                "Bi",
-                "ha",
-                "un",
-                "mercau",
+                "La",
+                "casa",
+                "d'a",
+                "ciudat",
+                "ye",
                 "en",
                 "la",
-                "ciudat.",
-                "iglesia",
-                "está"
+                "carrera",
+                "mayor.",
+                "calle",
+                "lo"
               ]
             },
             {
               "id": "u13-l1-e7",
               "t": "choice",
-              "ar": "L'hespital ye gran.",
+              "ar": "L'hespital ye en un callizo.",
               "options": [
-                "La iglesia es grande.",
-                "El hospital es grande.",
-                "¿Dónde está la tienda?"
+                "El hospital está en una calle.",
+                "El hospital está en un callejón.",
+                "La iglesia está en un callejón."
               ],
               "answer": 1
             },
             {
               "id": "u13-l1-e8",
               "t": "write",
-              "es": "El hospital es grande.",
-              "answer": "L'hespital ye gran."
+              "es": "El ayuntamiento está en la plazoleta.",
+              "answer": "La casa d'a ciudat ye en la replaceta."
             }
           ]
         },
@@ -5437,8 +5555,8 @@
                   "💶"
                 ],
                 [
-                  "forno",
-                  "🥖"
+                  "carnecería",
+                  "🥩"
                 ],
                 [
                   "botiga",
@@ -5449,20 +5567,20 @@
             {
               "id": "u13-l2-e2",
               "t": "pick",
-              "es": "panadería",
-              "answer": "forno",
+              "es": "carnicería",
+              "answer": "carnecería",
               "options": [
                 [
-                  "vender",
-                  "🏷️"
+                  "pescatería",
+                  "🐟"
                 ],
                 [
                   "botiga",
                   "🏪"
                 ],
                 [
-                  "forno",
-                  "🥖"
+                  "carnecería",
+                  "🥩"
                 ]
               ]
             },
@@ -5471,12 +5589,12 @@
               "t": "match",
               "pairs": [
                 [
-                  "crompar",
+                  "mercar",
                   "comprar"
                 ],
                 [
-                  "forno",
-                  "panadería"
+                  "pescatería",
+                  "pescadería"
                 ],
                 [
                   "diners",
@@ -5491,11 +5609,11 @@
             {
               "id": "u13-l2-e4",
               "t": "choice",
-              "ar": "Tresa crompa pan en lo forno.",
+              "ar": "Tresa merca peix en la pescatería.",
               "options": [
-                "Teresa compra pan en la panadería.",
-                "Teresa compra pan en la tienda.",
-                "¿Dónde está la tienda?"
+                "Teresa compra pescado en la pescadería.",
+                "Teresa compra carne en la carnicería.",
+                "Teresa vende pescado en la pescadería."
               ],
               "answer": 0
             },
@@ -5503,14 +5621,14 @@
               "id": "u13-l2-e5",
               "t": "fill",
               "before": "",
-              "after": "pan en lo forno.",
-              "es": "Compro pan en la panadería.",
+              "after": "carne en la carnecería.",
+              "es": "Compro carne en la carnicería.",
               "options": [
-                "Crompo",
+                "Merco",
                 "Vendo",
                 "Pago"
               ],
-              "answer": "Crompo"
+              "answer": "Merco"
             },
             {
               "id": "u13-l2-e6",
@@ -5522,18 +5640,18 @@
                 "ye",
                 "la",
                 "botiga?",
-                "tienda",
-                "compro"
+                "botica?",
+                "tienda"
               ]
             },
             {
               "id": "u13-l2-e7",
               "t": "choice",
-              "ar": "La botiga ye zarrada.",
+              "ar": "La carnecería ye zarrada.",
               "options": [
-                "La farmacia está cerrada.",
-                "La tienda está cerrada.",
-                "El hospital es grande."
+                "La pescadería está cerrada.",
+                "La carnicería está cerrada.",
+                "La carnicería está abierta."
               ],
               "answer": 1
             },
@@ -5556,12 +5674,12 @@
               "answer": "cient",
               "options": [
                 [
-                  "barato",
-                  "🪙"
+                  "mil",
+                  "🔢"
                 ],
                 [
-                  "carero",
-                  "💰"
+                  "franco",
+                  "🆓"
                 ],
                 [
                   "cient",
@@ -5572,20 +5690,20 @@
             {
               "id": "u13-l3-e2",
               "t": "pick",
-              "es": "mil",
-              "answer": "mil",
+              "es": "gratis",
+              "answer": "franco",
               "options": [
                 [
-                  "mil",
-                  "🔢"
+                  "caixa",
+                  "📦"
                 ],
                 [
-                  "barato",
-                  "🪙"
+                  "franco",
+                  "🆓"
                 ],
                 [
-                  "cient",
-                  "💯"
+                  "corbillo",
+                  "🧺"
                 ]
               ]
             },
@@ -5594,59 +5712,59 @@
               "t": "match",
               "pairs": [
                 [
-                  "carero",
-                  "caro"
+                  "franco",
+                  "gratis"
                 ],
                 [
                   "cient",
                   "cien"
                 ],
                 [
-                  "botiga",
-                  "tienda"
+                  "caixa",
+                  "caja"
                 ],
                 [
-                  "ubierto",
-                  "abierto"
+                  "corbillo",
+                  "cesta"
                 ]
               ]
             },
             {
               "id": "u13-l3-e4",
               "t": "choice",
-              "ar": "¿Cuánto costa lo pan?",
+              "ar": "¿Cuánto costa lo corbillo?",
               "options": [
-                "¿Cuánto cuesta el libro?",
-                "La farmacia está en la plaza.",
-                "¿Cuánto cuesta el pan?"
+                "¿Cuánto cuesta la cesta?",
+                "¿Cuánto cuesta la caja?",
+                "¿Dónde está la cesta?"
               ],
-              "answer": 2
+              "answer": 0
             },
             {
               "id": "u13-l3-e5",
               "t": "fill",
-              "before": "Lo libro ye",
+              "before": "Hue lo pan ye",
               "after": ".",
-              "es": "El libro es caro.",
+              "es": "Hoy el pan es gratis.",
               "options": [
-                "carero",
-                "barato",
-                "ubierto"
+                "franco",
+                "cient",
+                "precio"
               ],
-              "answer": "carero"
+              "answer": "franco"
             },
             {
               "id": "u13-l3-e6",
               "t": "build",
-              "es": "El libro es barato.",
-              "answer": "Lo libro ye barato.",
+              "es": "Paga en la caja.",
+              "answer": "Paga en la caixa.",
               "tiles": [
-                "Lo",
-                "libro",
-                "ye",
-                "barato.",
-                "cuesta",
-                "mil"
+                "Paga",
+                "en",
+                "la",
+                "caixa.",
+                "caja",
+                "lo"
               ]
             },
             {
@@ -5656,7 +5774,7 @@
               "options": [
                 "La camisa cuesta diez euros.",
                 "La camisa cuesta cien euros.",
-                "El hospital es grande."
+                "La camisa cuesta mil euros."
               ],
               "answer": 1
             },
@@ -7162,7 +7280,7 @@
       "lecciones": [
         {
           "id": "u17-l1",
-          "nombre": "Fiestas de l'año",
+          "nombre": "Fiestas d'o año",
           "ejercicios": [
             {
               "id": "u17-l1-e1",
