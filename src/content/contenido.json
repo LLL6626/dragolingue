@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -65,11 +65,11 @@
   "unidades": [
     {
       "id": "u1",
-      "titulo": "Saludos y presentaciones",
+      "titulo": "Saludos y presentacions",
       "tema": "Saludar, presentarte y despedirte",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>gracias</td><td>gracias</td></tr></table> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p>"
+        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>mersi</td><td>gracias</td></tr></table> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p>"
       },
       "vocabulario": [
         {
@@ -93,7 +93,7 @@
           "es": "adiós"
         },
         {
-          "ar": "gracias",
+          "ar": "mersi",
           "es": "gracias"
         },
         {
@@ -142,14 +142,14 @@
               "id": "u1-l1-e1",
               "t": "pick",
               "es": "gracias",
-              "answer": "gracias",
+              "answer": "mersi",
               "options": [
                 [
                   "ola",
                   "👋"
                 ],
                 [
-                  "gracias",
+                  "mersi",
                   "🙏"
                 ],
                 [
@@ -192,7 +192,7 @@
             {
               "id": "u1-l1-e4",
               "t": "choice",
-              "ar": "Muit bien, gracias.",
+              "ar": "Muit bien, mersi.",
               "options": [
                 "Mucho, gracias.",
                 "Muy bien, gracias.",
@@ -204,11 +204,11 @@
               "id": "u1-l1-e5",
               "t": "build",
               "es": "Muy bien, gracias.",
-              "answer": "Muit bien, gracias.",
+              "answer": "Muit bien, mersi.",
               "tiles": [
                 "Muit",
                 "bien,",
-                "gracias.",
+                "mersi.",
                 "adiós",
                 "no"
               ]
@@ -226,7 +226,7 @@
                   "hola"
                 ],
                 [
-                  "gracias",
+                  "mersi",
                   "gracias"
                 ]
               ]
@@ -364,7 +364,7 @@
                   "🙋"
                 ],
                 [
-                  "gracias",
+                  "mersi",
                   "🙏"
                 ]
               ]
@@ -449,7 +449,7 @@
       "tema": "Quién es quién: personas, el verbo ser y la familia",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>El verbo <b>ser</b> en presente:</p> <table><tr><td>yo soi</td><td>yo soy</td></tr><tr><td>tu yes</td><td>tú eres</td></tr><tr><td>él / ella ye</td><td>él / ella es</td></tr> <tr><td>nusatros somos</td><td>nosotros somos</td></tr><tr><td>vusatros soz</td><td>vosotros sois</td></tr><tr><td>ellos / ellas son</td><td>ellos / ellas son</td></tr></table> <p>Para decir «mi» se usa el artículo con <b>mío / mía</b>: <i>lo mío pai</i> (mi padre), <i>la mía mai</i> (mi madre), <i>lo mío amigo</i>, <i>la mía habitación</i>.</p> <p>Muchas palabras terminan en <b>-et / -eta</b>: <i>chiquet</i>, <i>chiqueta</i> (muchacho, muchacha).</p>"
+        "html": "<p>El verbo <b>ser</b> en presente:</p> <table><tr><td>yo soi</td><td>yo soy</td></tr><tr><td>tu yes</td><td>tú eres</td></tr><tr><td>él / ella ye</td><td>él / ella es</td></tr> <tr><td>nusatros somos</td><td>nosotros somos</td></tr><tr><td>vusatros soz</td><td>vosotros sois</td></tr><tr><td>ells / ellas son</td><td>ellos / ellas son</td></tr></table> <p>Para decir «mi» se usa siempre el artículo con <b>mío / mía</b>, también con la familia: <i>lo mío pai</i> (mi padre), <i>la mía mai</i> (mi madre), <i>lo mío amigo</i>, <i>la mía habitación</i>.</p> <p>Muchas palabras terminan en <b>-et / -eta</b>: <i>chiquet</i>, <i>chiqueta</i> (muchacho, muchacha).</p>"
       },
       "vocabulario": [
         {
@@ -481,7 +481,7 @@
           "es": "mujer"
         },
         {
-          "ar": "niño / niña",
+          "ar": "nino / nina",
           "es": "niño / niña"
         },
         {
@@ -517,7 +517,7 @@
           "es": "hijo / hija"
         },
         {
-          "ar": "lolo / güela",
+          "ar": "güelo / güela",
           "es": "abuelo / abuela"
         },
         {
@@ -549,7 +549,7 @@
                   "👩"
                 ],
                 [
-                  "niña",
+                  "nina",
                   "👧"
                 ]
               ]
@@ -558,10 +558,10 @@
               "id": "u2-l1-e2",
               "t": "pick",
               "es": "niño",
-              "answer": "niño",
+              "answer": "nino",
               "options": [
                 [
-                  "niña",
+                  "nina",
                   "👧"
                 ],
                 [
@@ -569,7 +569,7 @@
                   "👨"
                 ],
                 [
-                  "niño",
+                  "nino",
                   "👦"
                 ]
               ]
@@ -607,7 +607,7 @@
                   "maestra"
                 ],
                 [
-                  "niño",
+                  "nino",
                   "niño"
                 ]
               ]
@@ -615,7 +615,7 @@
             {
               "id": "u2-l1-e5",
               "t": "choice",
-              "ar": "Una niña y un niño.",
+              "ar": "Una nina y un nino.",
               "options": [
                 "Una mujer y un hombre.",
                 "Una niña y un niño.",
@@ -630,7 +630,7 @@
               "after": "y un hombre.",
               "es": "Una mujer y un hombre.",
               "options": [
-                "niño",
+                "nino",
                 "muller",
                 "mayestro"
               ],
@@ -640,7 +640,7 @@
               "id": "u2-l1-w",
               "t": "write",
               "es": "Una niña y un niño.",
-              "answer": "Una niña y un niño."
+              "answer": "Una nina y un nino."
             }
           ]
         },
@@ -676,7 +676,7 @@
               "id": "u2-l2-e3",
               "t": "fill",
               "before": "Ella",
-              "after": "una niña.",
+              "after": "una nina.",
               "es": "Ella es una niña.",
               "options": [
                 "ye",
@@ -763,7 +763,7 @@
               "answer": "güela",
               "options": [
                 [
-                  "lolo",
+                  "güelo",
                   "👴"
                 ],
                 [
@@ -791,7 +791,7 @@
                   "👶"
                 ],
                 [
-                  "lolo",
+                  "güelo",
                   "👴"
                 ]
               ]
@@ -813,7 +813,7 @@
                   "hijo"
                 ],
                 [
-                  "lolo",
+                  "güelo",
                   "abuelo"
                 ]
               ]
@@ -832,12 +832,12 @@
             {
               "id": "u2-l3-e5",
               "t": "fill",
-              "before": "Mi",
+              "before": "La mía",
               "after": "ye mayestra.",
               "es": "Mi madre es maestra.",
               "options": [
-                "pai",
-                "lolo",
+                "chirmana",
+                "güela",
                 "mai"
               ],
               "answer": "mai"
@@ -846,14 +846,14 @@
               "id": "u2-l3-e6",
               "t": "build",
               "es": "Él es mi hermano.",
-              "answer": "Él ye mi chirmán.",
+              "answer": "Él ye lo mío chirmán.",
               "tiles": [
                 "Él",
                 "ye",
-                "mi",
-                "chirmán.",
                 "lo",
                 "mío",
+                "chirmán.",
+                "mi",
                 "chirmana."
               ]
             },
@@ -886,7 +886,7 @@
     },
     {
       "id": "u3",
-      "titulo": "Números y colores",
+      "titulo": "Numeros y colors",
       "tema": "D'o zero a o vinte · blanco, royo, amariello…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -1093,7 +1093,7 @@
             {
               "id": "u3-l1-e7",
               "t": "choice",
-              "ar": "Tiene dos niños.",
+              "ar": "Tiene dos ninos.",
               "options": [
                 "Tiene dos niños.",
                 "Tiene dos hermanos.",
@@ -1373,11 +1373,11 @@
     },
     {
       "id": "u4",
-      "titulo": "Comida y bebida",
+      "titulo": "Minchar y beber",
       "tema": "Pan, augua, vin, leit, trunfas…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>los uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>de</b>, <b>en</b> y <b>con</b> se usa <b>o, a, os, as</b>: <i>d'o pan</i> (del pan), <i>en a mesa</i> (en la mesa), <i>con os amigos</i> (con los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>sete</b> (sed): <i>tiengo fambre</i>, <i>tiengo sete</i>.</p>"
+        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>en</b>, <b>con</b>, <b>ta</b> y <b>a</b> el artículo no cambia: <i>en la mesa</i>, <i>con es amigos</i>, <i>ta lo lugar</i>. Solo se junta con <b>de</b>: <b>d'o</b> (de + lo) y <b>d'es</b> (de + es): <i>d'o pan</i> (del pan), <i>d'es amigos</i> (de los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>sete</b> (sed): <i>tiengo fambre</i>, <i>tiengo sete</i>.</p>"
       },
       "vocabulario": [
         {
@@ -1461,7 +1461,7 @@
           "es": "querría"
         },
         {
-          "ar": "lo · la · los · las",
+          "ar": "lo · la · es · las",
           "es": "el · la · los · las"
         }
       ],
@@ -1710,14 +1710,14 @@
         },
         {
           "id": "u4-l3",
-          "nombre": "Lo, la, los, las",
+          "nombre": "Lo, la, es, las",
           "ejercicios": [
             {
               "id": "u4-l3-e1",
               "t": "match",
               "pairs": [
                 [
-                  "los uegos",
+                  "es uegos",
                   "los huevos"
                 ],
                 [
@@ -1756,14 +1756,14 @@
               "options": [
                 "lo",
                 "la",
-                "los"
+                "es"
               ],
               "answer": "la"
             },
             {
               "id": "u4-l3-e4",
               "t": "choice",
-              "ar": "Las trunfas y los uegos.",
+              "ar": "Las trunfas y es uegos.",
               "options": [
                 "Las patatas y los huevos.",
                 "Las judías y los huevos.",
@@ -1800,9 +1800,9 @@
               "id": "u4-l3-w",
               "t": "write",
               "es": "Las patatas y los huevos.",
-              "answer": "Las trunfas y los uegos.",
+              "answer": "Las trunfas y es uegos.",
               "alt": [
-                "Las trunfas y los güegos."
+                "Las trunfas y es güegos."
               ]
             }
           ]
@@ -1821,7 +1821,7 @@
       "tema": "Cambra, cocina, finestra, leito…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para decir «hay» se usa <b>bi ha</b>: <i>en a habitación bi ha una cama</i> (en la habitación hay una cama).</p><p>Para decir «no hay ninguno» se refuerza con <b>garra</b>: <i>no bi ha garra silla</i>.</p><p>La <b>cadiera</b> no es una silla: es el banco de madera junto al <b>fogaril</b> (el hogar), típico de las casas del Pirineo.</p>"
+        "html": "<p>Para decir «hay» se usa <b>bi ha</b>: <i>en la habitación bi ha una cama</i> (en la habitación hay una cama).</p><p>Para decir «no hay ninguno» se refuerza con <b>garra</b>: <i>no bi ha garra silla</i>.</p><p>La <b>cadiera</b> no es una silla: es el banco de madera junto al <b>fogaril</b> (el hogar), típico de las casas del Pirineo.</p>"
       },
       "vocabulario": [
         {
@@ -2007,7 +2007,7 @@
             {
               "id": "u5-l2-e1",
               "t": "choice",
-              "ar": "En a habitación bi ha una cama.",
+              "ar": "En l'habitación bi ha una cama.",
               "options": [
                 "En la habitación hay una cama.",
                 "En la cocina hay una mesa.",
@@ -2018,7 +2018,7 @@
             {
               "id": "u5-l2-e2",
               "t": "fill",
-              "before": "En a cocina",
+              "before": "En la cocina",
               "after": "una mesa.",
               "es": "En la cocina hay una mesa.",
               "options": [
@@ -2057,15 +2057,15 @@
               "id": "u5-l2-e5",
               "t": "build",
               "es": "En la casa hay dos puertas.",
-              "answer": "En a casa bi ha dos puertas.",
+              "answer": "En la casa bi ha dos puertas.",
               "tiles": [
-                "casa",
-                "dos",
                 "En",
+                "la",
+                "casa",
                 "bi",
-                "puertas.",
-                "a",
                 "ha",
+                "dos",
+                "puertas.",
                 "tiene"
               ]
             },
@@ -2126,7 +2126,7 @@
             {
               "id": "u5-l3-e3",
               "t": "choice",
-              "ar": "Bi ha un fogaril en a cocina.",
+              "ar": "Bi ha un fogaril en la cocina.",
               "options": [
                 "Hay un hogar en la cocina.",
                 "Hay una mesa en la cocina.",
@@ -2138,7 +2138,7 @@
               "id": "u5-l3-e4",
               "t": "fill",
               "before": "Tiengo la",
-              "after": "d'a casa.",
+              "after": "de la casa.",
               "es": "Tengo la llave de la casa.",
               "options": [
                 "mesa",
@@ -2158,7 +2158,7 @@
                 "y",
                 "la",
                 "silla.",
-                "Los",
+                "Es",
                 "mesa."
               ]
             },
@@ -2166,7 +2166,7 @@
               "id": "u5-l3-w",
               "t": "write",
               "es": "Hay un hogar en la cocina.",
-              "answer": "Bi ha un fogaril en a cocina."
+              "answer": "Bi ha un fogaril en la cocina."
             }
           ]
         },
@@ -2180,11 +2180,11 @@
     },
     {
       "id": "u6",
-      "titulo": "El cuerpo",
+      "titulo": "Lo cuerpo",
       "tema": "Cabeza, uellos, orellas, man, garra…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Ojo con <b>garra</b>: en aragonés es la <b>pierna</b>.</p><p>Plurales que hay que aprender: <i>man → mans</i>, <i>piet → piez</i>, <i>uello → uellos</i>, <i>gran → grans</i>.</p><p>Para describir: <i>tiene los uellos grans</i> (tiene los ojos grandes).</p><p>Si algo duele: <i>me fa mal lo tozuelo</i> (me duele la cabeza).</p>"
+        "html": "<p>Ojo con <b>garra</b>: en aragonés es la <b>pierna</b>.</p><p>Plurales que hay que aprender: <i>man → mans</i>, <i>piet → piez</i>, <i>uello → uellos</i>, <i>gran → grans</i>.</p><p>Para describir: <i>tiene es uellos grans</i> (tiene los ojos grandes).</p><p>Si algo duele: <i>me fa mal lo tozuelo</i> (me duele la cabeza).</p>"
       },
       "vocabulario": [
         {
@@ -2330,7 +2330,7 @@
             {
               "id": "u6-l1-e5",
               "t": "choice",
-              "ar": "Tiene los uellos verdes.",
+              "ar": "Tiene es uellos verdes.",
               "options": [
                 "Tiene las orejas verdes.",
                 "Tiene los ojos verdes.",
@@ -2355,7 +2355,7 @@
               "id": "u6-l1-w",
               "t": "write",
               "es": "Tiene los ojos verdes.",
-              "answer": "Tiene los uellos verdes."
+              "answer": "Tiene es uellos verdes."
             }
           ]
         },
@@ -2441,7 +2441,7 @@
             {
               "id": "u6-l2-e5",
               "t": "choice",
-              "ar": "Los piez y las mans.",
+              "ar": "Es piez y las mans.",
               "options": [
                 "Las piernas y los brazos.",
                 "Los pies y las manos.",
@@ -2467,7 +2467,7 @@
               "id": "u6-l2-w",
               "t": "write",
               "es": "Los pies y las manos.",
-              "answer": "Los piez y las mans."
+              "answer": "Es piez y las mans."
             }
           ]
         },
@@ -2478,7 +2478,7 @@
             {
               "id": "u6-l3-e1",
               "t": "choice",
-              "ar": "Tiene los uellos grans.",
+              "ar": "Tiene es uellos grans.",
               "options": [
                 "Tiene los ojos grandes.",
                 "Tiene las orejas grandes.",
@@ -2517,7 +2517,7 @@
               "options": [
                 "gran",
                 "grans",
-                "niño"
+                "nino"
               ],
               "answer": "grans"
             },
@@ -2550,7 +2550,7 @@
               "id": "u6-l3-w",
               "t": "write",
               "es": "Tiene los ojos grandes.",
-              "answer": "Tiene los uellos grans."
+              "answer": "Tiene es uellos grans."
             }
           ]
         },
@@ -2564,7 +2564,7 @@
     },
     {
       "id": "u7",
-      "titulo": "Animales y naturaleza",
+      "titulo": "Animals y naturaleza",
       "tema": "Can, mixín, onso, ibón, mont…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -2620,7 +2620,7 @@
           "es": "río"
         },
         {
-          "ar": "niño / niña",
+          "ar": "chicot / chicota",
           "es": "pequeño / pequeña"
         }
       ],
@@ -2843,7 +2843,7 @@
             {
               "id": "u7-l2-e5",
               "t": "choice",
-              "ar": "En o mont bi ha vacas y crabas.",
+              "ar": "En lo mont bi ha vacas y crabas.",
               "options": [
                 "En el monte hay vacas y cabras.",
                 "En el monte hay ovejas y cabras.",
@@ -2854,7 +2854,7 @@
             {
               "id": "u7-l2-e6",
               "t": "fill",
-              "before": "En o Pirineo bi ha",
+              "before": "En lo Pirineo bi ha",
               "after": ".",
               "es": "En el Pirineo hay osos.",
               "options": [
@@ -2882,7 +2882,7 @@
               "id": "u7-l2-w",
               "t": "write",
               "es": "En el monte hay vacas y cabras.",
-              "answer": "En o mont bi ha vacas y crabas."
+              "answer": "En lo mont bi ha vacas y crabas."
             }
           ]
         },
@@ -2955,7 +2955,7 @@
             {
               "id": "u7-l3-e4",
               "t": "choice",
-              "ar": "Bi ha un onso en o mont.",
+              "ar": "Bi ha un onso en lo mont.",
               "options": [
                 "Hay un oso en el río.",
                 "Hay un perro en el monte.",
@@ -2966,7 +2966,7 @@
             {
               "id": "u7-l3-e5",
               "t": "fill",
-              "before": "En o mont bi ha un",
+              "before": "En lo mont bi ha un",
               "after": ".",
               "es": "En el monte hay un lago.",
               "options": [
@@ -2995,7 +2995,7 @@
               "id": "u7-l3-w",
               "t": "write",
               "es": "Hay un oso en el monte.",
-              "answer": "Bi ha un onso en o mont."
+              "answer": "Bi ha un onso en lo mont."
             }
           ]
         },
@@ -3013,7 +3013,7 @@
       "tema": "Luns, chinero, agüerro, hibierno…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los días de la semana: <i>luns, martes, mierques, chueves, viernes, sabado, domingo</i>.</p><p>Palabras para situarte en el tiempo:</p><table><tr><td>hue</td><td>hoy</td></tr><tr><td>ahier</td><td>ayer</td></tr><tr><td>manyana</td><td>mañana</td></tr><tr><td>agora</td><td>ahora</td></tr></table><p>Los meses que más cambian: <b>chiner</b> (enero), <b>chunio</b>, <b>chulio</b> y <b>aviento</b> (diciembre).</p><p>El <b>orache</b> es el tiempo que hace: <i>fa sol</i>, <i>fa frío</i>, <i>pleve</i> (de <b>plever</b>, llover).</p>"
+        "html": "<p>Los días de la semana: <i>luns, martes, miercres, chueves, viernes, sabado, domingo</i>.</p><p>Palabras para situarte en el tiempo:</p><table><tr><td>hue</td><td>hoy</td></tr><tr><td>ahier</td><td>ayer</td></tr><tr><td>manyana</td><td>mañana</td></tr><tr><td>agora</td><td>ahora</td></tr></table><p>Los meses que más cambian: <b>chinero</b> (enero), <b>chunio</b>, <b>chulio</b> y <b>aviento</b> (diciembre).</p><p>El <b>orache</b> es el tiempo que hace: <i>fa sol</i>, <i>fa frío</i>, <i>pleve</i> (de <b>plever</b>, llover).</p>"
       },
       "vocabulario": [
         {
@@ -3025,7 +3025,7 @@
           "es": "martes"
         },
         {
-          "ar": "mierques",
+          "ar": "miercres",
           "es": "miércoles"
         },
         {
@@ -3041,7 +3041,7 @@
           "es": "sábado · domingo"
         },
         {
-          "ar": "chiner",
+          "ar": "chinero",
           "es": "enero"
         },
         {
@@ -3100,7 +3100,7 @@
       "lecciones": [
         {
           "id": "u8-l1",
-          "nombre": "Los días",
+          "nombre": "Es días",
           "ejercicios": [
             {
               "id": "u8-l1-e1",
@@ -3111,7 +3111,7 @@
                   "lunes"
                 ],
                 [
-                  "mierques",
+                  "miercres",
                   "miércoles"
                 ],
                 [
@@ -3160,7 +3160,7 @@
             {
               "id": "u8-l1-e4",
               "t": "fill",
-              "before": "Hue ye mierques, manyana ye",
+              "before": "Hue ye miercres, manyana ye",
               "after": ".",
               "es": "Hoy es miércoles, mañana es jueves.",
               "options": [
@@ -3204,14 +3204,14 @@
         },
         {
           "id": "u8-l2",
-          "nombre": "Los meses",
+          "nombre": "Es meses",
           "ejercicios": [
             {
               "id": "u8-l2-e1",
               "t": "match",
               "pairs": [
                 [
-                  "chiner",
+                  "chinero",
                   "enero"
                 ],
                 [
@@ -3237,7 +3237,7 @@
               "options": [
                 "aviento",
                 "octubre",
-                "chiner"
+                "chinero"
               ],
               "answer": "octubre"
             },
@@ -3261,7 +3261,7 @@
                   "septiembre"
                 ],
                 [
-                  "chiner",
+                  "chinero",
                   "enero"
                 ],
                 [
@@ -3278,10 +3278,10 @@
               "id": "u8-l2-e5",
               "t": "build",
               "es": "En enero hace frío.",
-              "answer": "En chiner fa frío.",
+              "answer": "En chinero fa frío.",
               "tiles": [
                 "En",
-                "chiner",
+                "chinero",
                 "fa",
                 "frío.",
                 "aviento",
@@ -3427,7 +3427,7 @@
     },
     {
       "id": "u9",
-      "titulo": "Viajes y lugares",
+      "titulo": "Viaches y lugars",
       "tema": "Uesca, Chaca, puent, camín…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -3554,7 +3554,7 @@
             {
               "id": "u9-l1-e5",
               "t": "choice",
-              "ar": "Mi mai ye de Balbastro.",
+              "ar": "La mía mai ye de Balbastro.",
               "options": [
                 "Mi madre es de Barbastro.",
                 "Mi madre vive en Barbastro.",
@@ -3657,7 +3657,7 @@
         },
         {
           "id": "u9-l3",
-          "nombre": "Por lo camín",
+          "nombre": "Per lo camín",
           "ejercicios": [
             {
               "id": "u9-l3-e1",
@@ -3724,7 +3724,7 @@
             {
               "id": "u9-l3-e4",
               "t": "choice",
-              "ar": "Bi ha un puent en o lugar.",
+              "ar": "Bi ha un puent en lo lugar.",
               "options": [
                 "Hay un puente en el pueblo.",
                 "Hay un camino en el pueblo.",
@@ -3765,7 +3765,7 @@
               "id": "u9-l3-w",
               "t": "write",
               "es": "Hay un puente en el pueblo.",
-              "answer": "Bi ha un puent en o lugar."
+              "answer": "Bi ha un puent en lo lugar."
             }
           ]
         },
@@ -3896,8 +3896,8 @@
             {
               "id": "u10-l1-e3",
               "t": "fill",
-              "before": "Los niños",
-              "after": "en a plaza.",
+              "before": "Es ninos",
+              "after": "en la plaza.",
               "es": "Los niños juegan en la plaza.",
               "options": [
                 "minchan",
@@ -3931,7 +3931,7 @@
             {
               "id": "u10-l1-e5",
               "t": "choice",
-              "ar": "Lo niño plora.",
+              "ar": "Lo nino plora.",
               "options": [
                 "El niño juega.",
                 "El niño come.",
@@ -3955,7 +3955,7 @@
               "id": "u10-l1-w",
               "t": "write",
               "es": "El niño llora.",
-              "answer": "Lo niño plora."
+              "answer": "Lo nino plora."
             }
           ]
         },
@@ -4120,7 +4120,7 @@
             {
               "id": "u10-l3-e5",
               "t": "choice",
-              "ar": "Mi chirmán ha baixau d'o mont.",
+              "ar": "Lo mío chirmán ha baixau d'o mont.",
               "options": [
                 "Mi hermano ha subido al monte.",
                 "Mi hermano ha bajado del monte.",
@@ -4146,11 +4146,11 @@
     },
     {
       "id": "u11",
-      "titulo": "La ropa",
+      "titulo": "La roba",
       "tema": "Camisa, pantalons, saya, levar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>«Llevar» se dice <b>levar</b>: <i>levo, levas, leva, levamos, levaz, levan</i>.</p><p>El adjetivo concuerda con la prenda: <i>un chapero negro</i>, <i>una camisa blanca</i>, <i>los pantalons curtos</i>, <i>las sayas largas</i>.</p><p>«Corto» es <b>curto</b>, y la falda es la <b>saya</b>. El <b>cacherulo</b> es el pañuelo de la cabeza del traje aragonés.</p>"
+        "html": "<p>«Llevar» se dice <b>levar</b>: <i>levo, levas, leva, levamos, levaz, levan</i>.</p><p>El adjetivo concuerda con la prenda: <i>un chapero negro</i>, <i>una camisa blanca</i>, <i>es pantalons curtos</i>, <i>las sayas largas</i>.</p><p>«Corto» es <b>curto</b>, y la falda es la <b>saya</b>. El <b>cachirulo</b> es el pañuelo de la cabeza del traje aragonés.</p>"
       },
       "vocabulario": [
         {
@@ -4222,7 +4222,7 @@
           "es": "bufanda"
         },
         {
-          "ar": "cacherulo",
+          "ar": "cachirulo",
           "es": "pañuelo de cabeza"
         }
       ],
@@ -4311,11 +4311,11 @@
               "after": "zapatos.",
               "es": "Llevo zapatos.",
               "options": [
-                "los",
+                "es",
                 "la",
                 "una"
               ],
-              "answer": "los"
+              "answer": "es"
             },
             {
               "id": "u11-l1-e6",
@@ -4444,9 +4444,9 @@
               "id": "u11-l2-e6",
               "t": "build",
               "es": "Los pantalones son cortos.",
-              "answer": "Los pantalons son curtos.",
+              "answer": "Es pantalons son curtos.",
               "tiles": [
-                "Los",
+                "Es",
                 "pantalons",
                 "son",
                 "curtos.",
@@ -4504,7 +4504,7 @@
               "answer": "peducos",
               "options": [
                 [
-                  "cacherulo",
+                  "cachirulo",
                   "@cacherulo"
                 ],
                 [
@@ -4534,7 +4534,7 @@
                   "pantalones"
                 ],
                 [
-                  "cacherulo",
+                  "cachirulo",
                   "pañuelo de cabeza"
                 ]
               ]
@@ -4559,7 +4559,7 @@
               "options": [
                 "la",
                 "lo",
-                "los"
+                "es"
               ],
               "answer": "la"
             },
@@ -4567,11 +4567,11 @@
               "id": "u11-l3-e6",
               "t": "build",
               "es": "Llevo el pañuelo.",
-              "answer": "Levo lo cacherulo.",
+              "answer": "Levo lo cachirulo.",
               "tiles": [
                 "Levo",
                 "lo",
-                "cacherulo.",
+                "cachirulo.",
                 "calor:",
                 "lleva"
               ]
@@ -4605,11 +4605,11 @@
     },
     {
       "id": "u12",
-      "titulo": "Tiempo libre y deportes",
+      "titulo": "Tiempo libre y esportes",
       "tema": "Me cuaca leyer, chugar, nadar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para decir que algo te gusta se usa <b>cuacar</b>: <i>me cuaca</i> (me gusta), <i>no me cuaca</i> (no me gusta), <i>¿te cuaca?</i> (¿te gusta?).</p><p><b>Siempre</b>, <b>nunca</b> y <b>a vegadas</b> (a veces) dicen con qué frecuencia haces algo.</p><p>Fíjate: <b>leyer</b> (leer), <b>mosica</b> (música), <b>bicicleta</b> (bicicleta), <b>esporte</b> (deporte).</p>"
+        "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi</i> (me gusta), <i>no me fa goi</i> (no me gusta), <i>¿te fa goi?</i> (¿te gusta?). Si lo que gusta es plural: <i>me fan goi las migas</i>.</p><p><b>Siempre</b>, <b>nunca</b> y <b>a vegadas</b> (a veces) dicen con qué frecuencia haces algo.</p><p>Fíjate: <b>leyer</b> (leer), <b>mosica</b> (música), <b>bicicleta</b> (bicicleta), <b>esporte</b> (deporte).</p>"
       },
       "vocabulario": [
         {
@@ -4683,6 +4683,10 @@
         {
           "ar": "amigos",
           "es": "amigos"
+        },
+        {
+          "ar": "me fa goi",
+          "es": "me gusta"
         }
       ],
       "lecciones": [
@@ -4751,7 +4755,7 @@
             {
               "id": "u12-l1-e4",
               "t": "choice",
-              "ar": "Me cuaca leyer.",
+              "ar": "Me fa goi leyer.",
               "options": [
                 "Me gusta leer.",
                 "No me gusta leer.",
@@ -4766,30 +4770,31 @@
               "after": "cantar.",
               "es": "Me gusta cantar.",
               "options": [
-                "cuaca",
-                "cuacan",
+                "fa goi",
+                "fan goi",
                 "gusta"
               ],
-              "answer": "cuaca"
+              "answer": "fa goi"
             },
             {
               "id": "u12-l1-e6",
               "t": "build",
               "es": "No me gusta bailar.",
-              "answer": "No me cuaca bailar.",
+              "answer": "No me fa goi bailar.",
               "tiles": [
                 "bailar.",
                 "gusta",
                 "me",
                 "le",
                 "No",
-                "cuaca"
+                "fa",
+                "goi"
               ]
             },
             {
               "id": "u12-l1-e7",
               "t": "choice",
-              "ar": "¿Te cuaca la mosica?",
+              "ar": "¿Te fa goi la mosica?",
               "options": [
                 "¿Te gusta bailar?",
                 "A veces canto en casa.",
@@ -4801,7 +4806,7 @@
               "id": "u12-l1-e8",
               "t": "write",
               "es": "¿Te gusta la música?",
-              "answer": "¿Te cuaca la mosica?"
+              "answer": "¿Te fa goi la mosica?"
             }
           ]
         },
@@ -4998,7 +5003,7 @@
             {
               "id": "u12-l3-e4",
               "t": "choice",
-              "ar": "Chorche siempre chuga con os amigos.",
+              "ar": "Chorche siempre chuga con es amigos.",
               "options": [
                 "Jorge nunca juega con los amigos.",
                 "Jorge siempre juega con los amigos.",
@@ -5010,7 +5015,7 @@
               "id": "u12-l3-e5",
               "t": "fill",
               "before": "",
-              "after": "nado en o río.",
+              "after": "nado en lo río.",
               "es": "Nunca nado en el río.",
               "options": [
                 "Nunca",
@@ -5023,14 +5028,14 @@
               "id": "u12-l3-e6",
               "t": "build",
               "es": "Nunca nado en el río.",
-              "answer": "Nunca nado en o río.",
+              "answer": "Nunca nado en lo río.",
               "tiles": [
-                "o",
                 "Nunca",
                 "nado",
-                "juego",
                 "en",
+                "lo",
                 "río.",
+                "juego",
                 "nunca"
               ]
             },
@@ -5063,11 +5068,11 @@
     },
     {
       "id": "u13",
-      "titulo": "La ciudad y las tiendas",
+      "titulo": "La ciudat y las botigas",
       "tema": "Ciudat, botiga, crompar, ¿cuánto costa?",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Una ciudad es una <b>ciudat</b> (plural <i>ciudaz</i>). Una tienda es una <b>botiga</b>, la panadería es el <b>forno</b> y la farmacia, la <b>botica</b>.</p><p>«Comprar» se dice <b>crompar</b>: <i>crompo pan en o forno</i>.</p><p>Para preguntar el precio: <i>¿Cuánto costa?</i> Algo caro es <b>carero</b>; algo barato, <b>barato</b>.</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
+        "html": "<p>Una ciudad es una <b>ciudat</b> (plural <i>ciudaz</i>). Una tienda es una <b>botiga</b>, la panadería es el <b>forno</b> y la farmacia, la <b>botica</b>.</p><p>«Comprar» se dice <b>crompar</b>: <i>crompo pan en lo forno</i>.</p><p>Para preguntar el precio: <i>¿Cuánto costa?</i> Algo caro es <b>carero</b>; algo barato, <b>barato</b>.</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
       },
       "vocabulario": [
         {
@@ -5213,7 +5218,7 @@
             {
               "id": "u13-l1-e4",
               "t": "choice",
-              "ar": "La botica ye en a plaza.",
+              "ar": "La botica ye en la plaza.",
               "options": [
                 "La tienda está en la plaza.",
                 "La farmacia está en la plaza.",
@@ -5225,7 +5230,7 @@
               "id": "u13-l1-e5",
               "t": "fill",
               "before": "La",
-              "after": "ye en a plaza.",
+              "after": "ye en la plaza.",
               "es": "La iglesia está en la plaza.",
               "options": [
                 "ilesia",
@@ -5238,17 +5243,17 @@
               "id": "u13-l1-e6",
               "t": "build",
               "es": "Hay un mercado en la ciudad.",
-              "answer": "Bi ha un mercau en a ciudat.",
+              "answer": "Bi ha un mercau en la ciudat.",
               "tiles": [
-                "iglesia",
-                "un",
                 "Bi",
-                "a",
                 "ha",
-                "está",
-                "ciudat.",
+                "un",
                 "mercau",
-                "en"
+                "en",
+                "la",
+                "ciudat.",
+                "iglesia",
+                "está"
               ]
             },
             {
@@ -5339,7 +5344,7 @@
             {
               "id": "u13-l2-e4",
               "t": "choice",
-              "ar": "Tresa crompa pan en o forno.",
+              "ar": "Tresa crompa pan en lo forno.",
               "options": [
                 "Teresa compra pan en la panadería.",
                 "Teresa compra pan en la tienda.",
@@ -5351,7 +5356,7 @@
               "id": "u13-l2-e5",
               "t": "fill",
               "before": "",
-              "after": "pan en o forno.",
+              "after": "pan en lo forno.",
               "es": "Compro pan en la panadería.",
               "options": [
                 "Crompo",
@@ -5364,9 +5369,9 @@
               "id": "u13-l2-e6",
               "t": "build",
               "es": "¿Dónde está la tienda?",
-              "answer": "¿Án ye la botiga?",
+              "answer": "¿Ón ye la botiga?",
               "tiles": [
-                "¿Án",
+                "¿Ón",
                 "ye",
                 "la",
                 "botiga?",
@@ -5526,7 +5531,7 @@
     },
     {
       "id": "u14",
-      "titulo": "La escuela y el trabajo",
+      "titulo": "La escuela y lo treballo",
       "tema": "Treballo, escuela, medico, pastor…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -5687,7 +5692,7 @@
             {
               "id": "u14-l1-e5",
               "t": "fill",
-              "before": "Mi mai ye",
+              "before": "La mía mai ye",
               "after": ".",
               "es": "Mi madre es médica.",
               "options": [
@@ -5798,7 +5803,7 @@
             {
               "id": "u14-l2-e4",
               "t": "choice",
-              "ar": "Escribo en o cuaderno.",
+              "ar": "Escribo en lo cuaderno.",
               "options": [
                 "Escribo en el papel.",
                 "Termino el trabajo.",
@@ -5823,9 +5828,9 @@
               "id": "u14-l2-e6",
               "t": "build",
               "es": "Los alumnos leen un libro.",
-              "answer": "Los alumnos leyen un libro.",
+              "answer": "Es alumnos leyen un libro.",
               "tiles": [
-                "Los",
+                "Es",
                 "alumnos",
                 "leyen",
                 "un",
@@ -5985,7 +5990,7 @@
     },
     {
       "id": "u15",
-      "titulo": "Cómo me siento",
+      "titulo": "¿Cómo me siento?",
       "tema": "Contento, triste, canso, malo…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -6189,7 +6194,7 @@
         },
         {
           "id": "u15-l2",
-          "nombre": "En o medico",
+          "nombre": "En lo medico",
           "ejercicios": [
             {
               "id": "u15-l2-e1",
@@ -6441,7 +6446,7 @@
     },
     {
       "id": "u16",
-      "titulo": "El pasado",
+      "titulo": "Lo pasau",
       "tema": "Ahier, yera, chugaba, estió…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -6591,7 +6596,7 @@
             {
               "id": "u16-l1-e4",
               "t": "choice",
-              "ar": "Ahier chugué con os amigos.",
+              "ar": "Ahier chugué con es amigos.",
               "options": [
                 "Hoy juego con los amigos.",
                 "Ayer jugué con los amigos.",
@@ -6649,7 +6654,7 @@
         },
         {
           "id": "u16-l2",
-          "nombre": "Cuan yera niño",
+          "nombre": "Cuan yera nino",
           "ejercicios": [
             {
               "id": "u16-l2-e1",
@@ -6716,7 +6721,7 @@
             {
               "id": "u16-l2-e4",
               "t": "choice",
-              "ar": "Cuan yera niño, viviba en Chaca.",
+              "ar": "Cuan yera nino, viviba en Chaca.",
               "options": [
                 "Cuando era pequeño, vivía en Jaca.",
                 "Cuando era pequeño, vivía en Huesca.",
@@ -6727,7 +6732,7 @@
             {
               "id": "u16-l2-e5",
               "t": "fill",
-              "before": "Lo mío lolo",
+              "before": "Lo mío güelo",
               "after": "pastor.",
               "es": "Mi abuelo era pastor.",
               "options": [
@@ -6741,20 +6746,20 @@
               "id": "u16-l2-e6",
               "t": "build",
               "es": "Jugaba en la plaza.",
-              "answer": "Chugaba en a plaza.",
+              "answer": "Chugaba en la plaza.",
               "tiles": [
-                "jugaba",
-                "a",
                 "Chugaba",
-                "era",
+                "en",
+                "la",
                 "plaza.",
-                "en"
+                "jugaba",
+                "era"
               ]
             },
             {
               "id": "u16-l2-e7",
               "t": "choice",
-              "ar": "Lo mío lolo yera pastor.",
+              "ar": "Lo mío güelo yera pastor.",
               "options": [
                 "Mi abuelo era pastor.",
                 "Mi padre era pastor.",
@@ -6766,7 +6771,7 @@
               "id": "u16-l2-e8",
               "t": "write",
               "es": "Mi abuelo era pastor.",
-              "answer": "Lo mío lolo yera pastor."
+              "answer": "Lo mío güelo yera pastor."
             }
           ]
         },
@@ -6886,13 +6891,13 @@
               "id": "u16-l3-e7",
               "t": "build",
               "es": "El rey vivía en el castillo.",
-              "answer": "Lo rei viviba en o castiello.",
+              "answer": "Lo rei viviba en lo castiello.",
               "tiles": [
                 "Lo",
                 "rei",
                 "viviba",
                 "en",
-                "o",
+                "lo",
                 "castiello.",
                 "rey",
                 "fue"
@@ -6927,7 +6932,7 @@
     },
     {
       "id": "u17",
-      "titulo": "Fiestas y tradiciones",
+      "titulo": "Fiestas y tradicions",
       "tema": "Jota, dance, foguera, Nadal…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -7003,8 +7008,8 @@
           "es": "cantar"
         },
         {
-          "ar": "tocar",
-          "es": "tocar"
+          "ar": "tanyer",
+          "es": "tocar (un instrumento)"
         }
       ],
       "lecciones": [
@@ -7077,7 +7082,7 @@
             {
               "id": "u17-l1-e4",
               "t": "choice",
-              "ar": "En Nadal minchamos con a familia.",
+              "ar": "En Nadal minchamos con la familia.",
               "options": [
                 "En Navidad comemos con los amigos.",
                 "Bailamos la jota.",
@@ -7089,7 +7094,7 @@
               "id": "u17-l1-e5",
               "t": "fill",
               "before": "Fan una",
-              "after": "en a plaza.",
+              "after": "en la plaza.",
               "es": "Hacen una hoguera en la plaza.",
               "options": [
                 "foguera",
@@ -7119,7 +7124,7 @@
             {
               "id": "u17-l1-e7",
               "t": "choice",
-              "ar": "Fan una foguera en a plaza.",
+              "ar": "Fan una foguera en la plaza.",
               "options": [
                 "Hacen una hoguera en la plaza.",
                 "Hacen una hoguera en la calle.",
@@ -7131,7 +7136,7 @@
               "id": "u17-l1-e8",
               "t": "write",
               "es": "Hacen una hoguera en la plaza.",
-              "answer": "Fan una foguera en a plaza."
+              "answer": "Fan una foguera en la plaza."
             }
           ]
         },
@@ -7215,7 +7220,7 @@
             {
               "id": "u17-l2-e5",
               "t": "fill",
-              "before": "Mi chirmán toca lo",
+              "before": "Lo mío chirmán tanye lo",
               "after": ".",
               "es": "Mi hermano toca el tambor.",
               "options": [
@@ -7229,9 +7234,9 @@
               "id": "u17-l2-e6",
               "t": "build",
               "es": "Los danzantes bailan el paloteado.",
-              "answer": "Los danzants bailan lo palotiau.",
+              "answer": "Es danzants bailan lo palotiau.",
               "tiles": [
-                "Los",
+                "Es",
                 "danzants",
                 "bailan",
                 "lo",
@@ -7243,7 +7248,7 @@
             {
               "id": "u17-l2-e7",
               "t": "choice",
-              "ar": "Chaime toca la gaita.",
+              "ar": "Chaime tanye la gaita.",
               "options": [
                 "Jaime toca el tambor.",
                 "Jaime toca la gaita.",
@@ -7255,13 +7260,13 @@
               "id": "u17-l2-e8",
               "t": "write",
               "es": "Jaime toca la gaita.",
-              "answer": "Chaime toca la gaita."
+              "answer": "Chaime tanye la gaita."
             }
           ]
         },
         {
           "id": "u17-l3",
-          "nombre": "En a fiesta",
+          "nombre": "En la fiesta",
           "ejercicios": [
             {
               "id": "u17-l3-e1",
@@ -7328,7 +7333,7 @@
             {
               "id": "u17-l3-e4",
               "t": "choice",
-              "ar": "Veigo los chigants y los cabezudos.",
+              "ar": "Veigo es chigants y es cabezudos.",
               "options": [
                 "Veo los gigantes y los cabezudos.",
                 "Veo los gigantes y los danzantes.",
@@ -7339,7 +7344,7 @@
             {
               "id": "u17-l3-e5",
               "t": "fill",
-              "before": "Veigo los",
+              "before": "Veigo es",
               "after": ".",
               "es": "Veo los gigantes.",
               "options": [
@@ -7397,7 +7402,7 @@
       "tema": "Migas, ternasco, borraja, corta…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Platos de Aragón: <b>migas</b>, <b>ternasco</b>, <b>borraina</b>… y de postre, <b>presiego</b> (melocotón).</p><p>En la cocina: <b>sartana</b> (sartén), <b>olla</b>, <b>cullara</b> (cuchara), <b>forqueta</b> (tenedor), <b>cuitiello</b> (cuchillo).</p><p>Para dar instrucciones se usa el imperativo: <i>corta</i> (corta), <i>chita</i> (echa), <i>cuece</i> (cuece). <i>Chita sal y aceite.</i></p>"
+        "html": "<p>Platos de Aragón: <b>migas</b>, <b>ternasco</b>, <b>borraina</b>… y de postre, <b>presiego</b> (melocotón).</p><p>En la cocina: <b>sartana</b> (sartén), <b>olla</b>, <b>cullara</b> (cuchara), <b>forqueta</b> (tenedor), <b>cutiello</b> (cuchillo).</p><p>Para dar instrucciones se usa el imperativo: <i>talla</i> (corta), <i>chita</i> (echa). <i>Chita sal y aceite.</i></p><p>Ojo con <b>cocer</b>: se dice <i>las trunfas se cuecen</i>, pero para cocer algo se usa <b>fer cocer</b>: <i>fe cocer las borrainas</i>. Igual con freír: <b>fer freyir</b>.</p>"
       },
       "vocabulario": [
         {
@@ -7441,7 +7446,7 @@
           "es": "tenedor"
         },
         {
-          "ar": "cuitiello",
+          "ar": "cutiello",
           "es": "cuchillo"
         },
         {
@@ -7449,7 +7454,7 @@
           "es": "plato"
         },
         {
-          "ar": "cortar",
+          "ar": "tallar",
           "es": "cortar"
         },
         {
@@ -7465,8 +7470,8 @@
           "es": "aceite"
         },
         {
-          "ar": "cocer",
-          "es": "cocer"
+          "ar": "fer cocer",
+          "es": "cocer (algo)"
         },
         {
           "ar": "guisar",
@@ -7543,7 +7548,7 @@
             {
               "id": "u18-l1-e4",
               "t": "choice",
-              "ar": "Me cuaca lo ternasco.",
+              "ar": "Me fa goi lo ternasco.",
               "options": [
                 "Me gusta el ternasco.",
                 "No me gusta el ternasco.",
@@ -7600,7 +7605,7 @@
         },
         {
           "id": "u18-l2",
-          "nombre": "En a cocina",
+          "nombre": "En la cocina",
           "ejercicios": [
             {
               "id": "u18-l2-e1",
@@ -7609,7 +7614,7 @@
               "answer": "sartana",
               "options": [
                 [
-                  "cuitiello",
+                  "cutiello",
                   "🔪"
                 ],
                 [
@@ -7629,7 +7634,7 @@
               "answer": "olla",
               "options": [
                 [
-                  "cuitiello",
+                  "cutiello",
                   "🔪"
                 ],
                 [
@@ -7655,7 +7660,7 @@
                   "tenedor"
                 ],
                 [
-                  "cuitiello",
+                  "cutiello",
                   "cuchillo"
                 ],
                 [
@@ -7678,7 +7683,7 @@
             {
               "id": "u18-l2-e5",
               "t": "fill",
-              "before": "Bi ha aceite en a",
+              "before": "Bi ha aceite en la",
               "after": ".",
               "es": "Hay aceite en la sartén.",
               "options": [
@@ -7692,13 +7697,13 @@
               "id": "u18-l2-e6",
               "t": "build",
               "es": "El cuchillo está en la mesa.",
-              "answer": "Lo cuitiello ye en a mesa.",
+              "answer": "Lo cutiello ye en la mesa.",
               "tiles": [
                 "Lo",
-                "cuitiello",
+                "cutiello",
                 "ye",
                 "en",
-                "a",
+                "la",
                 "mesa.",
                 "cuchara.",
                 "el"
@@ -7707,7 +7712,7 @@
             {
               "id": "u18-l2-e7",
               "t": "choice",
-              "ar": "Bi ha aceite en a sartana.",
+              "ar": "Bi ha aceite en la sartana.",
               "options": [
                 "Hay sal en la sartén.",
                 "Las migas son muy buenas.",
@@ -7719,7 +7724,7 @@
               "id": "u18-l2-e8",
               "t": "write",
               "es": "Hay aceite en la sartén.",
-              "answer": "Bi ha aceite en a sartana."
+              "answer": "Bi ha aceite en la sartana."
             }
           ]
         },
@@ -7780,7 +7785,7 @@
                   "sartén"
                 ],
                 [
-                  "cuitiello",
+                  "cutiello",
                   "cuchillo"
                 ],
                 [
@@ -7792,7 +7797,7 @@
             {
               "id": "u18-l3-e4",
               "t": "choice",
-              "ar": "Corta lo pan.",
+              "ar": "Talla lo pan.",
               "options": [
                 "Corta el queso.",
                 "Corta el pan.",
@@ -7808,8 +7813,8 @@
               "es": "Echa sal y aceite.",
               "options": [
                 "Chita",
-                "Corta",
-                "Cuece"
+                "Talla",
+                "Mincha"
               ],
               "answer": "Chita"
             },
@@ -7830,7 +7835,7 @@
             {
               "id": "u18-l3-e7",
               "t": "choice",
-              "ar": "Cuece las borrainas.",
+              "ar": "Fe cocer las borrainas.",
               "options": [
                 "Cuece las castañas.",
                 "Cuece las borrajas.",
@@ -7842,7 +7847,7 @@
               "id": "u18-l3-e8",
               "t": "write",
               "es": "Cuece las borrajas.",
-              "answer": "Cuece las borrainas."
+              "answer": "Fe cocer las borrainas."
             }
           ]
         },
@@ -7856,7 +7861,7 @@
     },
     {
       "id": "u19",
-      "titulo": "Planes y vacaciones",
+      "titulo": "Plans y vacacions",
       "tema": "Maitín, viacharé, voi a…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -7904,7 +7909,7 @@
           "es": "avión"
         },
         {
-          "ar": "maleta",
+          "ar": "valisa",
           "es": "maleta"
         },
         {
@@ -8079,7 +8084,7 @@
                   "🚌"
                 ],
                 [
-                  "maleta",
+                  "valisa",
                   "🧳"
                 ],
                 [
@@ -8103,7 +8108,7 @@
                   "🎫"
                 ],
                 [
-                  "maleta",
+                  "valisa",
                   "🧳"
                 ]
               ]
@@ -8149,7 +8154,7 @@
               "es": "Viajaremos en avión.",
               "options": [
                 "avión",
-                "maleta",
+                "valisa",
                 "billete"
               ],
               "answer": "avión"
@@ -8158,11 +8163,11 @@
               "id": "u19-l2-e6",
               "t": "build",
               "es": "Mi maleta es grande.",
-              "answer": "La mía maleta ye gran.",
+              "answer": "La mía valisa ye gran.",
               "tiles": [
                 "La",
                 "mía",
-                "maleta",
+                "valisa",
                 "ye",
                 "gran.",
                 "viajaremos",
@@ -8268,7 +8273,7 @@
             {
               "id": "u19-l3-e5",
               "t": "fill",
-              "before": "Nadaremos en a",
+              "before": "Nadaremos en la",
               "after": ".",
               "es": "Nadaremos en la playa.",
               "options": [
@@ -8295,7 +8300,7 @@
             {
               "id": "u19-l3-e7",
               "t": "choice",
-              "ar": "Nadaremos en a placha.",
+              "ar": "Nadaremos en la placha.",
               "options": [
                 "Nadaremos en el río.",
                 "Nadaremos en la playa.",
@@ -8307,7 +8312,7 @@
               "id": "u19-l3-e8",
               "t": "write",
               "es": "Nadaremos en la playa.",
-              "answer": "Nadaremos en a placha."
+              "answer": "Nadaremos en la placha."
             }
           ]
         },
@@ -8325,7 +8330,7 @@
       "tema": "Tuca, refuchio, nieu, plegar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En la montaña: la cumbre es la <b>tuca</b>, el refugio es el <b>refuchio</b>, la nieve es la <b>nieu</b> y el glaciar, la <b>chelera</b>.</p><p>«Viento» se dice <b>aire</b>: <i>fa aire</i> (hace viento). La mochila es la <b>muchila</b>.</p><p>«Llegar» es <b>plegar</b>; «arriba», <b>alto</b>, y «abajo», <b>abaixo</b>. <i>¡Hemos puyau ta lo pico!</i></p>"
+        "html": "<p>En la montaña: la cumbre es la <b>tuca</b>, el refugio es el <b>refuchio</b>, la nieve es la <b>nieu</b> y el glaciar, <b>lo glaciar</b>.</p><p>«Viento» se dice <b>aire</b>: <i>fa aire</i> (hace viento). La mochila es la <b>muchila</b>.</p><p>«Llegar» es <b>plegar</b>; «arriba», <b>alto</b>, y «abajo», <b>abaixo</b>. <i>¡Hemos puyau ta la tuca!</i> Y para mirar algo: <i>mira-te abaixo</i>.</p>"
       },
       "vocabulario": [
         {
@@ -8337,7 +8342,7 @@
           "es": "lago de montaña"
         },
         {
-          "ar": "chelera",
+          "ar": "glaciar",
           "es": "glaciar"
         },
         {
@@ -8395,10 +8400,6 @@
         {
           "ar": "baixar",
           "es": "bajar"
-        },
-        {
-          "ar": "pico",
-          "es": "pico"
         }
       ],
       "lecciones": [
@@ -8417,7 +8418,7 @@
                   "⛰️"
                 ],
                 [
-                  "chelera",
+                  "glaciar",
                   "🧊"
                 ],
                 [
@@ -8433,7 +8434,7 @@
               "answer": "ibón",
               "options": [
                 [
-                  "chelera",
+                  "glaciar",
                   "🧊"
                 ],
                 [
@@ -8451,7 +8452,7 @@
               "t": "match",
               "pairs": [
                 [
-                  "chelera",
+                  "glaciar",
                   "glaciar"
                 ],
                 [
@@ -8471,7 +8472,7 @@
             {
               "id": "u20-l1-e4",
               "t": "choice",
-              "ar": "Bi ha nieu en a tuca.",
+              "ar": "Bi ha nieu en la tuca.",
               "options": [
                 "Hay nieve en la cumbre.",
                 "Hay nieve en el valle.",
@@ -8482,7 +8483,7 @@
             {
               "id": "u20-l1-e5",
               "t": "fill",
-              "before": "Bi ha nieu en a",
+              "before": "Bi ha nieu en la",
               "after": ".",
               "es": "Hay nieve en la cumbre.",
               "options": [
@@ -8496,12 +8497,12 @@
               "id": "u20-l1-e6",
               "t": "build",
               "es": "El lago está en el valle.",
-              "answer": "L'ibón ye en a val.",
+              "answer": "L'ibón ye en la val.",
               "tiles": [
                 "L'ibón",
                 "ye",
                 "en",
-                "a",
+                "la",
                 "val.",
                 "nieve",
                 "el"
@@ -8510,7 +8511,7 @@
             {
               "id": "u20-l1-e7",
               "t": "choice",
-              "ar": "La chelera ye muit gran.",
+              "ar": "La glaciar ye muit gran.",
               "options": [
                 "El lago es muy grande.",
                 "Ángel y Lucía descansan en el refugio.",
@@ -8522,7 +8523,7 @@
               "id": "u20-l1-e8",
               "t": "write",
               "es": "El glaciar es muy grande.",
-              "answer": "La chelera ye muit gran."
+              "answer": "La glaciar ye muit gran."
             }
           ]
         },
@@ -8595,7 +8596,7 @@
             {
               "id": "u20-l2-e4",
               "t": "choice",
-              "ar": "Dormimos en o refuchio.",
+              "ar": "Dormimos en lo refuchio.",
               "options": [
                 "Descansamos en el refugio.",
                 "Dormimos en el refugio.",
@@ -8606,7 +8607,7 @@
             {
               "id": "u20-l2-e5",
               "t": "fill",
-              "before": "Dormimos en o",
+              "before": "Dormimos en lo",
               "after": ".",
               "es": "Dormimos en el refugio.",
               "options": [
@@ -8631,7 +8632,7 @@
             {
               "id": "u20-l2-e7",
               "t": "choice",
-              "ar": "Ánchel y Luzía descansan en o refuchio.",
+              "ar": "Ánchel y Luzía descansan en lo refuchio.",
               "options": [
                 "Ángel y Lucía descansan en el refugio.",
                 "Ángel y Lucía duermen en el refugio.",
@@ -8643,7 +8644,7 @@
               "id": "u20-l2-e8",
               "t": "write",
               "es": "Ángel y Lucía descansan en el refugio.",
-              "answer": "Ánchel y Luzía descansan en o refuchio."
+              "answer": "Ánchel y Luzía descansan en lo refuchio."
             }
           ]
         },
@@ -8662,8 +8663,8 @@
                   "⬆️"
                 ],
                 [
-                  "pico",
-                  "🏔️"
+                  "nieu",
+                  "❄️"
                 ],
                 [
                   "plegar",
@@ -8682,8 +8683,8 @@
                   "⬆️"
                 ],
                 [
-                  "pico",
-                  "🏔️"
+                  "nieu",
+                  "❄️"
                 ],
                 [
                   "plegar",
@@ -8716,10 +8717,10 @@
             {
               "id": "u20-l3-e4",
               "t": "choice",
-              "ar": "¡Hemos puyau ta lo pico!",
+              "ar": "¡Hemos puyau ta la tuca!",
               "options": [
-                "¡Hemos subido al pico!",
-                "¡Hemos bajado del pico!",
+                "¡Hemos subido a la cumbre!",
+                "¡Hemos bajado de la cumbre!",
                 "El glaciar es muy grande."
               ],
               "answer": 0
@@ -8728,8 +8729,8 @@
               "id": "u20-l3-e5",
               "t": "fill",
               "before": "¡Hemos",
-              "after": "ta lo pico!",
-              "es": "¡Hemos subido al pico!",
+              "after": "ta la tuca!",
+              "es": "¡Hemos subido a la cumbre!",
               "options": [
                 "puyau",
                 "baixau",
@@ -8755,7 +8756,7 @@
             {
               "id": "u20-l3-e7",
               "t": "choice",
-              "ar": "Mira abaixo: bi ha un ibón.",
+              "ar": "Mira-te abaixo: bi ha un ibón.",
               "options": [
                 "Mira arriba: hay un lago.",
                 "Hay nieve en la cumbre.",
@@ -8767,7 +8768,7 @@
               "id": "u20-l3-e8",
               "t": "write",
               "es": "Mira abajo: hay un lago.",
-              "answer": "Mira abaixo: bi ha un ibón."
+              "answer": "Mira-te abaixo: bi ha un ibón."
             }
           ]
         },

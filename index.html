@@ -798,7 +798,7 @@ function confirmarPortada(p) {
 /* ---------- Compartir el progreso (la imagen se crea en el móvil; no se envía a ningún servidor) ---------- */
 const SHARE_TXT = {
   es: { dias: n => (n === 1 ? "día" : "días") + " aprendiendo aragonés", esc: n => n === 1 ? "flor" : "flores", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidad ${u + 1} · ${UNITS[u].title}` },
-  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "flor" : "flors", pal: n => n === 1 ? "parola" : "parolas", uni: u => `Unidat ${u + 1}` },
+  an: { dias: n => (n === 1 ? "día" : "días") + " aprendendo aragonés", esc: n => n === 1 ? "flor" : "flors", pal: n => n === 1 ? "palabra" : "palabras", uni: u => `Unidat ${u + 1}` },
 };
 const BOOK_SVG = '<svg viewBox="0 0 24 24"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v15H5.5C4.7 19 4 18.3 4 17.5Z" fill="#2F5D7C"/><path d="M13 4h5.5c.8 0 1.5.7 1.5 1.5v12c0 .8-.7 1.5-1.5 1.5H13Z" fill="#5C8BAA"/></svg>';
 const loadImg = src => new Promise((ok, ko) => { const i = new Image(); i.onload = () => ok(i); i.onerror = ko; i.src = src; });
@@ -1138,29 +1138,29 @@ const ABOUT = [
   { title: "¿Qué es el aragonés?", mood: "happy",
     text: "El aragonés es mi lengua: una lengua romance, hermana del castellano y del catalán, nacida del latín. Es la propia del norte de Aragón y viene del navarroaragonés que ya se hablaba en la Edad Media.",
     title_ar: "¿Qué ye l'aragonés?",
-    text_ar: "L'aragonés ye la mía luenga: una luenga romance, chirmana d'o castellano y d'o catalán, naixida d'o latín. Ye la luenga propia d'o norte d'Aragón y vien d'o navarroaragonés que ya se charraba en a Edat Meya." },
+    text_ar: "L'aragonés ye la mía luenga: una luenga romance, chirmana d'o castellano y d'o catalán, naixida d'o latín. Ye la luenga propia d'o norte d'Aragón y vien d'o navarroaragonés que ya se charraba en la Edat Meya." },
   { title: "¿Dónde se habla?", mood: "think",
     text: "Sobre todo en los valles del Pirineo y en el Prepirineo de Huesca: Echo, Ansó, Panticosa, Bielsa, Chistau… Y cada vez más en ciudades como Zaragoza o Huesca, donde mucha gente lo aprende de nuevo.",
-    title_ar: "¿Án se charra?",
-    text_ar: "Sobretot en as vals d'o Pirineo y en o Prepirineo de Uesca: Echo, Ansó, Panticosa, Bielsa, Chistau… Y cada vegada mas en ciudaz como Zaragoza u Uesca, an que muita chent l'aprende de nuevo." },
+    title_ar: "¿Ón se charra?",
+    text_ar: "Sobretot en las vals d'o Pirineo y en lo Prepirineo de Uesca: Echo, Ansó, Panticosa, Bielsa, Chistau… Y cada vegada mas en ciudaz como Zaragoza u Uesca, ón que muita chent l'aprende de nuevo." },
   { title: "Muchas variedades", mood: "cheer",
-    text: "Cada valle tiene su manera de hablarlo: el cheso en Echo, el patués en Benasque, el belsetán en Bielsa, el chistabín en Chistau… En esta app aprenderás el aragonés común, y te avisaré cuando una palabra se diga de otra forma.",
+    text: "Cada valle tiene su manera de hablarlo: el cheso en Echo, el patués en Benasque, el belsetán en Bielsa, el chistabín en Chistau… En esta app aprenderás un aragonés común, y te avisaré cuando una palabra se diga de otra forma.",
     title_ar: "Muitas variedaz",
-    text_ar: "Cada val tiene la suya manera de charrar-lo: lo cheso en Echo, lo patués en Benasque, lo belsetán en Bielsa, lo chistabín en Chistau… En esta app aprenderás l'aragonés común, y te avisaré cuan una parola se diga d'atra manera." },
+    text_ar: "Cada val tiene la suya traza de charrar-lo: lo cheso en Echo, lo patués en Benasque, lo belsetán en Bielsa, lo chistabín en Chistau… En esta app aprenderás un aragonés común, y t'avisaré cuan una palabra se diga d'atra traza." },
   { title: "¿Cuánta gente lo habla?", mood: "think",
     text: "En el censo de 2011, unas 56.000 personas dijeron conocerlo y unas 25.000, hablarlo. Hoy se calcula que lo usan a diario entre 10.000 y 12.000 personas. Es una lengua minoritaria y en retroceso: ¡por eso te necesito!",
     src: "Fuentes: censo de 2011; Dirección General de Política Lingüística (2017).",
     title_ar: "¿Cuánta chent lo charra?",
-    text_ar: "En o censo de 2011, bellas 56.000 personas dicioron que lo conoixeban y bellas 25.000, que lo charraban. Hue se calcula que lo emplegan cada día entre 10.000 y 12.000 personas. Ye una luenga minoritaria y en retroceso: ¡por ixo te necesito!",
+    text_ar: "En lo censo de 2011, bellas 56.000 personas dicioron que lo conoixeban y bellas 25.000, que lo charraban. Hue se calcula que lo emplegan cada día entre 10.000 y 12.000 personas. Ye una luenga minoritaria y en retroceso: ¡per ixo te necesito!",
     src_ar: "Fuents: censo de 2011; Dirección General de Política Lingüística (2017)." },
   { title: "Una lengua con norma", mood: "think",
     text: "Desde 2021 existe la Academia Aragonesa de la Lengua. En 2023 aprobó la ortografía oficial del aragonés, y fue la primera norma del Boletín Oficial de Aragón escrita en aragonés. Es la ortografía que usamos aquí.",
     title_ar: "Una luenga con norma",
-    text_ar: "Dende 2021 existe l'Academia Aragonesa de la Lengua. En 2023 aprebó la ortografía oficial de l'aragonés, y estió la primera norma d'o Boletín Oficial d'Aragón escrita en aragonés. Ye la ortografía que emplegamos aquí." },
+    text_ar: "Dende 2021 existe l'Academia Aragonesa de la Lengua. En 2023 s'aprebó la ortografía oficial de l'aragonés, y estió la primer norma d'o Boletín Oficial d'Aragón escrita en aragonés. Ye la ortografía que emplegamos aquí." },
   { title: "¿Por qué aprenderlo?", mood: "cheer",
     text: "Porque es parte de Aragón: está en los nombres de los pueblos, de los montes y en muchas palabras de nuestros abuelos. Y si hablas castellano, te resultará muy fácil de entender. ¿Empezamos?",
-    title_ar: "¿Por qué aprender-lo?",
-    text_ar: "Porque ye parte d'Aragón: ye en os nombres d'os lugars, d'os monts y en muitas parolas d'os nuestros lolos. Y si charras castellano, te será muit fácil d'entender. ¿Empecipiamos?" },
+    title_ar: "¿Per qué aprender-lo?",
+    text_ar: "Porque ye parte d'Aragón: ye en es nombres d'es lugars, d'es monts y en muitas palabras d'es nuestros güelos. Y si charras castellano, te será muit fácil d'entender. ¿Empecipiamos?" },
 ];
 // Lugares donde aparece Dragolingüe. "ar" es el nombre en aragonés del cartel; "es", el castellano si cambia.
 const PLACES = {
