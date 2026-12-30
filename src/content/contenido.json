@@ -1,5 +1,5 @@
 {
-  "version": 19,
+  "version": 20,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -69,7 +69,7 @@
       "tema": "Saludar, presentarte y despedirte",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>mersi</td><td>gracias</td></tr></table> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p>"
+        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>mersi</td><td>gracias</td></tr></table> <p>Para preguntar cómo está alguien: <b>¿qué tal plantas?</b> (¿cómo estás?). Y <b>¿qué fas?</b> es «¿qué haces?».</p> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p>"
       },
       "vocabulario": [
         {
@@ -119,6 +119,14 @@
         {
           "ar": "¿qué tal?",
           "es": "¿qué tal?"
+        },
+        {
+          "ar": "¿qué tal plantas?",
+          "es": "¿cómo estás?"
+        },
+        {
+          "ar": "¿qué fas?",
+          "es": "¿qué haces?"
         },
         {
           "ar": "me digo",
@@ -425,6 +433,28 @@
                 "¿Cómo te llamas?",
                 "¿Cómo estás?",
                 "¿De dónde eres?"
+              ],
+              "answer": 0
+            },
+            {
+              "id": "u1-l2-e8",
+              "t": "choice",
+              "ar": "¡Ola! ¿Qué tal plantas?",
+              "options": [
+                "¡Hola! ¿Qué haces?",
+                "¡Hola! ¿Cómo estás?",
+                "¡Adiós! Hasta luego."
+              ],
+              "answer": 1
+            },
+            {
+              "id": "u1-l2-e9",
+              "t": "choice",
+              "ar": "¿Qué fas, Pablo?",
+              "options": [
+                "¿Qué haces, Pablo?",
+                "¿Qué tal, Pablo?",
+                "¿Cómo te llamas, Pablo?"
               ],
               "answer": 0
             },
@@ -890,7 +920,7 @@
       "tema": "D'o zero a o vinte · blanco, royo, amariello…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los números que más cambian: <b>cuatre</b>, <b>siet</b>, <b>ueito</b>, <b>nueu</b> y <b>vinte</b>.</p><p>Del 16 al 19 se dice <b>deci-</b> + el número: <i>deciséis, decisiet, deciueito, decinueu</i>.</p><p>El verbo <b>tener</b>:</p><table><tr><td>yo tiengo</td><td>yo tengo</td></tr><tr><td>tu tiens</td><td>tú tienes</td></tr><tr><td>él / ella tiene</td><td>él / ella tiene</td></tr></table><p>El plural se hace con <b>-s</b>, pero las palabras que acaban en <b>-t</b> cambian a <b>-z</b>: <i>chicot → chicoz</i>, <i>piet → piez</i>.</p><p>Los colores cambian con el género: <i>royo / roya</i>, <i>amarillo / amarilla</i>.</p>"
+        "html": "<p>Los números que más cambian: <b>ueito</b>, <b>nueu</b> y <b>vinte</b>.</p><p>Del 16 al 19 se dice <b>deci-</b> + el número: <i>deciséis, deciueito, decinueu</i>.</p><p>El verbo <b>tener</b>:</p><table><tr><td>yo tiengo</td><td>yo tengo</td></tr><tr><td>tu tiens</td><td>tú tienes</td></tr><tr><td>él / ella tiene</td><td>él / ella tiene</td></tr></table><p>El plural se hace con <b>-s</b>, pero las palabras que acaban en <b>-t</b> cambian a <b>-z</b>: <i>chicot → chicoz</i>, <i>piet → piez</i>.</p><p>Los colores cambian con el género: <i>royo / roya</i>, <i>amarillo / amarilla</i>.</p>"
       },
       "vocabulario": [
         {
@@ -906,16 +936,8 @@
           "es": "dos · tres"
         },
         {
-          "ar": "cuatre",
-          "es": "cuatro"
-        },
-        {
           "ar": "cinco · seis",
           "es": "cinco · seis"
-        },
-        {
-          "ar": "siet",
-          "es": "siete"
         },
         {
           "ar": "ueito",
@@ -938,8 +960,8 @@
           "es": "catorce · quince"
         },
         {
-          "ar": "deciséis · decisiet",
-          "es": "dieciséis · diecisiete"
+          "ar": "deciséis",
+          "es": "dieciséis"
         },
         {
           "ar": "deciueito · decinueu",
@@ -1006,28 +1028,28 @@
                   "9️⃣"
                 ],
                 [
-                  "cuatre",
-                  "4️⃣"
+                  "seis",
+                  "6️⃣"
                 ]
               ]
             },
             {
               "id": "u3-l1-e2",
               "t": "pick",
-              "es": "cuatro",
-              "answer": "cuatre",
+              "es": "cero",
+              "answer": "zero",
               "options": [
-                [
-                  "siet",
-                  "7️⃣"
-                ],
-                [
-                  "cuatre",
-                  "4️⃣"
-                ],
                 [
                   "dos",
                   "2️⃣"
+                ],
+                [
+                  "zero",
+                  "0️⃣"
+                ],
+                [
+                  "seis",
+                  "6️⃣"
                 ]
               ]
             },
@@ -1036,8 +1058,8 @@
               "t": "match",
               "pairs": [
                 [
-                  "siet",
-                  "siete"
+                  "seis",
+                  "seis"
                 ],
                 [
                   "nueu",
@@ -1067,15 +1089,15 @@
             {
               "id": "u3-l1-e5",
               "t": "fill",
-              "before": "Cinco y dos son",
+              "before": "Cinco y tres son",
               "after": ".",
-              "es": "Cinco y dos son siete.",
+              "es": "Cinco y tres son ocho.",
               "options": [
-                "siet",
+                "ueito",
                 "seis",
                 "nueu"
               ],
-              "answer": "siet"
+              "answer": "ueito"
             },
             {
               "id": "u3-l1-e6",
@@ -1087,7 +1109,7 @@
                 "Tiengo",
                 "tiens",
                 "tres",
-                "cuatre"
+                "dos"
               ]
             },
             {
@@ -1120,8 +1142,8 @@
               "answer": "deciueito",
               "options": [
                 [
-                  "decisiet",
-                  "1️⃣7️⃣"
+                  "deciséis",
+                  "1️⃣6️⃣"
                 ],
                 [
                   "deciueito",
@@ -1162,8 +1184,8 @@
                   "dieciséis"
                 ],
                 [
-                  "decisiet",
-                  "diecisiete"
+                  "deciueito",
+                  "dieciocho"
                 ],
                 [
                   "decinueu",
@@ -1209,19 +1231,19 @@
                 "libros.",
                 "Tiens",
                 "tiengo",
-                "siet"
+                "nueu"
               ]
             },
             {
               "id": "u3-l2-e7",
               "t": "choice",
-              "ar": "Trece y siet son vinte.",
+              "ar": "Doce y ueito son vinte.",
               "options": [
-                "Tres y siete son diez.",
-                "Trece y seis son diecinueve.",
-                "Trece y siete son veinte."
+                "Dos y ocho son diez.",
+                "Doce y ocho son veinte.",
+                "Doce y nueve son veinte."
               ],
-              "answer": 2
+              "answer": 1
             },
             {
               "id": "u3-l2-w",
@@ -1283,7 +1305,7 @@
               "options": [
                 [
                   "griso",
-                  "🩶"
+                  "@griso"
                 ],
                 [
                   "negro",
@@ -1377,7 +1399,7 @@
       "tema": "Pan, augua, vin, leit, trunfas…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>en</b>, <b>con</b>, <b>ta</b> y <b>a</b> el artículo no cambia: <i>en la mesa</i>, <i>con es amigos</i>, <i>ta lo lugar</i>. Solo se junta con <b>de</b>: <b>d'o</b> (de + lo) y <b>d'es</b> (de + es): <i>d'o pan</i> (del pan), <i>d'es amigos</i> (de los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>sete</b> (sed): <i>tiengo fambre</i>, <i>tiengo sete</i>.</p>"
+        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>en</b>, <b>con</b>, <b>ta</b> y <b>a</b> el artículo no cambia: <i>en la mesa</i>, <i>con es amigos</i>, <i>ta lo lugar</i>. Solo se junta con <b>de</b>: <b>d'o</b> (de + lo) y <b>d'es</b> (de + es): <i>d'o pan</i> (del pan), <i>d'es amigos</i> (de los amigos).</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>set</b> (sed): <i>tiengo fambre</i>, <i>tiengo set</i>.</p>"
       },
       "vocabulario": [
         {
@@ -1453,7 +1475,7 @@
           "es": "hambre"
         },
         {
-          "ar": "sete",
+          "ar": "set",
           "es": "sed"
         },
         {
@@ -1527,7 +1549,7 @@
                   "agua"
                 ],
                 [
-                  "sete",
+                  "set",
                   "sed"
                 ]
               ]
@@ -1540,10 +1562,10 @@
               "es": "Tengo sed.",
               "options": [
                 "sal",
-                "sete",
+                "set",
                 "fambre"
               ],
-              "answer": "sete"
+              "answer": "set"
             },
             {
               "id": "u4-l1-e5",
@@ -1683,7 +1705,7 @@
               "es": "Tengo hambre: querría comer.",
               "options": [
                 "fambre",
-                "sete",
+                "set",
                 "sal"
               ],
               "answer": "fambre"
@@ -1797,6 +1819,19 @@
               "answer": 2
             },
             {
+              "id": "u4-l3-e7",
+              "t": "fill",
+              "before": "",
+              "after": "ye en la mesa.",
+              "es": "El agua está en la mesa.",
+              "options": [
+                "L'augua",
+                "La augua",
+                "Lo augua"
+              ],
+              "answer": "L'augua"
+            },
+            {
               "id": "u4-l3-w",
               "t": "write",
               "es": "Las patatas y los huevos.",
@@ -1821,7 +1856,7 @@
       "tema": "Cambra, cocina, finestra, leito…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para decir «hay» se usa <b>bi ha</b>: <i>en la habitación bi ha una cama</i> (en la habitación hay una cama).</p><p>Para decir «no hay ninguno» se refuerza con <b>garra</b>: <i>no bi ha garra silla</i>.</p><p>La <b>cadiera</b> no es una silla: es el banco de madera junto al <b>fogaril</b> (el hogar), típico de las casas del Pirineo.</p>"
+        "html": "<p>Para decir «hay» se usa <b>bi ha</b>: <i>en l'habitación bi ha una cama</i> (en la habitación hay una cama).</p><p>Para decir «no hay ninguno» se refuerza con <b>garra</b>: <i>no bi ha garra silla</i>.</p><p>La <b>cadiera</b> no es una silla: es el banco de madera junto al <b>fogaril</b> (el hogar), típico de las casas del Pirineo.</p>"
       },
       "vocabulario": [
         {
@@ -2066,8 +2101,22 @@
                 "ha",
                 "dos",
                 "puertas.",
-                "tiene"
+                "tiene",
+                "a"
               ]
+            },
+            {
+              "id": "u5-l2-e6",
+              "t": "fill",
+              "before": "En",
+              "after": "bi ha una cama.",
+              "es": "En la habitación hay una cama.",
+              "options": [
+                "l'habitación",
+                "la habitación",
+                "lo habitación"
+              ],
+              "answer": "l'habitación"
             },
             {
               "id": "u5-l2-w",
@@ -2150,14 +2199,14 @@
             {
               "id": "u5-l3-e5",
               "t": "build",
-              "es": "La cama y la silla.",
-              "answer": "La cama y la silla.",
+              "es": "La ventana y la puerta.",
+              "answer": "La finestra y la puerta.",
               "tiles": [
                 "La",
-                "cama",
+                "finestra",
                 "y",
                 "la",
-                "silla.",
+                "puerta.",
                 "Es",
                 "mesa."
               ]
@@ -2756,7 +2805,7 @@
         },
         {
           "id": "u7-l2",
-          "nombre": "Animals d'o Pirineo",
+          "nombre": "Animals d'o Pirineu",
           "ejercicios": [
             {
               "id": "u7-l2-e1",
@@ -2854,7 +2903,7 @@
             {
               "id": "u7-l2-e6",
               "t": "fill",
-              "before": "En lo Pirineo bi ha",
+              "before": "En lo Pirineu bi ha",
               "after": ".",
               "es": "En el Pirineo hay osos.",
               "options": [
@@ -3376,7 +3425,7 @@
             {
               "id": "u8-l3-e5",
               "t": "fill",
-              "before": "En verano fa",
+              "before": "De verano fa",
               "after": ".",
               "es": "En verano hace sol.",
               "options": [
