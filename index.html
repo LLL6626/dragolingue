@@ -1081,7 +1081,7 @@ function finishLesson() {
       <div class="metric"><b>${S.streak}</b><span>días de racha</span></div>
     </div>
     ${mult > 1 ? `<p class="premio-ok">Premio a la constancia: ${base} × ${mult} = ${ganado} flores</p>` : ""}
-    <p style="margin:0">${wasFree ? (before < MAX_LIVES ? `¡Vidas recuperadas! Vuelves a tener ${MAX_LIVES} ${ICON.heart.replace('<svg', '<svg width="18" height="18" style="vertical-align:-3px;color:var(--rojo)"')}` : "Repaso hecho. ¡Muito bien!") : first ? "Dragolingüe ha guardado tu progreso." : "Repaso hecho. ¡Muito bien!"}</p></main>
+    <p style="margin:0">${wasFree ? (before < MAX_LIVES ? `¡Vidas recuperadas! Vuelves a tener ${MAX_LIVES} ${ICON.heart.replace('<svg', '<svg width="18" height="18" style="vertical-align:-3px;color:var(--rojo)"')}` : "Repaso hecho. ¡Muit bien!") : first ? "Dragolingüe ha guardado tu progreso." : "Repaso hecho. ¡Muit bien!"}</p></main>
     <div class="checkbar"><div class="checkbar-inner"><button class="big-btn" id="cont">Continuar</button></div></div>`;
   L = null;
   $app.querySelector("#cont").onclick = () => { tab = "learn"; renderHome(); };

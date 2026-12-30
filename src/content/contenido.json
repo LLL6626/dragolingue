@@ -1,5 +1,5 @@
 {
-  "version": 20,
+  "version": 21,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -917,7 +917,7 @@
     {
       "id": "u3",
       "titulo": "Numeros y colors",
-      "tema": "D'o zero a o vinte · blanco, royo, amariello…",
+      "tema": "D'o zero a lo vinte · blanco, royo, amarillo…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Los números que más cambian: <b>ueito</b>, <b>nueu</b> y <b>vinte</b>.</p><p>Del 16 al 19 se dice <b>deci-</b> + el número: <i>deciséis, deciueito, decinueu</i>.</p><p>El verbo <b>tener</b>:</p><table><tr><td>yo tiengo</td><td>yo tengo</td></tr><tr><td>tu tiens</td><td>tú tienes</td></tr><tr><td>él / ella tiene</td><td>él / ella tiene</td></tr></table><p>El plural se hace con <b>-s</b>, pero las palabras que acaban en <b>-t</b> cambian a <b>-z</b>: <i>chicot → chicoz</i>, <i>piet → piez</i>.</p><p>Los colores cambian con el género: <i>royo / roya</i>, <i>amarillo / amarilla</i>.</p>"
@@ -1853,7 +1853,7 @@
     {
       "id": "u5",
       "titulo": "La casa",
-      "tema": "Cambra, cocina, finestra, leito…",
+      "tema": "Habitación, cocina, finestra, cama…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Para decir «hay» se usa <b>bi ha</b>: <i>en l'habitación bi ha una cama</i> (en la habitación hay una cama).</p><p>Para decir «no hay ninguno» se refuerza con <b>garra</b>: <i>no bi ha garra silla</i>.</p><p>La <b>cadiera</b> no es una silla: es el banco de madera junto al <b>fogaril</b> (el hogar), típico de las casas del Pirineo.</p>"
@@ -2230,7 +2230,7 @@
     {
       "id": "u6",
       "titulo": "Lo cuerpo",
-      "tema": "Cabeza, uellos, orellas, man, garra…",
+      "tema": "Tozuelo, uellos, orellas, man, garra…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Ojo con <b>garra</b>: en aragonés es la <b>pierna</b>.</p><p>Plurales que hay que aprender: <i>man → mans</i>, <i>piet → piez</i>, <i>uello → uellos</i>, <i>gran → grans</i>.</p><p>Para describir: <i>tiene es uellos grans</i> (tiene los ojos grandes).</p><p>Si algo duele: <i>me fa mal lo tozuelo</i> (me duele la cabeza).</p>"
@@ -2614,7 +2614,7 @@
     {
       "id": "u7",
       "titulo": "Animals y naturaleza",
-      "tema": "Can, mixín, onso, ibón, mont…",
+      "tema": "Can, gato, onso, ibón, mont…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Animales que cambian mucho: <b>can</b> (perro), <b>muixón</b> (pájaro), <b>craba</b> (cabra), <b>uella</b> (oveja) y <b>onso</b> (oso).</p><p>Un <b>ibón</b> es un lago de alta montaña del Pirineo, y <b>mont</b> es el monte.</p><p>«Pequeño» se dice <b>chicot</b>: <i>un can chicot y royo</i> (un perro pequeño y rojo). Y el sufijo <b>-et / -eta</b> hace las cosas pequeñas: <i>un poquet</i> (un poquito).</p><p>Delante de vocal, el artículo se apostrofa: <i>l'árbol</i>, <i>l'ibón</i>.</p>"
@@ -4196,10 +4196,10 @@
     {
       "id": "u11",
       "titulo": "La roba",
-      "tema": "Camisa, pantalons, saya, levar…",
+      "tema": "Camisa, pantalons, saya, gambeto, levar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>«Llevar» se dice <b>levar</b>: <i>levo, levas, leva, levamos, levaz, levan</i>.</p><p>El adjetivo concuerda con la prenda: <i>un chapero negro</i>, <i>una camisa blanca</i>, <i>es pantalons curtos</i>, <i>las sayas largas</i>.</p><p>«Corto» es <b>curto</b>, y la falda es la <b>saya</b>. El <b>cachirulo</b> es el pañuelo de la cabeza del traje aragonés.</p>"
+        "html": "<p>«Llevar» se dice <b>levar</b>: <i>levo, levas, leva, levamos, levaz, levan</i>.</p><p>El adjetivo concuerda con la prenda: <i>un chapeu griso</i>, <i>una camisa roya</i>, <i>es pantalons curtos</i>, <i>las sayas largas</i>.</p><p>«Corto» es <b>curto</b>, la falda es la <b>saya</b>, el abrigo es el <b>gambeto</b>, el jersey es el <b>tricot</b> y las gafas, las <b>lunetas</b>.</p><p>Para decir que una prenda te queda bien: <b>fer prebo</b>. <i>Ixa saya te fa prebo</i> (esa falda te queda bien).</p>"
       },
       "vocabulario": [
         {
@@ -4219,7 +4219,7 @@
           "es": "zapatos"
         },
         {
-          "ar": "chapero",
+          "ar": "chapeu",
           "es": "sombrero"
         },
         {
@@ -4227,12 +4227,12 @@
           "es": "guantes"
         },
         {
-          "ar": "blanco",
-          "es": "blanco"
+          "ar": "royo / roya",
+          "es": "rojo / roja"
         },
         {
-          "ar": "negro",
-          "es": "negro"
+          "ar": "griso / grisa",
+          "es": "gris"
         },
         {
           "ar": "azul",
@@ -4263,7 +4263,7 @@
           "es": "botas"
         },
         {
-          "ar": "abrigo",
+          "ar": "gambeto",
           "es": "abrigo"
         },
         {
@@ -4271,8 +4271,24 @@
           "es": "bufanda"
         },
         {
-          "ar": "cachirulo",
-          "es": "pañuelo de cabeza"
+          "ar": "tricot",
+          "es": "jersey"
+        },
+        {
+          "ar": "casqueta",
+          "es": "gorra"
+        },
+        {
+          "ar": "vestiu",
+          "es": "vestido"
+        },
+        {
+          "ar": "lunetas",
+          "es": "gafas"
+        },
+        {
+          "ar": "fer prebo",
+          "es": "quedar bien"
         }
       ],
       "lecciones": [
@@ -4295,7 +4311,7 @@
                   "👔"
                 ],
                 [
-                  "chapero",
+                  "chapeu",
                   "🎩"
                 ]
               ]
@@ -4315,7 +4331,7 @@
                   "👖"
                 ],
                 [
-                  "chapero",
+                  "chapeu",
                   "🎩"
                 ]
               ]
@@ -4333,7 +4349,7 @@
                   "pantalones"
                 ],
                 [
-                  "chapero",
+                  "chapeu",
                   "sombrero"
                 ],
                 [
@@ -4356,15 +4372,15 @@
             {
               "id": "u11-l1-e5",
               "t": "fill",
-              "before": "Levo",
-              "after": "zapatos.",
-              "es": "Llevo zapatos.",
+              "before": "Levo es",
+              "after": ".",
+              "es": "Llevo los zapatos.",
               "options": [
-                "es",
-                "la",
-                "una"
+                "zapatos",
+                "guants",
+                "pantalons"
               ],
-              "answer": "es"
+              "answer": "zapatos"
             },
             {
               "id": "u11-l1-e6",
@@ -4383,7 +4399,7 @@
             {
               "id": "u11-l1-e7",
               "t": "choice",
-              "ar": "Tiengo un chapero nuevo.",
+              "ar": "Tiengo un chapeu nuevo.",
               "options": [
                 "Tengo una camisa nueva.",
                 "Tengo un sombrero nuevo.",
@@ -4395,7 +4411,7 @@
               "id": "u11-l1-e8",
               "t": "write",
               "es": "Tengo un sombrero nuevo.",
-              "answer": "Tiengo un chapero nuevo."
+              "answer": "Tiengo un chapeu nuevo."
             }
           ]
         },
@@ -4406,40 +4422,40 @@
             {
               "id": "u11-l2-e1",
               "t": "pick",
-              "es": "blanco",
-              "answer": "blanco",
+              "es": "rojo",
+              "answer": "royo",
               "options": [
                 [
-                  "nuevo",
-                  "✨"
+                  "morau",
+                  "🟣"
                 ],
                 [
-                  "blanco",
-                  "⚪"
+                  "royo",
+                  "🔴"
                 ],
                 [
-                  "negro",
-                  "⚫"
+                  "griso",
+                  "@griso"
                 ]
               ]
             },
             {
               "id": "u11-l2-e2",
               "t": "pick",
-              "es": "negro",
-              "answer": "negro",
+              "es": "gris",
+              "answer": "griso",
               "options": [
                 [
-                  "blanco",
-                  "⚪"
+                  "royo",
+                  "🔴"
                 ],
                 [
-                  "nuevo",
-                  "✨"
+                  "morau",
+                  "🟣"
                 ],
                 [
-                  "negro",
-                  "⚫"
+                  "griso",
+                  "@griso"
                 ]
               ]
             },
@@ -4452,7 +4468,7 @@
                   "guantes"
                 ],
                 [
-                  "chapero",
+                  "chapeu",
                   "sombrero"
                 ],
                 [
@@ -4460,18 +4476,18 @@
                   "corto"
                 ],
                 [
-                  "pantalons",
-                  "pantalones"
+                  "royo",
+                  "rojo"
                 ]
               ]
             },
             {
               "id": "u11-l2-e4",
               "t": "choice",
-              "ar": "La camisa ye blanca.",
+              "ar": "La camisa ye roya.",
               "options": [
-                "La camisa es blanca.",
-                "La camisa es negra.",
+                "La camisa es roja.",
+                "La camisa es morada.",
                 "Llevo una camisa."
               ],
               "answer": 0
@@ -4500,25 +4516,25 @@
                 "son",
                 "curtos.",
                 "corto",
-                "blanco"
+                "royo"
               ]
             },
             {
               "id": "u11-l2-e7",
               "t": "choice",
-              "ar": "Un chapero negro.",
+              "ar": "Un chapeu griso.",
               "options": [
-                "Un sombrero blanco.",
-                "La camisa es blanca.",
-                "Un sombrero negro."
+                "Un sombrero rojo.",
+                "La camisa es roja.",
+                "Un sombrero gris."
               ],
               "answer": 2
             },
             {
               "id": "u11-l2-e8",
               "t": "write",
-              "es": "Un sombrero negro.",
-              "answer": "Un chapero negro."
+              "es": "Un sombrero gris.",
+              "answer": "Un chapeu griso."
             }
           ]
         },
@@ -4533,7 +4549,7 @@
               "answer": "chambreta",
               "options": [
                 [
-                  "abrigo",
+                  "gambeto",
                   "🧥"
                 ],
                 [
@@ -4553,16 +4569,36 @@
               "answer": "peducos",
               "options": [
                 [
-                  "cachirulo",
-                  "@cacherulo"
+                  "tricot",
+                  "@tricot"
                 ],
                 [
-                  "abrigo",
+                  "gambeto",
                   "🧥"
                 ],
                 [
                   "peducos",
                   "🧦"
+                ]
+              ]
+            },
+            {
+              "id": "u11-l3-e9",
+              "t": "pick",
+              "es": "gafas",
+              "answer": "lunetas",
+              "options": [
+                [
+                  "casqueta",
+                  "🧢"
+                ],
+                [
+                  "lunetas",
+                  "👓"
+                ],
+                [
+                  "vestiu",
+                  "👗"
                 ]
               ]
             },
@@ -4579,12 +4615,12 @@
                   "camiseta"
                 ],
                 [
-                  "pantalons",
-                  "pantalones"
+                  "gambeto",
+                  "abrigo"
                 ],
                 [
-                  "cachirulo",
-                  "pañuelo de cabeza"
+                  "tricot",
+                  "jersey"
                 ]
               ]
             },
@@ -4602,33 +4638,79 @@
             {
               "id": "u11-l3-e5",
               "t": "fill",
-              "before": "Fa frío: leva",
-              "after": "bufanda.",
+              "before": "Fa frío: leva la",
+              "after": ".",
               "es": "Hace frío: lleva la bufanda.",
               "options": [
-                "la",
-                "lo",
-                "es"
+                "bufanda",
+                "chambreta",
+                "saya"
               ],
-              "answer": "la"
+              "answer": "bufanda"
+            },
+            {
+              "id": "u11-l3-e10",
+              "t": "match",
+              "pairs": [
+                [
+                  "casqueta",
+                  "gorra"
+                ],
+                [
+                  "vestiu",
+                  "vestido"
+                ],
+                [
+                  "lunetas",
+                  "gafas"
+                ],
+                [
+                  "tricot",
+                  "jersey"
+                ]
+              ]
             },
             {
               "id": "u11-l3-e6",
               "t": "build",
-              "es": "Llevo el pañuelo.",
-              "answer": "Levo lo cachirulo.",
+              "es": "Llevo el jersey.",
+              "answer": "Levo lo tricot.",
               "tiles": [
                 "Levo",
                 "lo",
-                "cachirulo.",
-                "calor:",
+                "tricot.",
+                "gambeto",
                 "lleva"
               ]
             },
             {
+              "id": "u11-l3-e11",
+              "t": "choice",
+              "ar": "Ixa saya te fa prebo.",
+              "options": [
+                "Esa falda te queda bien.",
+                "Esa falda te queda grande.",
+                "Esa camisa te queda bien."
+              ],
+              "answer": 0
+            },
+            {
+              "id": "u11-l3-e12",
+              "t": "fill",
+              "before": "Ixe vestiu te fa",
+              "after": ".",
+              "es": "Ese vestido te queda bien.",
+              "options": [
+                "prebo",
+                "frío",
+                "calor"
+              ],
+              "answer": "prebo"
+            },
+            {
               "id": "u11-l3-e7",
               "t": "choice",
-              "ar": "Fa frío: leva l'abrigo.",
+              "ar": "Fa frío: leva lo gambeto.",
               "options": [
                 "Hace frío: lleva el sombrero.",
                 "Hace frío: lleva el abrigo.",
@@ -4637,10 +4719,26 @@
               "answer": 1
             },
             {
+              "id": "u11-l3-e13",
+              "t": "build",
+              "es": "Llevo una gorra y unas gafas.",
+              "answer": "Levo una casqueta y unas lunetas.",
+              "tiles": [
+                "Levo",
+                "una",
+                "casqueta",
+                "y",
+                "unas",
+                "lunetas.",
+                "gorra",
+                "vestiu"
+              ]
+            },
+            {
               "id": "u11-l3-e8",
               "t": "write",
               "es": "Hace frío: lleva el abrigo.",
-              "answer": "Fa frío: leva l'abrigo."
+              "answer": "Fa frío: leva lo gambeto."
             }
           ]
         },
@@ -4655,7 +4753,7 @@
     {
       "id": "u12",
       "titulo": "Tiempo libre y esportes",
-      "tema": "Me cuaca leyer, chugar, nadar…",
+      "tema": "Me fa goi leyer, chugar, nadar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi</i> (me gusta), <i>no me fa goi</i> (no me gusta), <i>¿te fa goi?</i> (¿te gusta?). Si lo que gusta es plural: <i>me fan goi las migas</i>.</p><p><b>Siempre</b>, <b>nunca</b> y <b>a vegadas</b> (a veces) dicen con qué frecuencia haces algo.</p><p>Fíjate: <b>leyer</b> (leer), <b>mosica</b> (música), <b>bicicleta</b> (bicicleta), <b>esporte</b> (deporte).</p>"
@@ -7448,7 +7546,7 @@
     {
       "id": "u18",
       "titulo": "La cocina aragonesa",
-      "tema": "Migas, ternasco, borraja, corta…",
+      "tema": "Migas, ternasco, borraina, talla…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Platos de Aragón: <b>migas</b>, <b>ternasco</b>, <b>borraina</b>… y de postre, <b>presiego</b> (melocotón).</p><p>En la cocina: <b>sartana</b> (sartén), <b>olla</b>, <b>cullara</b> (cuchara), <b>forqueta</b> (tenedor), <b>cutiello</b> (cuchillo).</p><p>Para dar instrucciones se usa el imperativo: <i>talla</i> (corta), <i>chita</i> (echa). <i>Chita sal y aceite.</i></p><p>Ojo con <b>cocer</b>: se dice <i>las trunfas se cuecen</i>, pero para cocer algo se usa <b>fer cocer</b>: <i>fe cocer las borrainas</i>. Igual con freír: <b>fer freyir</b>.</p>"
@@ -7911,7 +8009,7 @@
     {
       "id": "u19",
       "titulo": "Plans y vacacions",
-      "tema": "Maitín, viacharé, voi a…",
+      "tema": "Manyana, viacharé, voi a…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
         "html": "<p>Para el futuro: <i>viacharé</i> (viajaré), <i>visitarás</i>, <i>tornaremos</i> (volveremos). O, más fácil, <b>voi a</b> + infinitivo: <i>manyana voi a viachar</i>.</p><p>«Mañana» es <b>manyana</b> y «la semana que viene», <i>la semana proxima</i>.</p><p>La playa es la <b>placha</b>, y «volver», <b>tornar</b>.</p>"
