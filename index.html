@@ -273,6 +273,9 @@ details.mas[open] summary::before{transform:rotate(225deg) translate(-2px,0)}
 .fb h3{font-size:1.3rem}
 .checkbar.ok .fb h3{color:var(--accent-ink)} .checkbar.ko .fb h3{color:var(--ko)}
 .fb p{margin:2px 0 0;font-weight:700}
+.pron{position:relative;background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:8px 12px;margin-left:68px;font-size:.92rem;line-height:1.35}
+.pron::before{content:"";position:absolute;left:-9px;top:12px;width:14px;height:14px;background:var(--surface);border-left:2px solid var(--line);border-bottom:2px solid var(--line);transform:rotate(45deg)}
+.pron b{color:var(--accent-ink)}
 .big-btn{width:100%;border:none;border-radius:14px;padding:14px;font-weight:800;font-size:1.1rem;
   background:var(--accent);color:#fff}
 .big-btn:disabled{background:var(--line);color:var(--muted);cursor:not-allowed}
@@ -433,6 +436,55 @@ function exText(ex) {
   if (ex.t === "choice") return ex.ar;
   if (ex.t === "fill") return `${ex.before} ${ex.answer} ${ex.after}`;
   if (ex.t === "match") return ex.pairs.map(p => p[0]).join(" | ");
+  return "";
+}
+// ===== Bocadillos de pronunciación =====
+// Tras acertar, si la frase tiene una palabra de una regla, el dragón avisa de cómo se dice.
+// Cada palabra sale una vez y cada regla como mucho PRON_MAX veces.
+const PRON_MAX = 4;
+const PRON_ESDR = { medico: "meDÍco", medica: "meDÍca", sabado: "saBAdo", numeros: "nuMEros" };
+const PRON_TXT = {
+  t: "¡La t final no se pronuncia!",
+  ix: "La «ix» suena como la «sh» inglesa.",
+  esdr: "En aragonés no hay esdrújulas.",
+  rs: "En «-rs» final, la r no suena.",
+  inf: "Antes del pronombre, la r no suena."
+};
+function pronTilde(w) {
+  // pone tilde en la última vocal si la palabra tiene más de una sílaba (es aguda)
+  if ((w.match(/[aeiouáéíóú]+/g) || []).length < 2) return w;
+  const T = { a: "á", e: "é", i: "í", o: "ó", u: "ú" };
+  const m = w.match(/^(.*[aeiou]*?)([aeiou])([^aeiou]*)$/);
+  if (!m || /[áéíóú]/.test(w)) return w;
+  // en diptongos tipo «ue», «ie» la tilde va en la segunda
+  return m[1] + T[m[2]] + m[3];
+}
+function pronDe(w) {
+  const l = w.toLowerCase();
+  if (PRON_ESDR[l]) return ["esdr", PRON_ESDR[l]];
+  if (/r-(se|lo|la|los|las|me|te|nos|tos|ne|le|les)(-ne)?$/.test(l)) return ["inf", l.replace(/r-(?=(se|lo|la|los|las|me|te|nos|tos|ne|le|les))/, "-")];
+  if (/[^eo]ts?$/.test(l) && !/(et|ot)s?$/.test(l) && /[aeiouáéíóú][a-z]*ts?$/.test(l) && l.length > 2) return ["t", pronTilde(l.replace(/t(s?)$/, "$1"))];
+  if (/rs$/.test(l)) return ["rs", pronTilde(l.replace(/rs$/, "s"))];
+  if (/ix/.test(l)) return ["ix", l.replace(/x/g, "sh"), l.replace(/([aeiouáéíóú])ix/g, "$1sh").replace(/x/g, "sh")];
+  return null;
+}
+function pronDeW(w) { const r = pronDe(w); if (r && /^[A-ZÁÉÍÓÚ]/.test(w) && r[0] !== "esdr") { r[1] = r[1][0].toUpperCase() + r[1].slice(1); if (r[2]) r[2] = r[2][0].toUpperCase() + r[2].slice(1); } return r; }
+function arDe(ex) {
+  if (ex.t === "choice") return ex.ar;
+  if (ex.t === "fill") return `${ex.before} ${ex.answer} ${ex.after}`;
+  if (ex.t === "match") return ex.pairs.map(p => p[0]).join(" ");
+  return ex.answer || "";
+}
+function pronAviso(ex) {
+  S.pron = S.pron || {}; S.pronW = S.pronW || {};
+  const ws = (String(arDe(ex)).match(/[A-Za-zÀ-ÿ'’-]+/g) || []).map(w => w.replace(/^.*['’]/, "").replace(/^-+|-+$/g, ""));
+  for (const w of ws) {
+    const k = w.toLowerCase(); if (S.pronW[k]) continue;
+    const r = pronDeW(w); if (!r || (S.pron[r[0]] || 0) >= PRON_MAX) continue;
+    S.pron[r[0]] = (S.pron[r[0]] || 0) + 1; S.pronW[k] = 1;
+    const occ = r[2] && r[2] !== r[1] ? ` (en la zona occidental, «${esc(r[2])}»)` : "";
+    return `<div class="pron">🔊 <b>${PRON_TXT[r[0]]}</b> <i>${esc(w)}</i> se dice «${esc(r[1])}»${occ}.</div>`;
+  }
   return "";
 }
 function markWords(ex) {
@@ -1037,10 +1089,12 @@ function resolve(ok, correct, note) {
   const bar = $app.querySelector("#bar");
   const out = !L.free && L.hearts <= 0;
   sfx(ok ? "ok" : "ko");
+  const pron = ok ? pronAviso(ex) : ""; if (pron) save();
   bar.className = "checkbar " + (ok ? "ok" : "ko");
   bar.innerHTML = `<div class="checkbar-inner"><div class="fb"><div class="mini">${dragon(ok ? "cheer" : "sad")}</div>
     <div>${ok ? `<h3>${PRAISE[Math.floor(Math.random() * PRAISE.length)]}</h3>${note ? `<p>${esc(note)}</p>` : ""}` :
       `<h3>${out ? "Te has quedado sin vidas" : "Casi lo tienes"}</h3><p>Respuesta correcta: ${esc(correct)}</p>`}</div></div>
+    ${pron}
     <button class="big-btn ${ok ? "" : "red"}" id="next">${out ? "Volver al mapa" : "Continuar"}</button></div>`;
   const prog = $app.querySelector(".progress i"); if (prog) prog.style.width = Math.round(L.right / L.total * 100) + "%";
   const hearts = $app.querySelector(".hearts:not(.free)"); if (hearts) hearts.innerHTML = ICON.heart + L.hearts;

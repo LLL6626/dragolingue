@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "ortografia": "Academia Aragonesa de la Lengua, 2023",
   "ayuda": {
     "tipos": {
@@ -69,7 +69,7 @@
       "tema": "Saludar, presentarte y despedirte",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>mersi</td><td>gracias</td></tr></table> <p>Para preguntar cómo está alguien: <b>¿qué tal plantas?</b> (¿cómo estás?). Y <b>¿qué fas?</b> es «¿qué haces?».</p> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p>"
+        "html": "<p>En aragonés, <b>llamarse</b> se dice <b>dicir-se</b>: <i>me digo Ana</i>, <i>¿cómo te dices?</i></p> <p>«Hola» se dice <b>ola</b>, sin h. <b>Muit</b> es «muy»: <i>muit bien</i>. Y <b>muito</b> es «mucho».</p> <table><tr><td>¡abant!</td><td>¡hasta luego!</td></tr><tr><td>¿qué tal?</td><td>¿qué tal?</td></tr><tr><td>mersi</td><td>gracias</td></tr></table> <p>Para preguntar cómo está alguien: <b>¿qué tal plantas?</b> (¿cómo estás?). Y <b>¿qué fas?</b> es «¿qué haces?».</p> <p>Los saludos van en singular: <b>buen día</b> (buenos días), <b>buena tarde</b> (buenas tardes) y <b>buena nueit</b> (buenas noches).</p> <p>Muchas palabras se parecen al castellano. Fíjate en las que cambian.</p><p>🔊 <b>Pronunciación:</b> la <b>t</b> final no suena: <i>muit</i> se dice «mui» y <i>abant</i>, «abán». En <b>-et</b> y <b>-ot</b> puede sonar o no (<i>chiquet</i>, <i>chicot</i>). Y si detrás del infinitivo va un pronombre, la <b>r</b> tampoco suena: <i>presentar-se</i> se dice «presenta-se».</p>"
       },
       "vocabulario": [
         {
@@ -916,11 +916,11 @@
     },
     {
       "id": "u3",
-      "titulo": "Numeros y colors",
+      "titulo": "Numers y colors",
       "tema": "D'o zero a lo vinte · blanco, royo, amarillo…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los números que más cambian: <b>ueito</b>, <b>nueu</b> y <b>vinte</b>.</p><p>Del 16 al 19 se dice <b>deci-</b> + el número: <i>deciséis, deciueito, decinueu</i>.</p><p>El verbo <b>tener</b>:</p><table><tr><td>yo tiengo</td><td>yo tengo</td></tr><tr><td>tu tiens</td><td>tú tienes</td></tr><tr><td>él / ella tiene</td><td>él / ella tiene</td></tr></table><p>El plural se hace con <b>-s</b>, pero las palabras que acaban en <b>-t</b> cambian a <b>-z</b>: <i>chicot → chicoz</i>, <i>piet → piez</i>.</p><p>Los colores cambian con el género: <i>royo / roya</i>, <i>amarillo / amarilla</i>.</p>"
+        "html": "<p>Los números que más cambian: <b>ueito</b>, <b>nueu</b> y <b>vinte</b>.</p><p>Del 16 al 19 se dice <b>deci-</b> + el número: <i>deciséis, deciueito, decinueu</i>.</p><p>El verbo <b>tener</b>:</p><table><tr><td>yo tiengo</td><td>yo tengo</td></tr><tr><td>tu tiens</td><td>tú tienes</td></tr><tr><td>él / ella tiene</td><td>él / ella tiene</td></tr></table><p>El plural se hace con <b>-s</b>, pero las palabras que acaban en <b>-t</b> cambian a <b>-z</b>: <i>chicot → chicoz</i>, <i>piet → piez</i>.</p><p>Los colores cambian con el género: <i>royo / roya</i>, <i>amarillo / amarilla</i>.</p><p>🔊 <b>Pronunciación:</b> en <b>-rs</b> final la <b>r</b> no suena: <i>colors</i> se dice «colós».</p>"
       },
       "vocabulario": [
         {
@@ -1399,7 +1399,7 @@
       "tema": "Pan, augua, vin, leit, trunfas…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>de</b>, <b>en</b> y <b>con</b> el artículo se junta:</p><table><tr><th></th><th>de</th><th>en</th><th>con</th></tr><tr><td>lo</td><td>d'o</td><td>en o</td><td>con o</td></tr><tr><td>la</td><td>d'a</td><td>en a</td><td>con a</td></tr><tr><td>es</td><td>d'es</td><td>en es</td><td>con es</td></tr><tr><td>las</td><td>d'as</td><td>en as</td><td>con as</td></tr></table><p>Así: <i>d'o pan</i> (del pan), <i>en a mesa</i> (en la mesa), <i>con o mío pai</i> (con mi padre), <i>con es amigos</i>. Con <b>ta</b> no cambia: <i>ta lo lugar</i>.</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>set</b> (sed): <i>tiengo fambre</i>, <i>tiengo set</i>.</p>"
+        "html": "<p>Los artículos en aragonés:</p><table><tr><td>lo pan</td><td>el pan</td></tr><tr><td>la carne</td><td>la carne</td></tr><tr><td>es uegos</td><td>los huevos</td></tr><tr><td>las trunfas</td><td>las patatas</td></tr></table><p>Delante de vocal se escribe <b>l'</b>: <i>l'augua</i> (el agua). Detrás de <b>de</b>, <b>en</b> y <b>con</b> el artículo se junta:</p><table><tr><th></th><th>de</th><th>en</th><th>con</th></tr><tr><td>lo</td><td>d'o</td><td>en o</td><td>con o</td></tr><tr><td>la</td><td>d'a</td><td>en a</td><td>con a</td></tr><tr><td>es</td><td>d'es</td><td>en es</td><td>con es</td></tr><tr><td>las</td><td>d'as</td><td>en as</td><td>con as</td></tr></table><p>Así: <i>d'o pan</i> (del pan), <i>en a mesa</i> (en la mesa), <i>con o mío pai</i> (con mi padre), <i>con es amigos</i>. Con <b>ta</b> no cambia: <i>ta lo lugar</i>.</p><p><b>Minchar</b> es «comer»: <i>minchamos pan y queso</i>. Para pedir algo con educación: <i>querría augua, per favor</i>.</p><p>Ojo: <b>peix</b> es el pez (el animal) y <b>pescau</b> el pescado que se come.</p><p>Fíjate en <b>fambre</b> (hambre) y <b>set</b> (sed): <i>tiengo fambre</i>, <i>tiengo set</i>.</p><p>🔊 <b>Pronunciación:</b> la <b>ix</b> suena como la <i>sh</i> inglesa: <i>peix</i> se dice «peish» (en la zona occidental, «pesh»).</p>"
       },
       "vocabulario": [
         {
@@ -2089,6 +2089,19 @@
               "answer": 2
             },
             {
+              "id": "u5-l2-e7",
+              "t": "fill",
+              "before": "No bi ha",
+              "after": "silla.",
+              "es": "No hay ninguna silla.",
+              "options": [
+                "garra",
+                "una",
+                "ye"
+              ],
+              "answer": "garra"
+            },
+            {
               "id": "u5-l2-e5",
               "t": "build",
               "es": "En la casa hay dos puertas.",
@@ -2120,9 +2133,18 @@
             },
             {
               "id": "u5-l2-w",
-              "t": "write",
-              "es": "No hay ninguna silla.",
-              "answer": "No bi ha garra silla."
+              "t": "build",
+              "es": "No hay ninguna mesa.",
+              "answer": "No bi ha garra mesa.",
+              "tiles": [
+                "No",
+                "bi",
+                "ha",
+                "garra",
+                "mesa.",
+                "una",
+                "silla."
+              ]
             }
           ]
         },
@@ -3062,7 +3084,7 @@
       "tema": "Luns, chinero, agüerro, hibierno…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Los días de la semana: <i>luns, martes, miercres, chueves, viernes, sabado, domingo</i>.</p><p>Palabras para situarte en el tiempo:</p><table><tr><td>hue</td><td>hoy</td></tr><tr><td>ahier</td><td>ayer</td></tr><tr><td>manyana</td><td>mañana</td></tr><tr><td>agora</td><td>ahora</td></tr></table><p>Los meses que más cambian: <b>chinero</b> (enero), <b>chunio</b>, <b>chulio</b> y <b>aviento</b> (diciembre).</p><p>El <b>orache</b> es el tiempo que hace: <i>fa sol</i>, <i>fa frío</i>, <i>pleve</i> (de <b>plever</b>, llover).</p>"
+        "html": "<p>Los días de la semana: <i>luns, martes, miercres, chueves, viernes, sabado, domingo</i>.</p><p>Palabras para situarte en el tiempo:</p><table><tr><td>hue</td><td>hoy</td></tr><tr><td>ahier</td><td>ayer</td></tr><tr><td>manyana</td><td>mañana</td></tr><tr><td>agora</td><td>ahora</td></tr></table><p>Los meses que más cambian: <b>chinero</b> (enero), <b>chunio</b>, <b>chulio</b> y <b>aviento</b> (diciembre).</p><p>El <b>orache</b> es el tiempo que hace: <i>fa sol</i>, <i>fa frío</i>, <i>pleve</i> (de <b>plever</b>, llover).</p><p>🔊 <b>Pronunciación:</b> en aragonés no hay palabras esdrújulas: <i>sabado</i> se dice «saBAdo» y <i>medico</i>, «meDÍco». Solo las tienen algunos nombres de lugar, como <i>Puértolas</i> o <i>Ésera</i>.</p>"
       },
       "vocabulario": [
         {
@@ -4195,7 +4217,7 @@
     },
     {
       "id": "u11",
-      "titulo": "La roba",
+      "titulo": "La ropa",
       "tema": "Camisa, pantalons, saya, gambeto, levar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
@@ -4756,7 +4778,7 @@
       "tema": "Me fa goi leyer, dibuixar, fer una cursa…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi lo esporte</i> (me gusta el deporte), <i>no me fa goi</i>, <i>¿te fa goi?</i> Si lo que gusta es plural: <i>me fan goi las migas</i>.</p><p>¿Con qué frecuencia? <b>siempre</b>, <b>de vegadas</b> (a veces), <b>de cabo cuan</b> (de vez en cuando) y <b>nunca</b>.</p><p>Ojo: con <b>nunca</b> y <b>tampoco</b> siempre va <b>no</b>, delante o detrás: <i>Nunca no nado en o río</i> o <i>No nado nunca en o río</i>. <i>Yo tampoco no canto</i>.</p><p>Más aficiones: <b>dibuixar</b> (dibujar), <b>fer una gambada</b> (dar un paseo), <b>fer una cursa</b> (hacer una excursión).</p>"
+        "html": "<p>Para decir que algo te gusta se usa <b>fer goi</b>: <i>me fa goi lo esporte</i> (me gusta el deporte), <i>no me fa goi</i>, <i>¿te fa goi?</i> Si lo que gusta es plural, el verbo también va en plural: <i>me fan goi es muixons</i>. Y con un infinitivo se dice <b>fer goi de</b>: <i>me fa goi de cantar</i>, <i>¿te fa goi de dibuixar?</i></p><p>¿Con qué frecuencia? <b>siempre</b>, <b>de vegadas</b> (a veces), <b>de cabo cuan</b> (de vez en cuando) y <b>nunca</b>.</p><p>Ojo: con <b>nunca</b> y <b>tampoco</b> siempre va <b>no</b>, delante o detrás: <i>Nunca no nado en o río</i> o <i>No nado nunca en o río</i>. <i>Yo tampoco no canto</i>.</p><p>El verbo <b>fer</b> (hacer), el mismo de <i>fer goi</i>: <i>foi, fas, fa, femos, fez, fan</i>. <i>Foi una gambada</i> (doy un paseo).</p><p>Más aficiones: <b>dibuixar</b> (dibujar), <b>fer una gambada</b> (dar un paseo), <b>fer una cursa</b> (hacer una excursión).</p>"
       },
       "vocabulario": [
         {
@@ -4938,7 +4960,7 @@
               "id": "u12-l1-e5",
               "t": "fill",
               "before": "Me",
-              "after": "cantar.",
+              "after": "de cantar.",
               "es": "Me gusta cantar.",
               "options": [
                 "fa goi",
@@ -4951,12 +4973,13 @@
               "id": "u12-l1-e6",
               "t": "build",
               "es": "No me gusta bailar.",
-              "answer": "No me fa goi bailar.",
+              "answer": "No me fa goi de bailar.",
               "tiles": [
                 "No",
                 "me",
                 "fa",
                 "goi",
+                "de",
                 "bailar.",
                 "gusta",
                 "fan"
@@ -4965,13 +4988,24 @@
             {
               "id": "u12-l1-e7",
               "t": "choice",
-              "ar": "¿Te fa goi dibuixar?",
+              "ar": "¿Te fa goi de dibuixar?",
               "options": [
                 "¿Te gusta bailar?",
                 "¿Te gusta dibujar?",
                 "No me gusta dibujar."
               ],
               "answer": 1
+            },
+            {
+              "id": "u12-l1-e9",
+              "t": "choice",
+              "ar": "Me fan goi es muixons.",
+              "options": [
+                "Me gustan los pájaros.",
+                "Me gusta el pájaro.",
+                "No me gustan los pájaros."
+              ],
+              "answer": 0
             },
             {
               "id": "u12-l1-e8",
@@ -5048,6 +5082,28 @@
               ]
             },
             {
+              "id": "u12-l2-e9",
+              "t": "match",
+              "pairs": [
+                [
+                  "foi",
+                  "hago"
+                ],
+                [
+                  "fas",
+                  "haces"
+                ],
+                [
+                  "femos",
+                  "hacemos"
+                ],
+                [
+                  "fan",
+                  "hacen"
+                ]
+              ]
+            },
+            {
               "id": "u12-l2-e4",
               "t": "choice",
               "ar": "Chugo a futbol.",
@@ -5070,6 +5126,19 @@
                 "gana"
               ],
               "answer": "ganau"
+            },
+            {
+              "id": "u12-l2-e10",
+              "t": "fill",
+              "before": "Yo",
+              "after": "una cursa.",
+              "es": "Yo hago una excursión.",
+              "options": [
+                "foi",
+                "fas",
+                "fan"
+              ],
+              "answer": "foi"
             },
             {
               "id": "u12-l2-e6",
@@ -5096,6 +5165,17 @@
                 "El sábado hacemos una excursión al monte."
               ],
               "answer": 1
+            },
+            {
+              "id": "u12-l2-e11",
+              "t": "choice",
+              "ar": "¿Qué fas lo sabado?",
+              "options": [
+                "¿Qué haces el sábado?",
+                "¿Qué hacemos el sábado?",
+                "¿Qué hiciste el sábado?"
+              ],
+              "answer": 0
             },
             {
               "id": "u12-l2-e8",
@@ -5216,7 +5296,7 @@
               "t": "choice",
               "ar": "No he veniu nunca ta Chaca.",
               "options": [
-                "Nunca he venido a Jaca.",
+                "No he venido nunca a Jaca.",
                 "Siempre vengo a Jaca.",
                 "Ya he venido a Jaca."
               ],
@@ -5283,7 +5363,7 @@
       "tema": "Carrera, replaceta, botiga, mercar, ¿cuánto costa?",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En la <b>ciudat</b> (plural <i>ciudaz</i>) hay <b>carreras</b> (calles), <b>callizos</b> (callejones), <b>replacetas</b> (plazoletas) y <b>bradín</b> (césped; en el monte, también es el prado). El ayuntamiento es la <b>casa d'a ciudat</b>, la <b>casa d'a villa</b> o la <b>casa d'o lugar</b>, según el tamaño del sitio.</p><p>Tiendas: la <b>botiga</b> (tienda), la <b>botica</b> (farmacia, ¡no las confundas!), la <b>carnecería</b> y la <b>pescatería</b>.</p><p>«Comprar» se dice <b>mercar</b>: <i>merco carne en a carnecería</i>. Para preguntar el precio: <i>¿Cuánto costa?</i> Algo gratis es <b>franco</b>. Se paga en la <b>caixa</b> (caja) y se lleva la compra en un <b>corbillo</b> (cesta).</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
+        "html": "<p>En la <b>ciudat</b> (plural <i>ciudaz</i>) hay <b>carreras</b> (calles), <b>callizos</b> (callejones), <b>replacetas</b> (plazoletas) y <b>bradín</b> (césped; en el monte, también es el prado). El ayuntamiento es la <b>casa d'a ciudat</b>, la <b>casa d'a villa</b> o la <b>casa d'o lugar</b>, según el tamaño del sitio.</p><p>Para preguntar dónde está algo: <b>¿Ón ye…?</b> <i>¿Ón ye la botiga?</i></p><p>Tiendas: la <b>botiga</b> (tienda), la <b>botica</b> (farmacia, ¡no las confundas!), la <b>carnecería</b> y la <b>pescatería</b>.</p><p>«Comprar» se dice <b>mercar</b>: <i>merco carne en a carnecería</i>. Para preguntar el precio: <i>¿Cuánto costa?</i> Algo gratis es <b>franco</b>. Se paga en la <b>caixa</b> (caja) y se lleva la compra en un <b>corbillo</b> (cesta).</p><p>Una tienda puede estar <b>ubierta</b> (abierta) o <b>zarrada</b> (cerrada).</p>"
       },
       "vocabulario": [
         {
@@ -5533,6 +5613,17 @@
               "answer": 1
             },
             {
+              "id": "u13-l1-e10",
+              "t": "choice",
+              "ar": "¿Ón ye l'hespital?",
+              "options": [
+                "¿Dónde está el hospital?",
+                "¿Dónde está la iglesia?",
+                "¿Cómo es el hospital?"
+              ],
+              "answer": 0
+            },
+            {
               "id": "u13-l1-e8",
               "t": "write",
               "es": "El ayuntamiento está en la plazoleta.",
@@ -5542,7 +5633,7 @@
         },
         {
           "id": "u13-l2",
-          "nombre": "Crompar",
+          "nombre": "Mercar",
           "ejercicios": [
             {
               "id": "u13-l2-e1",
@@ -6804,7 +6895,7 @@
       "tema": "Ahier, antes d'ahier, cantés, troboron, estió…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para lo que pasó y ya terminó se usa el <b>pasado simple</b>. Los verbos en <b>-ar</b> van así:</p><table><tr><th>aragonés</th><th>castellano</th></tr><tr><td>yo cant<b>é</b></td><td>yo canté</td></tr><tr><td>tu cant<b>és</b></td><td>tú cantaste</td></tr><tr><td>ell / ella cant<b>ó</b></td><td>él / ella cantó</td></tr><tr><td>nusatros cant<b>emos</b></td><td>nosotros cantamos</td></tr><tr><td>vusatros cant<b>ez</b></td><td>vosotros cantasteis</td></tr><tr><td>ells / ellas cant<b>oron</b></td><td>ellos / ellas cantaron</td></tr></table><p>Así: <i>ahier charré con o mío pai</i>, <i>vusatros minchez en casa</i>, <i>ellas troboron un can</i>. Ojo con la 2.ª del plural: <i>cantez</i> (cantasteis).</p><p>El pasado de «ser»: <i>estió</i> (fue). <i>Aragón estió un reino.</i> «Anteayer» es <b>antes d'ahier</b>.</p><p>Muchos nombres tienen forma aragonesa: <i>Chuan</i> (Juan), <i>Chorche</i> (Jorge), <i>Tresa</i> (Teresa), <i>Chusefa</i> (Josefa)… Y hay nombres muy de aquí, como <i>Orosia</i>, <i>Úrbez</i>, <i>Izarbe</i> o <i>Alodia</i>.</p>"
+        "html": "<p>Para lo que pasó y ya terminó se usa el <b>pasado simple</b>. Los verbos en <b>-ar</b> van así:</p><table><tr><th>aragonés</th><th>castellano</th></tr><tr><td>yo cant<b>é</b></td><td>yo canté</td></tr><tr><td>tu cant<b>és</b></td><td>tú cantaste</td></tr><tr><td>él / ella cant<b>ó</b></td><td>él / ella cantó</td></tr><tr><td>nusatros cant<b>emos</b></td><td>nosotros cantamos</td></tr><tr><td>vusatros cant<b>ez</b></td><td>vosotros cantasteis</td></tr><tr><td>ells / ellas cant<b>oron</b></td><td>ellos / ellas cantaron</td></tr></table><p>Así: <i>ahier charré con o mío pai</i>, <i>vusatros minchez en casa</i>, <i>ellas troboron un can</i>. Ojo con la 2.ª del plural: <i>cantez</i> (cantasteis).</p><p>En los verbos en <b>-er</b> e <b>-ir</b> se añade una <b>i</b>: <i>bebié, bebiés, bebió, bebiemos, bebiez, bebioron</i>. Y <b>fer</b>: <i>facié, faciés, fació, faciemos, faciez, facioron</i>. <b>Veyer</b> es irregular: <i>¿Ahier viyés es cabezudos?</i></p><p>El pasado de «ser»: <i>estió</i> (fue). <i>Aragón estió un reino.</i> «Anteayer» es <b>antes d'ahier</b>.</p><p>Muchos nombres tienen forma aragonesa: <i>Chuan</i> (Juan), <i>Chorche</i> (Jorge), <i>Tresa</i> (Teresa), <i>Chusefa</i> (Josefa)… Y hay nombres muy de aquí, como <i>Orosia</i>, <i>Úrbez</i>, <i>Izarbe</i> o <i>Alodia</i>.</p>"
       },
       "vocabulario": [
         {
@@ -6992,7 +7083,7 @@
         },
         {
           "id": "u16-l2",
-          "nombre": "Totas las personas",
+          "nombre": "Todas las personas",
           "ejercicios": [
             {
               "id": "u16-l2-e1",
@@ -7358,7 +7449,7 @@
       "lecciones": [
         {
           "id": "u17-l1",
-          "nombre": "Fiestas d'o anyo",
+          "nombre": "Fiestas de l'anyo",
           "ejercicios": [
             {
               "id": "u17-l1-e1",
@@ -7753,19 +7844,23 @@
     {
       "id": "u18",
       "titulo": "La cocina aragonesa",
-      "tema": "Migas, ternasco, borraina, talla…",
+      "tema": "Micas, ternasco, latón, fraga…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Platos de Aragón: <b>migas</b>, <b>ternasco</b>, <b>borraina</b>… y de postre, <b>presiego</b> (melocotón).</p><p>En la cocina: <b>sartana</b> (sartén), <b>olla</b>, <b>cullara</b> (cuchara), <b>forqueta</b> (tenedor), <b>cutiello</b> (cuchillo).</p><p>Para dar instrucciones se usa el imperativo: <i>talla</i> (corta), <i>chita</i> (echa). <i>Chita sal y aceite.</i></p><p>Ojo con <b>cocer</b>: se dice <i>las trunfas se cuecen</i>, pero para cocer algo se usa <b>fer cocer</b>: <i>fe cocer las borrainas</i>. Igual con freír: <b>fer freyir</b>.</p>"
+        "html": "<p>Platos de Aragón: <b>micas</b> (migas), <b>ternasco</b>, <b>borraina</b>… y de postre, <b>presiego</b> (melocotón) o <b>fragas</b> (fresas). El cerdo es lo <b>latón</b>.</p><p>Para las estaciones: <i>d'agüerro</i> (en otoño), <i>de verano</i> (en verano). <i>D'agüerro minchamos fongos.</i></p><p>En la cocina: <b>sartana</b> (sartén), <b>olla</b>, <b>cullara</b> (cuchara), <b>forqueta</b> (tenedor), <b>cutiello</b> (cuchillo).</p><p>Para dar instrucciones se usa el imperativo: <i>talla</i> (corta), <i>chita</i> (echa). <i>Chita sal y aceite.</i></p><p>Ojo con <b>cocer</b>: se dice <i>las trunfas se cuecen</i>, pero para cocer algo se usa <b>fer cocer</b>: <i>fe cocer las borrainas</i>. Igual con freír: <b>fer freyir</b>.</p>"
       },
       "vocabulario": [
         {
-          "ar": "migas",
+          "ar": "micas",
           "es": "migas"
         },
         {
           "ar": "ternasco",
           "es": "ternasco"
+        },
+        {
+          "ar": "latón",
+          "es": "cerdo"
         },
         {
           "ar": "borraina",
@@ -7776,8 +7871,8 @@
           "es": "melocotón"
         },
         {
-          "ar": "castanya",
-          "es": "castaña"
+          "ar": "fraga",
+          "es": "fresa"
         },
         {
           "ar": "fongos",
@@ -7826,10 +7921,6 @@
         {
           "ar": "fer cocer",
           "es": "cocer (algo)"
-        },
-        {
-          "ar": "guisar",
-          "es": "cocinar"
         }
       ],
       "lecciones": [
@@ -7841,19 +7932,19 @@
               "id": "u18-l1-e1",
               "t": "pick",
               "es": "migas",
-              "answer": "migas",
+              "answer": "micas",
               "options": [
                 [
                   "presiego",
                   "🍑"
                 ],
                 [
-                  "migas",
+                  "micas",
                   "🍞"
                 ],
                 [
-                  "borraina",
-                  "🥬"
+                  "fraga",
+                  "🍓"
                 ]
               ]
             },
@@ -7864,8 +7955,8 @@
               "answer": "ternasco",
               "options": [
                 [
-                  "migas",
-                  "🍞"
+                  "latón",
+                  "🐖"
                 ],
                 [
                   "borraina",
@@ -7894,8 +7985,8 @@
                   "setas"
                 ],
                 [
-                  "castanya",
-                  "castaña"
+                  "fraga",
+                  "fresa"
                 ]
               ]
             },
@@ -7913,13 +8004,13 @@
             {
               "id": "u18-l1-e5",
               "t": "fill",
-              "before": "En agüerro minchamos",
+              "before": "D'agüerro minchamos",
               "after": ".",
               "es": "En otoño comemos setas.",
               "options": [
                 "fongos",
                 "presiegos",
-                "migas"
+                "micas"
               ],
               "answer": "fongos"
             },
@@ -7927,10 +8018,10 @@
               "id": "u18-l1-e6",
               "t": "build",
               "es": "Las migas son muy buenas.",
-              "answer": "Las migas son muit buenas.",
+              "answer": "Las micas son muit buenas.",
               "tiles": [
                 "Las",
-                "migas",
+                "micas",
                 "son",
                 "muit",
                 "buenas.",
@@ -7941,19 +8032,19 @@
             {
               "id": "u18-l1-e7",
               "t": "choice",
-              "ar": "En agüerro minchamos castanyas.",
+              "ar": "No me fa goi lo latón.",
               "options": [
-                "En otoño comemos castañas.",
-                "En invierno comemos castañas.",
-                "Echa sal y aceite."
+                "No me gusta el cerdo.",
+                "Me gusta el cerdo.",
+                "No me gustan las fresas."
               ],
               "answer": 0
             },
             {
               "id": "u18-l1-e8",
               "t": "write",
-              "es": "En otoño comemos castañas.",
-              "answer": "En agüerro minchamos castanyas."
+              "es": "En verano comemos fresas.",
+              "answer": "De verano minchamos fragas."
             }
           ]
         },
@@ -8090,18 +8181,18 @@
               "id": "u18-l3-e1",
               "t": "pick",
               "es": "cortar",
-              "answer": "cortar",
+              "answer": "tallar",
               "options": [
                 [
                   "sal",
                   "🧂"
                 ],
                 [
-                  "guisar",
-                  "👩‍🍳"
+                  "fer cocer",
+                  "♨️"
                 ],
                 [
-                  "cortar",
+                  "tallar",
                   "🔪"
                 ]
               ]
@@ -8113,7 +8204,7 @@
               "answer": "chitar",
               "options": [
                 [
-                  "cocer",
+                  "fer cocer",
                   "♨️"
                 ],
                 [
@@ -8139,12 +8230,12 @@
                   "sartén"
                 ],
                 [
-                  "cutiello",
-                  "cuchillo"
+                  "tallar",
+                  "cortar"
                 ],
                 [
-                  "guisar",
-                  "cocinar"
+                  "fer cocer",
+                  "cocer"
                 ]
               ]
             },
@@ -8216,10 +8307,10 @@
     {
       "id": "u19",
       "titulo": "Plans y vacacions",
-      "tema": "Manyana, viacharé, voi a…",
+      "tema": "Manyana, a l'atra semana, auto, leixos…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>Para el futuro: <i>viacharé</i> (viajaré), <i>visitarás</i>, <i>tornaremos</i> (volveremos). O, más fácil, <b>voi a</b> + infinitivo: <i>manyana voi a viachar</i>.</p><p>«Mañana» es <b>manyana</b> y «la semana que viene», <i>la semana proxima</i>.</p><p>La playa es la <b>placha</b>, y «volver», <b>tornar</b>.</p>"
+        "html": "<p>Para el futuro: <i>viacharé</i> (viajaré), <i>visitarás</i>, <i>tornaremos</i> (volveremos). O, más fácil, <b>voi a</b> + infinitivo: <i>manyana voi a viachar</i>.</p><p>«Mañana» es <b>manyana</b>. Para «el que viene» se dice <b>a l'atro / a l'atra</b>: <i>a l'atra semana</i> (la semana que viene), <i>a l'atro luns</i> (el lunes que viene).</p><p>El coche es l'<b>auto</b> y el camión, lo <b>cambión</b>. Para el sol, <b>lunetas de sol</b>. «Despacio» es <b>aspacio</b>; «deprisa», <b>aprisa</b>, y «lejos», <b>leixos</b>.</p><p>La playa es la <b>placha</b>, y «volver», <b>tornar</b>.</p>"
       },
       "vocabulario": [
         {
@@ -8227,12 +8318,12 @@
           "es": "mañana"
         },
         {
-          "ar": "semana",
-          "es": "semana"
+          "ar": "a l'atra semana",
+          "es": "la semana que viene"
         },
         {
-          "ar": "proximo",
-          "es": "próximo"
+          "ar": "a l'atro luns",
+          "es": "el lunes que viene"
         },
         {
           "ar": "luego",
@@ -8247,20 +8338,12 @@
           "es": "volver"
         },
         {
-          "ar": "tren",
-          "es": "tren"
-        },
-        {
-          "ar": "autobús",
-          "es": "autobús"
-        },
-        {
-          "ar": "coche",
+          "ar": "auto",
           "es": "coche"
         },
         {
-          "ar": "avión",
-          "es": "avión"
+          "ar": "cambión",
+          "es": "camión"
         },
         {
           "ar": "valisa",
@@ -8271,16 +8354,24 @@
           "es": "billete"
         },
         {
-          "ar": "mar",
-          "es": "mar"
+          "ar": "lunetas de sol",
+          "es": "gafas de sol"
         },
         {
           "ar": "placha",
           "es": "playa"
         },
         {
-          "ar": "visitar",
-          "es": "visitar"
+          "ar": "aspacio",
+          "es": "despacio"
+        },
+        {
+          "ar": "aprisa",
+          "es": "deprisa"
+        },
+        {
+          "ar": "leixos",
+          "es": "lejos"
         },
         {
           "ar": "viachar",
@@ -8323,8 +8414,8 @@
             {
               "id": "u19-l1-e2",
               "t": "pick",
-              "es": "semana",
-              "answer": "semana",
+              "es": "lejos",
+              "answer": "leixos",
               "options": [
                 [
                   "manyana",
@@ -8335,8 +8426,8 @@
                   "🏖️"
                 ],
                 [
-                  "semana",
-                  "📅"
+                  "leixos",
+                  "🔭"
                 ]
               ]
             },
@@ -8345,8 +8436,8 @@
               "t": "match",
               "pairs": [
                 [
-                  "proximo",
-                  "próximo"
+                  "leixos",
+                  "lejos"
                 ],
                 [
                   "luego",
@@ -8390,11 +8481,11 @@
               "id": "u19-l1-e6",
               "t": "build",
               "es": "La semana que viene visitaré a mi abuela.",
-              "answer": "La semana proxima visitaré a la mía güela.",
+              "answer": "A l'atra semana visitaré a la mía güela.",
               "tiles": [
-                "La",
+                "A",
+                "l'atra",
                 "semana",
-                "proxima",
                 "visitaré",
                 "a",
                 "la",
@@ -8407,7 +8498,7 @@
             {
               "id": "u19-l1-e7",
               "t": "choice",
-              "ar": "Tornaremos luego.",
+              "ar": "I tornaremos luego.",
               "options": [
                 "Volveremos mañana.",
                 "¿Tienes el billete, Francisco?",
@@ -8419,7 +8510,21 @@
               "id": "u19-l1-e8",
               "t": "write",
               "es": "Volveremos pronto.",
-              "answer": "Tornaremos luego."
+              "answer": "I tornaremos luego.",
+              "alt": [
+                "Tornaremos luego."
+              ]
+            },
+            {
+              "id": "u19-l1-e9",
+              "t": "choice",
+              "ar": "A l'atro luns i tornaremos.",
+              "options": [
+                "El lunes que viene volveremos.",
+                "El lunes pasado volvimos.",
+                "El lunes que viene viajaremos."
+              ],
+              "answer": 0
             }
           ]
         },
@@ -8430,40 +8535,40 @@
             {
               "id": "u19-l2-e1",
               "t": "pick",
-              "es": "tren",
-              "answer": "tren",
+              "es": "coche",
+              "answer": "auto",
               "options": [
                 [
-                  "autobús",
-                  "🚌"
+                  "cambión",
+                  "🚚"
                 ],
                 [
                   "valisa",
                   "🧳"
                 ],
                 [
-                  "tren",
-                  "🚆"
+                  "auto",
+                  "🚗"
                 ]
               ]
             },
             {
               "id": "u19-l2-e2",
               "t": "pick",
-              "es": "autobús",
-              "answer": "autobús",
+              "es": "camión",
+              "answer": "cambión",
               "options": [
                 [
-                  "autobús",
-                  "🚌"
+                  "auto",
+                  "🚗"
                 ],
                 [
                   "billete",
                   "🎫"
                 ],
                 [
-                  "valisa",
-                  "🧳"
+                  "cambión",
+                  "🚚"
                 ]
               ]
             },
@@ -8472,31 +8577,31 @@
               "t": "match",
               "pairs": [
                 [
-                  "tornar",
-                  "volver"
+                  "auto",
+                  "coche"
                 ],
                 [
-                  "vacacions",
-                  "vacaciones"
+                  "cambión",
+                  "camión"
                 ],
                 [
-                  "luego",
-                  "pronto"
+                  "valisa",
+                  "maleta"
                 ],
                 [
-                  "manyana",
-                  "mañana"
+                  "aspacio",
+                  "despacio"
                 ]
               ]
             },
             {
               "id": "u19-l2-e4",
               "t": "choice",
-              "ar": "Viacharemos en tren.",
+              "ar": "Lo cambión va aspacio.",
               "options": [
-                "Viajaremos en tren.",
-                "Viajaremos en avión.",
-                "La semana que viene visitaré a mi abuela."
+                "El camión va despacio.",
+                "El camión va deprisa.",
+                "El coche va despacio."
               ],
               "answer": 0
             },
@@ -8505,13 +8610,13 @@
               "t": "fill",
               "before": "Viacharemos en",
               "after": ".",
-              "es": "Viajaremos en avión.",
+              "es": "Viajaremos en coche.",
               "options": [
-                "avión",
+                "auto",
                 "valisa",
                 "billete"
               ],
-              "answer": "avión"
+              "answer": "auto"
             },
             {
               "id": "u19-l2-e6",
@@ -8544,6 +8649,19 @@
               "t": "write",
               "es": "¿Tienes el billete, Francisco?",
               "answer": "¿Tiens lo billete, Francho?"
+            },
+            {
+              "id": "u19-l2-e9",
+              "t": "fill",
+              "before": "L'auto va muit",
+              "after": ".",
+              "es": "El coche va muy deprisa.",
+              "options": [
+                "aprisa",
+                "aspacio",
+                "leixos"
+              ],
+              "answer": "aprisa"
             }
           ]
         },
@@ -8554,20 +8672,20 @@
             {
               "id": "u19-l3-e1",
               "t": "pick",
-              "es": "mar",
-              "answer": "mar",
+              "es": "gafas de sol",
+              "answer": "lunetas de sol",
               "options": [
                 [
                   "nadaremos",
                   "🏊"
                 ],
                 [
-                  "mar",
-                  "🌊"
+                  "lunetas de sol",
+                  "🕶️"
                 ],
                 [
-                  "visitar",
-                  "🗺️"
+                  "valisa",
+                  "🧳"
                 ]
               ]
             },
@@ -8586,8 +8704,8 @@
                   "🏖️"
                 ],
                 [
-                  "mar",
-                  "🌊"
+                  "auto",
+                  "🚗"
                 ]
               ]
             },
@@ -8616,13 +8734,13 @@
             {
               "id": "u19-l3-e4",
               "t": "choice",
-              "ar": "En vacacions viacharemos ta lo mar.",
+              "ar": "En vacacions viacharemos leixos.",
               "options": [
+                "En vacaciones viajaremos lejos.",
                 "En vacaciones viajaremos al monte.",
-                "En vacaciones viajaremos al mar.",
                 "Mi maleta es grande."
               ],
-              "answer": 1
+              "answer": 0
             },
             {
               "id": "u19-l3-e5",
@@ -8632,8 +8750,8 @@
               "es": "Nadaremos en la playa.",
               "options": [
                 "placha",
-                "mar",
-                "tren"
+                "auto",
+                "valisa"
               ],
               "answer": "placha"
             },
@@ -8681,10 +8799,10 @@
     {
       "id": "u20",
       "titulo": "La montanya",
-      "tema": "Tuca, refuchio, nieu, plegar…",
+      "tema": "Tuca, chelo, badina, arribar…",
       "consejo": {
         "titulo": "Consejo de Dragolingüe",
-        "html": "<p>En la montaña: la cumbre es la <b>tuca</b>, el refugio es el <b>refuchio</b>, la nieve es la <b>nieu</b> y el glaciar, <b>lo glaciar</b>.</p><p>«Viento» se dice <b>aire</b>: <i>fa aire</i> (hace viento). La mochila es la <b>muchila</b>.</p><p>«Llegar» es <b>plegar</b>; «arriba», <b>alto</b>, y «abajo», <b>abaixo</b>. <i>¡Hemos puyau ta la tuca!</i> Y para mirar algo: <i>mira-te abaixo</i>.</p>"
+        "html": "<p>En la montaña: la cumbre es la <b>tuca</b>, el refugio es lo <b>refuchio</b>, la nieve es la <b>nieu</b> y el hielo, lo <b>chelo</b>. Una poza del río es una <b>badina</b>.</p><p>Para avisar se dice <b>parar cuenta</b> (tener cuidado): <i>¡Para cuenta, bi ha chelo en a carretera!</i></p><p>«Viento» se dice <b>aire</b>: <i>fa aire</i> (hace viento). «Llegar» es <b>arribar</b>: <i>¡I hemos arribau!</i>, <i>arribar a lo refuchio</i>; «arriba», <b>alto</b>, y «abajo», <b>abaixo</b>. Y para mirar algo: <i>mira-te abaixo</i>.</p><p>«Descansar» casi siempre lleva <b>se</b>: <i>nos descansamos</i>, <i>se descansan en o refuchio</i>, <i>¡descansa-te!</i></p><p>Nombres de aquí: <i>Ixeya</i>, <i>Sescún</i>, <i>Ánchel</i>…</p>"
       },
       "vocabulario": [
         {
@@ -8696,8 +8814,8 @@
           "es": "lago de montaña"
         },
         {
-          "ar": "glaciar",
-          "es": "glaciar"
+          "ar": "chelo",
+          "es": "hielo"
         },
         {
           "ar": "nieu",
@@ -8712,12 +8830,20 @@
           "es": "valle"
         },
         {
-          "ar": "refuchio",
-          "es": "refugio"
+          "ar": "badina",
+          "es": "poza"
         },
         {
-          "ar": "muchila",
-          "es": "mochila"
+          "ar": "camín",
+          "es": "camino"
+        },
+        {
+          "ar": "puent",
+          "es": "puente"
+        },
+        {
+          "ar": "refuchio",
+          "es": "refugio"
         },
         {
           "ar": "aire",
@@ -8728,15 +8854,15 @@
           "es": "hace frío"
         },
         {
-          "ar": "descansar",
+          "ar": "parar cuenta",
+          "es": "tener cuidado"
+        },
+        {
+          "ar": "descansar-se",
           "es": "descansar"
         },
         {
-          "ar": "dormir",
-          "es": "dormir"
-        },
-        {
-          "ar": "plegar",
+          "ar": "arribar",
           "es": "llegar"
         },
         {
@@ -8772,7 +8898,7 @@
                   "⛰️"
                 ],
                 [
-                  "glaciar",
+                  "chelo",
                   "🧊"
                 ],
                 [
@@ -8788,7 +8914,7 @@
               "answer": "ibón",
               "options": [
                 [
-                  "glaciar",
+                  "chelo",
                   "🧊"
                 ],
                 [
@@ -8806,8 +8932,8 @@
               "t": "match",
               "pairs": [
                 [
-                  "glaciar",
-                  "glaciar"
+                  "chelo",
+                  "hielo"
                 ],
                 [
                   "nieu",
@@ -8865,19 +8991,22 @@
             {
               "id": "u20-l1-e7",
               "t": "choice",
-              "ar": "La glaciar ye muit gran.",
+              "ar": "¡Para cuenta, bi ha chelo en a carretera!",
               "options": [
-                "El lago es muy grande.",
-                "Ángel y Lucía descansan en el refugio.",
-                "El glaciar es muy grande."
+                "¡Ten cuidado, hay hielo en la carretera!",
+                "¡Ten cuidado, hay nieve en la cumbre!",
+                "Hay hielo en el lago."
               ],
-              "answer": 2
+              "answer": 0
             },
             {
               "id": "u20-l1-e8",
               "t": "write",
-              "es": "El glaciar es muy grande.",
-              "answer": "La glaciar ye muit gran."
+              "es": "¡Ten cuidado, hay hielo en la carretera!",
+              "answer": "¡Para cuenta, bi ha chelo en a carretera!",
+              "alt": [
+                "Para cuenta, bi ha chelo en a carretera"
+              ]
             }
           ]
         },
@@ -8908,20 +9037,20 @@
             {
               "id": "u20-l2-e2",
               "t": "pick",
-              "es": "mochila",
-              "answer": "muchila",
+              "es": "poza",
+              "answer": "badina",
               "options": [
-                [
-                  "descansar",
-                  "😌"
-                ],
-                [
-                  "muchila",
-                  "🎒"
-                ],
                 [
                   "dormir",
                   "😴"
+                ],
+                [
+                  "badina",
+                  "💦"
+                ],
+                [
+                  "aire",
+                  "🌬️"
                 ]
               ]
             },
@@ -8938,8 +9067,8 @@
                   "hace frío"
                 ],
                 [
-                  "muchila",
-                  "mochila"
+                  "badina",
+                  "poza"
                 ],
                 [
                   "refuchio",
@@ -8966,7 +9095,7 @@
               "es": "Dormimos en el refugio.",
               "options": [
                 "refuchio",
-                "muchila",
+                "badina",
                 "aire"
               ],
               "answer": "refuchio"
@@ -8986,10 +9115,10 @@
             {
               "id": "u20-l2-e7",
               "t": "choice",
-              "ar": "Ánchel y Luzía descansan en o refuchio.",
+              "ar": "Ánchel y Ixeya se descansan en o refuchio.",
               "options": [
-                "Ángel y Lucía descansan en el refugio.",
-                "Ángel y Lucía duermen en el refugio.",
+                "Ángel e Ixeya descansan en el refugio.",
+                "Ángel e Ixeya duermen en el refugio.",
                 "Dormimos en el refugio."
               ],
               "answer": 0
@@ -8997,20 +9126,31 @@
             {
               "id": "u20-l2-e8",
               "t": "write",
-              "es": "Ángel y Lucía descansan en el refugio.",
-              "answer": "Ánchel y Luzía descansan en o refuchio."
+              "es": "Ángel e Ixeya descansan en el refugio.",
+              "answer": "Ánchel y Ixeya se descansan en o refuchio."
+            },
+            {
+              "id": "u20-l2-e9",
+              "t": "choice",
+              "ar": "¡Para cuenta en o puent!",
+              "options": [
+                "¡Ten cuidado en el puente!",
+                "¡Ten cuidado en el camino!",
+                "Descansamos en el puente."
+              ],
+              "answer": 0
             }
           ]
         },
         {
           "id": "u20-l3",
-          "nombre": "¡Hemos plegau!",
+          "nombre": "¡I hemos arribau!",
           "ejercicios": [
             {
               "id": "u20-l3-e1",
               "t": "pick",
               "es": "llegar",
-              "answer": "plegar",
+              "answer": "arribar",
               "options": [
                 [
                   "alto",
@@ -9021,7 +9161,7 @@
                   "❄️"
                 ],
                 [
-                  "plegar",
+                  "arribar",
                   "🏁"
                 ]
               ]
@@ -9041,7 +9181,7 @@
                   "❄️"
                 ],
                 [
-                  "plegar",
+                  "arribar",
                   "🏁"
                 ]
               ]
@@ -9075,7 +9215,7 @@
               "options": [
                 "¡Hemos subido a la cumbre!",
                 "¡Hemos bajado de la cumbre!",
-                "El glaciar es muy grande."
+                "Hay hielo en la carretera."
               ],
               "answer": 0
             },
@@ -9088,7 +9228,7 @@
               "options": [
                 "puyau",
                 "baixau",
-                "plegar"
+                "arribau"
               ],
               "answer": "puyau"
             },
@@ -9123,6 +9263,17 @@
               "t": "write",
               "es": "Mira abajo: hay un lago.",
               "answer": "Mira-te abaixo: bi ha un ibón."
+            },
+            {
+              "id": "u20-l3-e9",
+              "t": "choice",
+              "ar": "¡Ya i hemos arribau!",
+              "options": [
+                "¡Ya hemos llegado!",
+                "¡Ya hemos subido!",
+                "¡Ya hemos bajado!"
+              ],
+              "answer": 0
             }
           ]
         },
